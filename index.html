@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>手的复权 · 莫里斯与艺术与手工艺运动</title>
+<link rel="stylesheet" href="assets/theme.css">
+<style>
+.hero{position:relative;padding:70px 0 40px}
+.hero .orbit{position:absolute;left:50%;top:48%;transform:translate(-50%,-50%);
+  width:540px;height:540px;border-radius:50%;border:1px solid rgba(124,92,255,.13);
+  pointer-events:none;z-index:-1}
+.hero .orbit::before,.hero .orbit::after{content:'';position:absolute;border-radius:50%;
+  border:1px solid rgba(61,139,255,.1)}
+.hero .orbit::before{inset:60px}.hero .orbit::after{inset:130px;border-color:rgba(52,216,255,.08)}
+.hero .orbit i{position:absolute;width:7px;height:7px;border-radius:50%;background:var(--cyan);
+  box-shadow:0 0 14px var(--cyan);top:-4px;left:50%}
+.hero .orbit i.b{background:var(--violet);box-shadow:0 0 14px var(--violet);top:auto;bottom:60px;left:80px}
+.hero h1{font-size:clamp(34px,5.5vw,60px)}
+.hero .sub{color:#b9c4ff;font-size:15px;letter-spacing:1.5px}
+.quote-line{max-width:720px;margin:26px auto 0;padding:18px 26px;border-left:2px solid var(--violet);
+  background:rgba(124,92,255,.06);border-radius:0 12px 12px 0;text-align:left}
+.quote-line .q{color:var(--txt);font-size:14px;line-height:1.9;font-style:italic}
+.quote-line .src{color:var(--txt3);font-size:11px;margin-top:8px}
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px;margin:30px 0}
+.fcard{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:26px;
+  transition:.25s;position:relative;overflow:hidden}
+.fcard:hover{border-color:rgba(139,92,255,.5);transform:translateY(-4px);box-shadow:var(--glow2)}
+.fcard .ico{width:44px;height:44px;border-radius:12px;display:flex;align-items:center;justify-content:center;
+  font-size:20px;background:var(--grad);box-shadow:0 6px 20px rgba(124,92,255,.4);margin-bottom:16px}
+.fcard h3{margin:0 0 10px;font-size:17px;color:#fff}
+.fcard p{margin:0;color:var(--txt3);font-size:12.5px;line-height:1.75}
+.fcard a{display:inline-block;margin-top:14px;font-size:12px}
+.note{background:var(--panel2);border-left:2px solid var(--violet);border-radius:10px;
+  padding:14px 18px;color:var(--txt2);font-size:12px;line-height:1.85;margin:18px 0}
+.note b{color:var(--cyan)}
+.topic-tags{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-top:20px}
+.topic-tags span{font-size:11px;padding:5px 12px;border-radius:20px;border:1px solid var(--line2);
+  color:var(--txt2);background:rgba(255,255,255,.03)}
+</style>
+</head>
+<body>
+<header><div class="nav">
+  <div class="brand"><span class="orb"></span><b>THE MORRIS ATLAS</b><small>手的复权</small></div>
+  <a href="index.html" class="active">专题首页</a>
+  <a href="knowledge-graph.html">专题星图</a>
+  <a href="concept-table.html">概念体系</a>
+  <a href="knowledge/index.html">知识元索引</a>
+  <a href="knowledge/hierarchy.html">层级结构</a>
+  <span class="spacer"></span><span class="badge">114 颗专题星</span>
+</div></header>
+
+<div class="wrap">
+<div class="hero">
+  <div class="orbit"><i></i><i class="b"></i></div>
+  <div class="kicker">ARTS &amp; CRAFTS MOVEMENT · A KNOWLEDGE ATLAS</div>
+  <h1>手的复权</h1>
+  <div class="sub">莫里斯与艺术与手工艺运动 · 一场关于手工与机器的设计论战</div>
+  <p class="desc">从伦敦红屋出发，追踪一场"以手对抗机器"的设计运动如何扩散至芬兰、德国、北美与巴勒斯坦。
+     以知识元为星，以传播为轨，重绘这场运动的知识地图。</p>
+  <div class="topic-tags">
+    <span>威廉·莫里斯</span><span>拉斯金</span><span>红屋</span><span>艺术与手工艺展览协会</span>
+    <span>手工 vs 机器</span><span>跨地域传播</span>
+  </div>
+  <div class="cta">
+    <a class="btn primary" href="knowledge-graph.html">进入专题星图 →</a>
+    <a class="btn ghost" href="knowledge/index.html">浏览知识元索引</a>
+  </div>
+  <div class="quote-line">
+    <div class="q">"威廉·莫里斯是艺术与手工艺运动中最杰出和最有天赋的设计师，涉猎壁纸、织物、家具、印刷与政治活动。"</div>
+    <div class="src">— 知识元「威廉·莫里斯（William Morris）」原文摘要 · 第 10 章 · 行号见索引</div>
+  </div>
+</div>
+
+<div class="stats">
+  <div class="stat"><div class="n">114</div><div class="l">专题知识星</div><div class="d">运动主场 82 + 跨章传播 32，全部来自真实卡片</div></div>
+  <div class="stat"><div class="n">82</div><div class="l">主场知识元</div><div class="d">第 10 章：人物·机构·文献·器物·建筑</div></div>
+  <div class="stat"><div class="n">16</div><div class="l">传播章节</div><div class="d">从英国扩散至欧陆、北美与中东的知识痕迹</div></div>
+  <div class="stat"><div class="n">12,200</div><div class="l">全书知识元</div><div class="d">本专题从全库中精选，索引页保留全量</div></div>
+</div>
+
+<div class="sec-title">探索入口 · EXPLORE</div>
+<div class="feature-grid">
+  <div class="fcard"><div class="ico">✦</div><h3>专题星图</h3>
+    <p>核心圈（第 10 章主场）居中成团，传播圈按章节环绕。三视图：专题星图、全书关系网、传播路径。节点可点、可拖、可缩放。</p>
+    <a href="knowledge-graph.html">打开星图 →</a></div>
+  <div class="fcard"><div class="ico">◈</div><h3>概念体系</h3>
+    <p>12 类实体的判定口径与关系定义。理解"为什么这件壁纸是器物、这个协会是机构"背后的分类逻辑。</p>
+    <a href="concept-table.html">查看体系 →</a></div>
+  <div class="fcard"><div class="ico">☷</div><h3>知识元索引</h3>
+    <p>全书 12200 条知识元的检索表，可按题名、类型、章节筛选；每条附原文引文、行号与出处。</p>
+    <a href="knowledge/index.html">检索知识元 →</a></div>
+  <div class="fcard"><div class="ico">⌘</div><h3>层级结构</h3>
+    <p>章 → 类型 → 子类 → 知识元的四层下钻，观察专题知识在全书中的分布密度。</p>
+    <a href="knowledge/hierarchy.html">查看层级 →</a></div>
+</div>
+
+<div class="sec-title">选题说明 · WHY THIS TOPIC</div>
+<div class="note">
+  <b>为什么选这个专题。</b> "设计史论"是宽阔大类，难以写出深度；而"莫里斯与艺术与手工艺运动"是一个<b>有明确论战对象、有清晰传播链、有实体可考</b>的具体题目：
+  它既有"手工 vs 机器"的观念对立，又能从红屋、商行、展览协会追到芬兰、德国、巴勒斯坦的跨地域回响，
+  正好能展示知识库的<b>隐性师承与传播脉络</b>发现能力。
+</div>
+<div class="note" style="border-left-color:var(--blue)">
+  <b>数据真实性。</b> 114 颗星全部来自已核验卡片，每颗都带 <b>原文逐字引文 + 行号</b>。
+  图中<span style="color:var(--violet)">细线为同章共现布局边</span>（仅表同章，非事实关系）；
+  <span style="color:var(--cyan)">"全书关系网"视图</span>展示 268 条原文显式关系，但属于全书背景，并非本专题专属——两者口径严格区分，不混为一谈。
+</div>
+
+</div>
+<footer>
+  THE MORRIS ATLAS · 手的复权 &nbsp;|&nbsp; 数据来自已核验知识元 &nbsp;|&nbsp; GitHub: 2509516554-arch/information
+</footer>
+</body>
+</html>

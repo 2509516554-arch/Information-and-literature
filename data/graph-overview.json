@@ -1,0 +1,2898 @@
+{
+ "nodes": [
+  {
+   "id": "T::person",
+   "label": "人物 (4250)",
+   "kind": "type",
+   "type": "person",
+   "color": "#c0392b",
+   "count": 4250,
+   "title": "人物：4250 条知识元"
+  },
+  {
+   "id": "T::institution",
+   "label": "机构 (2808)",
+   "kind": "type",
+   "type": "institution",
+   "color": "#8e44ad",
+   "count": 2808,
+   "title": "机构：2808 条知识元"
+  },
+  {
+   "id": "T::publication",
+   "label": "文献 (1950)",
+   "kind": "type",
+   "type": "publication",
+   "color": "#2c3e50",
+   "count": 1950,
+   "title": "文献：1950 条知识元"
+  },
+  {
+   "id": "T::artifact",
+   "label": "器物 (1020)",
+   "kind": "type",
+   "type": "artifact",
+   "color": "#d35400",
+   "count": 1020,
+   "title": "器物：1020 条知识元"
+  },
+  {
+   "id": "T::term",
+   "label": "术语概念 (762)",
+   "kind": "type",
+   "type": "term",
+   "color": "#2980b9",
+   "count": 762,
+   "title": "术语概念：762 条知识元"
+  },
+  {
+   "id": "T::place",
+   "label": "地点 (377)",
+   "kind": "type",
+   "type": "place",
+   "color": "#16a085",
+   "count": 377,
+   "title": "地点：377 条知识元"
+  },
+  {
+   "id": "T::event",
+   "label": "事件 (341)",
+   "kind": "type",
+   "type": "event",
+   "color": "#c49a00",
+   "count": 341,
+   "title": "事件：341 条知识元"
+  },
+  {
+   "id": "T::structure",
+   "label": "建筑 (242)",
+   "kind": "type",
+   "type": "structure",
+   "color": "#7f8c8d",
+   "count": 242,
+   "title": "建筑：242 条知识元"
+  },
+  {
+   "id": "T::work",
+   "label": "作品 (214)",
+   "kind": "type",
+   "type": "work",
+   "color": "#e67e22",
+   "count": 214,
+   "title": "作品：214 条知识元"
+  },
+  {
+   "id": "T::culture",
+   "label": "文化 (186)",
+   "kind": "type",
+   "type": "culture",
+   "color": "#27ae60",
+   "count": 186,
+   "title": "文化：186 条知识元"
+  },
+  {
+   "id": "T::procedure",
+   "label": "工艺技术 (47)",
+   "kind": "type",
+   "type": "procedure",
+   "color": "#5d6d7e",
+   "count": 47,
+   "title": "工艺技术：47 条知识元"
+  },
+  {
+   "id": "T::species",
+   "label": "物种 (3)",
+   "kind": "type",
+   "type": "species",
+   "color": "#7d3c98",
+   "count": 3,
+   "title": "物种：3 条知识元"
+  },
+  {
+   "id": "C::1",
+   "label": "第1章 (37)",
+   "kind": "chapter",
+   "type": "chapter",
+   "color": "#34495e",
+   "count": 37,
+   "title": "第 1 章：37 条知识元"
+  },
+  {
+   "id": "C::2",
+   "label": "第2章 (165)",
+   "kind": "chapter",
+   "type": "chapter",
+   "color": "#34495e",
+   "count": 165,
+   "title": "第 2 章：165 条知识元"
+  },
+  {
+   "id": "C::3",
+   "label": "第3章 (93)",
+   "kind": "chapter",
+   "type": "chapter",
+   "color": "#34495e",
+   "count": 93,
+   "title": "第 3 章：93 条知识元"
+  },
+  {
+   "id": "C::4",
+   "label": "第4章 (111)",
+   "kind": "chapter",
+   "type": "chapter",
+   "color": "#34495e",
+   "count": 111,
+   "title": "第 4 章：111 条知识元"
+  },
+  {
+   "id": "C::5",
+   "label": "第5章 (125)",
+   "kind": "chapter",
+   "type": "chapter",
+   "color": "#34495e",
+   "count": 125,
+   "title": "第 5 章：125 条知识元"
+  },
+  {
+   "id": "C::6",
+   "label": "第6章 (168)",
+   "kind": "chapter",
+   "type": "chapter",
+   "color": "#34495e",
+   "count": 168,
+   "title": "第 6 章：168 条知识元"
+  },
+  {
+   "id": "C::7",
+   "label": "第7章 (125)",
+   "kind": "chapter",
+   "type": "chapter",
+   "color": "#34495e",
+   "count": 125,
+   "title": "第 7 章：125 条知识元"
+  },
+  {
+   "id": "C::8",
+   "label": "第8章 (199)",
+   "kind": "chapter",
+   "type": "chapter",
+   "color": "#34495e",
+   "count": 199,
+   "title": "第 8 章：199 条知识元"
+  },
+  {
+   "id": "C::9",
+   "label": "第9章 (55)",
+   "kind": "chapter",
+   "type": "chapter",
+   "color": "#34495e",
+   "count": 55,
+   "title": "第 9 章：55 条知识元"
+  },
+  {
+   "id": "C::10",
+   "label": "第10章 (82)",
+   "kind": "chapter",
+   "type": "chapter",
+   "color": "#34495e",
+   "count": 82,
+   "title": "第 10 章：82 条知识元"
+  },
+  {
+   "id": "C::11",
+   "label": "第11章 (139)",
+   "kind": "chapter",
+   "type": "chapter",
+   "color": "#34495e",
+   "count": 139,
+   "title": "第 11 章：139 条知识元"
+  },
+  {
+   "id": "C::12",
+   "label": "第12章 (245)",
+   "kind": "chapter",
+   "type": "chapter",
+   "color": "#34495e",
+   "count": 245,
+   "title": "第 12 章：245 条知识元"
+  },
+  {
+   "id": "C::13",
+   "label": "第13章 (224)",
+   "kind": "chapter",
+   "type": "chapter",
+   "color": "#34495e",
+   "count": 224,
+   "title": "第 13 章：224 条知识元"
+  },
+  {
+   "id": "C::14",
+   "label": "第14章 (181)",
+   "kind": "chapter",
+   "type": "chapter",
+   "color": "#34495e",
+   "count": 181,
+   "title": "第 14 章：181 条知识元"
+  },
+  {
+   "id": "C::15",
+   "label": "第15章 (71)",
+   "kind": "chapter",
+   "type": "chapter",
+   "color": "#34495e",
+   "count": 71,
+   "title": "第 15 章：71 条知识元"
+  },
+  {
+   "id": "C::16",
+   "label": "第16章 (71)",
+   "kind": "chapter",
+   "type": "chapter",
+   "color": "#34495e",
+   "count": 71,
+   "title": "第 16 章：71 条知识元"
+  },
+  {
+   "id": "C::17",
+   "label": "第17章 (233)",
+   "kind": "chapter",
+   "type": "chapter",
+   "color": "#34495e",
+   "count": 233,
+   "title": "第 17 章：233 条知识元"
+  },
+  {
+   "id": "C::18",
+   "label": "第18章 (160)",
+   "kind": "chapter",
+   "type": "chapter",
+   "color": "#34495e",
+   "count": 160,
+   "title": "第 18 章：160 条知识元"
+  },
+  {
+   "id": "C::19",
+   "label": "第19章 (65)",
+   "kind": "chapter",
+   "type": "chapter",
+   "color": "#34495e",
+   "count": 65,
+   "title": "第 19 章：65 条知识元"
+  },
+  {
+   "id": "C::20",
+   "label": "第20章 (185)",
+   "kind": "chapter",
+   "type": "chapter",
+   "color": "#34495e",
+   "count": 185,
+   "title": "第 20 章：185 条知识元"
+  },
+  {
+   "id": "C::21",
+   "label": "第21章 (273)",
+   "kind": "chapter",
+   "type": "chapter",
+   "color": "#34495e",
+   "count": 273,
+   "title": "第 21 章：273 条知识元"
+  },
+  {
+   "id": "C::22",
+   "label": "第22章 (253)",
+   "kind": "chapter",
+   "type": "chapter",
+   "color": "#34495e",
+   "count": 253,
+   "title": "第 22 章：253 条知识元"
+  },
+  {
+   "id": "C::23",
+   "label": "第23章 (251)",
+   "kind": "chapter",
+   "type": "chapter",
+   "color": "#34495e",
+   "count": 251,
+   "title": "第 23 章：251 条知识元"
+  },
+  {
+   "id": "C::24",
+   "label": "第24章 (597)",
+   "kind": "chapter",
+   "type": "chapter",
+   "color": "#34495e",
+   "count": 597,
+   "title": "第 24 章：597 条知识元"
+  },
+  {
+   "id": "C::25",
+   "label": "第25章 (584)",
+   "kind": "chapter",
+   "type": "chapter",
+   "color": "#34495e",
+   "count": 584,
+   "title": "第 25 章：584 条知识元"
+  },
+  {
+   "id": "C::26",
+   "label": "第26章 (386)",
+   "kind": "chapter",
+   "type": "chapter",
+   "color": "#34495e",
+   "count": 386,
+   "title": "第 26 章：386 条知识元"
+  },
+  {
+   "id": "C::27",
+   "label": "第27章 (651)",
+   "kind": "chapter",
+   "type": "chapter",
+   "color": "#34495e",
+   "count": 651,
+   "title": "第 27 章：651 条知识元"
+  },
+  {
+   "id": "C::28",
+   "label": "第28章 (1195)",
+   "kind": "chapter",
+   "type": "chapter",
+   "color": "#34495e",
+   "count": 1195,
+   "title": "第 28 章：1195 条知识元"
+  },
+  {
+   "id": "C::29",
+   "label": "第29章 (667)",
+   "kind": "chapter",
+   "type": "chapter",
+   "color": "#34495e",
+   "count": 667,
+   "title": "第 29 章：667 条知识元"
+  },
+  {
+   "id": "C::30",
+   "label": "第30章 (547)",
+   "kind": "chapter",
+   "type": "chapter",
+   "color": "#34495e",
+   "count": 547,
+   "title": "第 30 章：547 条知识元"
+  },
+  {
+   "id": "C::31",
+   "label": "第31章 (687)",
+   "kind": "chapter",
+   "type": "chapter",
+   "color": "#34495e",
+   "count": 687,
+   "title": "第 31 章：687 条知识元"
+  },
+  {
+   "id": "C::32",
+   "label": "第32章 (556)",
+   "kind": "chapter",
+   "type": "chapter",
+   "color": "#34495e",
+   "count": 556,
+   "title": "第 32 章：556 条知识元"
+  },
+  {
+   "id": "C::33",
+   "label": "第33章 (518)",
+   "kind": "chapter",
+   "type": "chapter",
+   "color": "#34495e",
+   "count": 518,
+   "title": "第 33 章：518 条知识元"
+  },
+  {
+   "id": "C::34",
+   "label": "第34章 (344)",
+   "kind": "chapter",
+   "type": "chapter",
+   "color": "#34495e",
+   "count": 344,
+   "title": "第 34 章：344 条知识元"
+  },
+  {
+   "id": "C::35",
+   "label": "第35章 (307)",
+   "kind": "chapter",
+   "type": "chapter",
+   "color": "#34495e",
+   "count": 307,
+   "title": "第 35 章：307 条知识元"
+  },
+  {
+   "id": "C::36",
+   "label": "第36章 (759)",
+   "kind": "chapter",
+   "type": "chapter",
+   "color": "#34495e",
+   "count": 759,
+   "title": "第 36 章：759 条知识元"
+  },
+  {
+   "id": "C::37",
+   "label": "第37章 (891)",
+   "kind": "chapter",
+   "type": "chapter",
+   "color": "#34495e",
+   "count": 891,
+   "title": "第 37 章：891 条知识元"
+  }
+ ],
+ "links": [
+  {
+   "source": "T::artifact",
+   "target": "C::1",
+   "weight": 4,
+   "kind": "belongs",
+   "label": "4 条"
+  },
+  {
+   "source": "T::artifact",
+   "target": "C::3",
+   "weight": 33,
+   "kind": "belongs",
+   "label": "33 条"
+  },
+  {
+   "source": "T::artifact",
+   "target": "C::2",
+   "weight": 44,
+   "kind": "belongs",
+   "label": "44 条"
+  },
+  {
+   "source": "T::artifact",
+   "target": "C::4",
+   "weight": 35,
+   "kind": "belongs",
+   "label": "35 条"
+  },
+  {
+   "source": "T::artifact",
+   "target": "C::9",
+   "weight": 6,
+   "kind": "belongs",
+   "label": "6 条"
+  },
+  {
+   "source": "T::artifact",
+   "target": "C::13",
+   "weight": 24,
+   "kind": "belongs",
+   "label": "24 条"
+  },
+  {
+   "source": "T::artifact",
+   "target": "C::7",
+   "weight": 27,
+   "kind": "belongs",
+   "label": "27 条"
+  },
+  {
+   "source": "T::artifact",
+   "target": "C::14",
+   "weight": 22,
+   "kind": "belongs",
+   "label": "22 条"
+  },
+  {
+   "source": "T::artifact",
+   "target": "C::5",
+   "weight": 28,
+   "kind": "belongs",
+   "label": "28 条"
+  },
+  {
+   "source": "T::artifact",
+   "target": "C::6",
+   "weight": 22,
+   "kind": "belongs",
+   "label": "22 条"
+  },
+  {
+   "source": "T::artifact",
+   "target": "C::8",
+   "weight": 26,
+   "kind": "belongs",
+   "label": "26 条"
+  },
+  {
+   "source": "T::artifact",
+   "target": "C::16",
+   "weight": 4,
+   "kind": "belongs",
+   "label": "4 条"
+  },
+  {
+   "source": "T::artifact",
+   "target": "C::17",
+   "weight": 27,
+   "kind": "belongs",
+   "label": "27 条"
+  },
+  {
+   "source": "T::artifact",
+   "target": "C::18",
+   "weight": 3,
+   "kind": "belongs",
+   "label": "3 条"
+  },
+  {
+   "source": "T::artifact",
+   "target": "C::19",
+   "weight": 15,
+   "kind": "belongs",
+   "label": "15 条"
+  },
+  {
+   "source": "T::artifact",
+   "target": "C::20",
+   "weight": 12,
+   "kind": "belongs",
+   "label": "12 条"
+  },
+  {
+   "source": "T::artifact",
+   "target": "C::21",
+   "weight": 13,
+   "kind": "belongs",
+   "label": "13 条"
+  },
+  {
+   "source": "T::artifact",
+   "target": "C::22",
+   "weight": 14,
+   "kind": "belongs",
+   "label": "14 条"
+  },
+  {
+   "source": "T::artifact",
+   "target": "C::23",
+   "weight": 17,
+   "kind": "belongs",
+   "label": "17 条"
+  },
+  {
+   "source": "T::artifact",
+   "target": "C::24",
+   "weight": 31,
+   "kind": "belongs",
+   "label": "31 条"
+  },
+  {
+   "source": "T::artifact",
+   "target": "C::25",
+   "weight": 21,
+   "kind": "belongs",
+   "label": "21 条"
+  },
+  {
+   "source": "T::artifact",
+   "target": "C::26",
+   "weight": 36,
+   "kind": "belongs",
+   "label": "36 条"
+  },
+  {
+   "source": "T::artifact",
+   "target": "C::27",
+   "weight": 35,
+   "kind": "belongs",
+   "label": "35 条"
+  },
+  {
+   "source": "T::artifact",
+   "target": "C::28",
+   "weight": 94,
+   "kind": "belongs",
+   "label": "94 条"
+  },
+  {
+   "source": "T::artifact",
+   "target": "C::29",
+   "weight": 19,
+   "kind": "belongs",
+   "label": "19 条"
+  },
+  {
+   "source": "T::artifact",
+   "target": "C::30",
+   "weight": 24,
+   "kind": "belongs",
+   "label": "24 条"
+  },
+  {
+   "source": "T::artifact",
+   "target": "C::31",
+   "weight": 72,
+   "kind": "belongs",
+   "label": "72 条"
+  },
+  {
+   "source": "T::artifact",
+   "target": "C::32",
+   "weight": 15,
+   "kind": "belongs",
+   "label": "15 条"
+  },
+  {
+   "source": "T::artifact",
+   "target": "C::33",
+   "weight": 26,
+   "kind": "belongs",
+   "label": "26 条"
+  },
+  {
+   "source": "T::artifact",
+   "target": "C::34",
+   "weight": 27,
+   "kind": "belongs",
+   "label": "27 条"
+  },
+  {
+   "source": "T::artifact",
+   "target": "C::35",
+   "weight": 3,
+   "kind": "belongs",
+   "label": "3 条"
+  },
+  {
+   "source": "T::artifact",
+   "target": "C::36",
+   "weight": 65,
+   "kind": "belongs",
+   "label": "65 条"
+  },
+  {
+   "source": "T::artifact",
+   "target": "C::37",
+   "weight": 154,
+   "kind": "belongs",
+   "label": "154 条"
+  },
+  {
+   "source": "T::artifact",
+   "target": "C::11",
+   "weight": 5,
+   "kind": "belongs",
+   "label": "5 条"
+  },
+  {
+   "source": "T::artifact",
+   "target": "C::15",
+   "weight": 7,
+   "kind": "belongs",
+   "label": "7 条"
+  },
+  {
+   "source": "T::artifact",
+   "target": "C::10",
+   "weight": 4,
+   "kind": "belongs",
+   "label": "4 条"
+  },
+  {
+   "source": "T::artifact",
+   "target": "C::12",
+   "weight": 6,
+   "kind": "belongs",
+   "label": "6 条"
+  },
+  {
+   "source": "T::culture",
+   "target": "C::14",
+   "weight": 5,
+   "kind": "belongs",
+   "label": "5 条"
+  },
+  {
+   "source": "T::culture",
+   "target": "C::1",
+   "weight": 4,
+   "kind": "belongs",
+   "label": "4 条"
+  },
+  {
+   "source": "T::culture",
+   "target": "C::2",
+   "weight": 27,
+   "kind": "belongs",
+   "label": "27 条"
+  },
+  {
+   "source": "T::culture",
+   "target": "C::7",
+   "weight": 9,
+   "kind": "belongs",
+   "label": "9 条"
+  },
+  {
+   "source": "T::culture",
+   "target": "C::5",
+   "weight": 24,
+   "kind": "belongs",
+   "label": "24 条"
+  },
+  {
+   "source": "T::culture",
+   "target": "C::3",
+   "weight": 8,
+   "kind": "belongs",
+   "label": "8 条"
+  },
+  {
+   "source": "T::culture",
+   "target": "C::16",
+   "weight": 1,
+   "kind": "belongs",
+   "label": "1 条"
+  },
+  {
+   "source": "T::culture",
+   "target": "C::18",
+   "weight": 14,
+   "kind": "belongs",
+   "label": "14 条"
+  },
+  {
+   "source": "T::culture",
+   "target": "C::19",
+   "weight": 2,
+   "kind": "belongs",
+   "label": "2 条"
+  },
+  {
+   "source": "T::culture",
+   "target": "C::20",
+   "weight": 2,
+   "kind": "belongs",
+   "label": "2 条"
+  },
+  {
+   "source": "T::culture",
+   "target": "C::21",
+   "weight": 2,
+   "kind": "belongs",
+   "label": "2 条"
+  },
+  {
+   "source": "T::culture",
+   "target": "C::22",
+   "weight": 8,
+   "kind": "belongs",
+   "label": "8 条"
+  },
+  {
+   "source": "T::culture",
+   "target": "C::23",
+   "weight": 1,
+   "kind": "belongs",
+   "label": "1 条"
+  },
+  {
+   "source": "T::culture",
+   "target": "C::24",
+   "weight": 14,
+   "kind": "belongs",
+   "label": "14 条"
+  },
+  {
+   "source": "T::culture",
+   "target": "C::25",
+   "weight": 5,
+   "kind": "belongs",
+   "label": "5 条"
+  },
+  {
+   "source": "T::culture",
+   "target": "C::27",
+   "weight": 6,
+   "kind": "belongs",
+   "label": "6 条"
+  },
+  {
+   "source": "T::culture",
+   "target": "C::28",
+   "weight": 5,
+   "kind": "belongs",
+   "label": "5 条"
+  },
+  {
+   "source": "T::culture",
+   "target": "C::29",
+   "weight": 2,
+   "kind": "belongs",
+   "label": "2 条"
+  },
+  {
+   "source": "T::culture",
+   "target": "C::30",
+   "weight": 1,
+   "kind": "belongs",
+   "label": "1 条"
+  },
+  {
+   "source": "T::culture",
+   "target": "C::31",
+   "weight": 6,
+   "kind": "belongs",
+   "label": "6 条"
+  },
+  {
+   "source": "T::culture",
+   "target": "C::32",
+   "weight": 11,
+   "kind": "belongs",
+   "label": "11 条"
+  },
+  {
+   "source": "T::culture",
+   "target": "C::33",
+   "weight": 5,
+   "kind": "belongs",
+   "label": "5 条"
+  },
+  {
+   "source": "T::culture",
+   "target": "C::35",
+   "weight": 1,
+   "kind": "belongs",
+   "label": "1 条"
+  },
+  {
+   "source": "T::culture",
+   "target": "C::36",
+   "weight": 21,
+   "kind": "belongs",
+   "label": "21 条"
+  },
+  {
+   "source": "T::culture",
+   "target": "C::6",
+   "weight": 2,
+   "kind": "belongs",
+   "label": "2 条"
+  },
+  {
+   "source": "T::event",
+   "target": "C::12",
+   "weight": 10,
+   "kind": "belongs",
+   "label": "10 条"
+  },
+  {
+   "source": "T::event",
+   "target": "C::2",
+   "weight": 1,
+   "kind": "belongs",
+   "label": "1 条"
+  },
+  {
+   "source": "T::event",
+   "target": "C::14",
+   "weight": 10,
+   "kind": "belongs",
+   "label": "10 条"
+  },
+  {
+   "source": "T::event",
+   "target": "C::13",
+   "weight": 3,
+   "kind": "belongs",
+   "label": "3 条"
+  },
+  {
+   "source": "T::event",
+   "target": "C::16",
+   "weight": 4,
+   "kind": "belongs",
+   "label": "4 条"
+  },
+  {
+   "source": "T::event",
+   "target": "C::17",
+   "weight": 4,
+   "kind": "belongs",
+   "label": "4 条"
+  },
+  {
+   "source": "T::event",
+   "target": "C::18",
+   "weight": 2,
+   "kind": "belongs",
+   "label": "2 条"
+  },
+  {
+   "source": "T::event",
+   "target": "C::19",
+   "weight": 2,
+   "kind": "belongs",
+   "label": "2 条"
+  },
+  {
+   "source": "T::event",
+   "target": "C::20",
+   "weight": 9,
+   "kind": "belongs",
+   "label": "9 条"
+  },
+  {
+   "source": "T::event",
+   "target": "C::21",
+   "weight": 10,
+   "kind": "belongs",
+   "label": "10 条"
+  },
+  {
+   "source": "T::event",
+   "target": "C::22",
+   "weight": 5,
+   "kind": "belongs",
+   "label": "5 条"
+  },
+  {
+   "source": "T::event",
+   "target": "C::23",
+   "weight": 7,
+   "kind": "belongs",
+   "label": "7 条"
+  },
+  {
+   "source": "T::event",
+   "target": "C::24",
+   "weight": 26,
+   "kind": "belongs",
+   "label": "26 条"
+  },
+  {
+   "source": "T::event",
+   "target": "C::25",
+   "weight": 6,
+   "kind": "belongs",
+   "label": "6 条"
+  },
+  {
+   "source": "T::event",
+   "target": "C::26",
+   "weight": 8,
+   "kind": "belongs",
+   "label": "8 条"
+  },
+  {
+   "source": "T::event",
+   "target": "C::27",
+   "weight": 27,
+   "kind": "belongs",
+   "label": "27 条"
+  },
+  {
+   "source": "T::event",
+   "target": "C::28",
+   "weight": 21,
+   "kind": "belongs",
+   "label": "21 条"
+  },
+  {
+   "source": "T::event",
+   "target": "C::29",
+   "weight": 24,
+   "kind": "belongs",
+   "label": "24 条"
+  },
+  {
+   "source": "T::event",
+   "target": "C::30",
+   "weight": 18,
+   "kind": "belongs",
+   "label": "18 条"
+  },
+  {
+   "source": "T::event",
+   "target": "C::31",
+   "weight": 28,
+   "kind": "belongs",
+   "label": "28 条"
+  },
+  {
+   "source": "T::event",
+   "target": "C::32",
+   "weight": 9,
+   "kind": "belongs",
+   "label": "9 条"
+  },
+  {
+   "source": "T::event",
+   "target": "C::33",
+   "weight": 10,
+   "kind": "belongs",
+   "label": "10 条"
+  },
+  {
+   "source": "T::event",
+   "target": "C::34",
+   "weight": 5,
+   "kind": "belongs",
+   "label": "5 条"
+  },
+  {
+   "source": "T::event",
+   "target": "C::35",
+   "weight": 17,
+   "kind": "belongs",
+   "label": "17 条"
+  },
+  {
+   "source": "T::event",
+   "target": "C::36",
+   "weight": 31,
+   "kind": "belongs",
+   "label": "31 条"
+  },
+  {
+   "source": "T::event",
+   "target": "C::37",
+   "weight": 31,
+   "kind": "belongs",
+   "label": "31 条"
+  },
+  {
+   "source": "T::event",
+   "target": "C::11",
+   "weight": 8,
+   "kind": "belongs",
+   "label": "8 条"
+  },
+  {
+   "source": "T::event",
+   "target": "C::8",
+   "weight": 1,
+   "kind": "belongs",
+   "label": "1 条"
+  },
+  {
+   "source": "T::event",
+   "target": "C::9",
+   "weight": 1,
+   "kind": "belongs",
+   "label": "1 条"
+  },
+  {
+   "source": "T::event",
+   "target": "C::15",
+   "weight": 3,
+   "kind": "belongs",
+   "label": "3 条"
+  },
+  {
+   "source": "T::institution",
+   "target": "C::14",
+   "weight": 48,
+   "kind": "belongs",
+   "label": "48 条"
+  },
+  {
+   "source": "T::institution",
+   "target": "C::12",
+   "weight": 35,
+   "kind": "belongs",
+   "label": "35 条"
+  },
+  {
+   "source": "T::institution",
+   "target": "C::13",
+   "weight": 59,
+   "kind": "belongs",
+   "label": "59 条"
+  },
+  {
+   "source": "T::institution",
+   "target": "C::6",
+   "weight": 23,
+   "kind": "belongs",
+   "label": "23 条"
+  },
+  {
+   "source": "T::institution",
+   "target": "C::8",
+   "weight": 19,
+   "kind": "belongs",
+   "label": "19 条"
+  },
+  {
+   "source": "T::institution",
+   "target": "C::11",
+   "weight": 43,
+   "kind": "belongs",
+   "label": "43 条"
+  },
+  {
+   "source": "T::institution",
+   "target": "C::3",
+   "weight": 2,
+   "kind": "belongs",
+   "label": "2 条"
+  },
+  {
+   "source": "T::institution",
+   "target": "C::10",
+   "weight": 16,
+   "kind": "belongs",
+   "label": "16 条"
+  },
+  {
+   "source": "T::institution",
+   "target": "C::9",
+   "weight": 10,
+   "kind": "belongs",
+   "label": "10 条"
+  },
+  {
+   "source": "T::institution",
+   "target": "C::4",
+   "weight": 5,
+   "kind": "belongs",
+   "label": "5 条"
+  },
+  {
+   "source": "T::institution",
+   "target": "C::7",
+   "weight": 12,
+   "kind": "belongs",
+   "label": "12 条"
+  },
+  {
+   "source": "T::institution",
+   "target": "C::15",
+   "weight": 12,
+   "kind": "belongs",
+   "label": "12 条"
+  },
+  {
+   "source": "T::institution",
+   "target": "C::2",
+   "weight": 6,
+   "kind": "belongs",
+   "label": "6 条"
+  },
+  {
+   "source": "T::institution",
+   "target": "C::16",
+   "weight": 15,
+   "kind": "belongs",
+   "label": "15 条"
+  },
+  {
+   "source": "T::institution",
+   "target": "C::17",
+   "weight": 52,
+   "kind": "belongs",
+   "label": "52 条"
+  },
+  {
+   "source": "T::institution",
+   "target": "C::18",
+   "weight": 10,
+   "kind": "belongs",
+   "label": "10 条"
+  },
+  {
+   "source": "T::institution",
+   "target": "C::19",
+   "weight": 10,
+   "kind": "belongs",
+   "label": "10 条"
+  },
+  {
+   "source": "T::institution",
+   "target": "C::20",
+   "weight": 51,
+   "kind": "belongs",
+   "label": "51 条"
+  },
+  {
+   "source": "T::institution",
+   "target": "C::21",
+   "weight": 71,
+   "kind": "belongs",
+   "label": "71 条"
+  },
+  {
+   "source": "T::institution",
+   "target": "C::22",
+   "weight": 48,
+   "kind": "belongs",
+   "label": "48 条"
+  },
+  {
+   "source": "T::institution",
+   "target": "C::23",
+   "weight": 82,
+   "kind": "belongs",
+   "label": "82 条"
+  },
+  {
+   "source": "T::institution",
+   "target": "C::24",
+   "weight": 143,
+   "kind": "belongs",
+   "label": "143 条"
+  },
+  {
+   "source": "T::institution",
+   "target": "C::25",
+   "weight": 122,
+   "kind": "belongs",
+   "label": "122 条"
+  },
+  {
+   "source": "T::institution",
+   "target": "C::26",
+   "weight": 106,
+   "kind": "belongs",
+   "label": "106 条"
+  },
+  {
+   "source": "T::institution",
+   "target": "C::27",
+   "weight": 136,
+   "kind": "belongs",
+   "label": "136 条"
+  },
+  {
+   "source": "T::institution",
+   "target": "C::28",
+   "weight": 265,
+   "kind": "belongs",
+   "label": "265 条"
+  },
+  {
+   "source": "T::institution",
+   "target": "C::29",
+   "weight": 189,
+   "kind": "belongs",
+   "label": "189 条"
+  },
+  {
+   "source": "T::institution",
+   "target": "C::30",
+   "weight": 145,
+   "kind": "belongs",
+   "label": "145 条"
+  },
+  {
+   "source": "T::institution",
+   "target": "C::31",
+   "weight": 270,
+   "kind": "belongs",
+   "label": "270 条"
+  },
+  {
+   "source": "T::institution",
+   "target": "C::32",
+   "weight": 160,
+   "kind": "belongs",
+   "label": "160 条"
+  },
+  {
+   "source": "T::institution",
+   "target": "C::33",
+   "weight": 94,
+   "kind": "belongs",
+   "label": "94 条"
+  },
+  {
+   "source": "T::institution",
+   "target": "C::34",
+   "weight": 81,
+   "kind": "belongs",
+   "label": "81 条"
+  },
+  {
+   "source": "T::institution",
+   "target": "C::35",
+   "weight": 70,
+   "kind": "belongs",
+   "label": "70 条"
+  },
+  {
+   "source": "T::institution",
+   "target": "C::36",
+   "weight": 161,
+   "kind": "belongs",
+   "label": "161 条"
+  },
+  {
+   "source": "T::institution",
+   "target": "C::37",
+   "weight": 230,
+   "kind": "belongs",
+   "label": "230 条"
+  },
+  {
+   "source": "T::institution",
+   "target": "C::5",
+   "weight": 7,
+   "kind": "belongs",
+   "label": "7 条"
+  },
+  {
+   "source": "T::person",
+   "target": "C::13",
+   "weight": 94,
+   "kind": "belongs",
+   "label": "94 条"
+  },
+  {
+   "source": "T::person",
+   "target": "C::9",
+   "weight": 22,
+   "kind": "belongs",
+   "label": "22 条"
+  },
+  {
+   "source": "T::person",
+   "target": "C::4",
+   "weight": 30,
+   "kind": "belongs",
+   "label": "30 条"
+  },
+  {
+   "source": "T::person",
+   "target": "C::15",
+   "weight": 32,
+   "kind": "belongs",
+   "label": "32 条"
+  },
+  {
+   "source": "T::person",
+   "target": "C::8",
+   "weight": 83,
+   "kind": "belongs",
+   "label": "83 条"
+  },
+  {
+   "source": "T::person",
+   "target": "C::6",
+   "weight": 63,
+   "kind": "belongs",
+   "label": "63 条"
+  },
+  {
+   "source": "T::person",
+   "target": "C::11",
+   "weight": 52,
+   "kind": "belongs",
+   "label": "52 条"
+  },
+  {
+   "source": "T::person",
+   "target": "C::12",
+   "weight": 105,
+   "kind": "belongs",
+   "label": "105 条"
+  },
+  {
+   "source": "T::person",
+   "target": "C::14",
+   "weight": 57,
+   "kind": "belongs",
+   "label": "57 条"
+  },
+  {
+   "source": "T::person",
+   "target": "C::2",
+   "weight": 9,
+   "kind": "belongs",
+   "label": "9 条"
+  },
+  {
+   "source": "T::person",
+   "target": "C::7",
+   "weight": 32,
+   "kind": "belongs",
+   "label": "32 条"
+  },
+  {
+   "source": "T::person",
+   "target": "C::3",
+   "weight": 11,
+   "kind": "belongs",
+   "label": "11 条"
+  },
+  {
+   "source": "T::person",
+   "target": "C::10",
+   "weight": 39,
+   "kind": "belongs",
+   "label": "39 条"
+  },
+  {
+   "source": "T::person",
+   "target": "C::5",
+   "weight": 20,
+   "kind": "belongs",
+   "label": "20 条"
+  },
+  {
+   "source": "T::person",
+   "target": "C::16",
+   "weight": 31,
+   "kind": "belongs",
+   "label": "31 条"
+  },
+  {
+   "source": "T::person",
+   "target": "C::17",
+   "weight": 99,
+   "kind": "belongs",
+   "label": "99 条"
+  },
+  {
+   "source": "T::person",
+   "target": "C::18",
+   "weight": 60,
+   "kind": "belongs",
+   "label": "60 条"
+  },
+  {
+   "source": "T::person",
+   "target": "C::19",
+   "weight": 18,
+   "kind": "belongs",
+   "label": "18 条"
+  },
+  {
+   "source": "T::person",
+   "target": "C::20",
+   "weight": 45,
+   "kind": "belongs",
+   "label": "45 条"
+  },
+  {
+   "source": "T::person",
+   "target": "C::21",
+   "weight": 83,
+   "kind": "belongs",
+   "label": "83 条"
+  },
+  {
+   "source": "T::person",
+   "target": "C::22",
+   "weight": 114,
+   "kind": "belongs",
+   "label": "114 条"
+  },
+  {
+   "source": "T::person",
+   "target": "C::23",
+   "weight": 92,
+   "kind": "belongs",
+   "label": "92 条"
+  },
+  {
+   "source": "T::person",
+   "target": "C::24",
+   "weight": 235,
+   "kind": "belongs",
+   "label": "235 条"
+  },
+  {
+   "source": "T::person",
+   "target": "C::25",
+   "weight": 229,
+   "kind": "belongs",
+   "label": "229 条"
+  },
+  {
+   "source": "T::person",
+   "target": "C::26",
+   "weight": 161,
+   "kind": "belongs",
+   "label": "161 条"
+  },
+  {
+   "source": "T::person",
+   "target": "C::27",
+   "weight": 226,
+   "kind": "belongs",
+   "label": "226 条"
+  },
+  {
+   "source": "T::person",
+   "target": "C::28",
+   "weight": 487,
+   "kind": "belongs",
+   "label": "487 条"
+  },
+  {
+   "source": "T::person",
+   "target": "C::29",
+   "weight": 219,
+   "kind": "belongs",
+   "label": "219 条"
+  },
+  {
+   "source": "T::person",
+   "target": "C::30",
+   "weight": 187,
+   "kind": "belongs",
+   "label": "187 条"
+  },
+  {
+   "source": "T::person",
+   "target": "C::31",
+   "weight": 174,
+   "kind": "belongs",
+   "label": "174 条"
+  },
+  {
+   "source": "T::person",
+   "target": "C::32",
+   "weight": 169,
+   "kind": "belongs",
+   "label": "169 条"
+  },
+  {
+   "source": "T::person",
+   "target": "C::33",
+   "weight": 201,
+   "kind": "belongs",
+   "label": "201 条"
+  },
+  {
+   "source": "T::person",
+   "target": "C::34",
+   "weight": 113,
+   "kind": "belongs",
+   "label": "113 条"
+  },
+  {
+   "source": "T::person",
+   "target": "C::35",
+   "weight": 89,
+   "kind": "belongs",
+   "label": "89 条"
+  },
+  {
+   "source": "T::person",
+   "target": "C::36",
+   "weight": 242,
+   "kind": "belongs",
+   "label": "242 条"
+  },
+  {
+   "source": "T::person",
+   "target": "C::37",
+   "weight": 325,
+   "kind": "belongs",
+   "label": "325 条"
+  },
+  {
+   "source": "T::person",
+   "target": "C::1",
+   "weight": 2,
+   "kind": "belongs",
+   "label": "2 条"
+  },
+  {
+   "source": "T::place",
+   "target": "C::6",
+   "weight": 9,
+   "kind": "belongs",
+   "label": "9 条"
+  },
+  {
+   "source": "T::place",
+   "target": "C::14",
+   "weight": 10,
+   "kind": "belongs",
+   "label": "10 条"
+  },
+  {
+   "source": "T::place",
+   "target": "C::12",
+   "weight": 3,
+   "kind": "belongs",
+   "label": "3 条"
+  },
+  {
+   "source": "T::place",
+   "target": "C::5",
+   "weight": 9,
+   "kind": "belongs",
+   "label": "9 条"
+  },
+  {
+   "source": "T::place",
+   "target": "C::3",
+   "weight": 4,
+   "kind": "belongs",
+   "label": "4 条"
+  },
+  {
+   "source": "T::place",
+   "target": "C::17",
+   "weight": 1,
+   "kind": "belongs",
+   "label": "1 条"
+  },
+  {
+   "source": "T::place",
+   "target": "C::18",
+   "weight": 1,
+   "kind": "belongs",
+   "label": "1 条"
+  },
+  {
+   "source": "T::place",
+   "target": "C::19",
+   "weight": 8,
+   "kind": "belongs",
+   "label": "8 条"
+  },
+  {
+   "source": "T::place",
+   "target": "C::20",
+   "weight": 2,
+   "kind": "belongs",
+   "label": "2 条"
+  },
+  {
+   "source": "T::place",
+   "target": "C::21",
+   "weight": 10,
+   "kind": "belongs",
+   "label": "10 条"
+  },
+  {
+   "source": "T::place",
+   "target": "C::22",
+   "weight": 3,
+   "kind": "belongs",
+   "label": "3 条"
+  },
+  {
+   "source": "T::place",
+   "target": "C::23",
+   "weight": 1,
+   "kind": "belongs",
+   "label": "1 条"
+  },
+  {
+   "source": "T::place",
+   "target": "C::24",
+   "weight": 19,
+   "kind": "belongs",
+   "label": "19 条"
+  },
+  {
+   "source": "T::place",
+   "target": "C::25",
+   "weight": 25,
+   "kind": "belongs",
+   "label": "25 条"
+  },
+  {
+   "source": "T::place",
+   "target": "C::26",
+   "weight": 7,
+   "kind": "belongs",
+   "label": "7 条"
+  },
+  {
+   "source": "T::place",
+   "target": "C::27",
+   "weight": 19,
+   "kind": "belongs",
+   "label": "19 条"
+  },
+  {
+   "source": "T::place",
+   "target": "C::28",
+   "weight": 3,
+   "kind": "belongs",
+   "label": "3 条"
+  },
+  {
+   "source": "T::place",
+   "target": "C::29",
+   "weight": 13,
+   "kind": "belongs",
+   "label": "13 条"
+  },
+  {
+   "source": "T::place",
+   "target": "C::30",
+   "weight": 14,
+   "kind": "belongs",
+   "label": "14 条"
+  },
+  {
+   "source": "T::place",
+   "target": "C::31",
+   "weight": 30,
+   "kind": "belongs",
+   "label": "30 条"
+  },
+  {
+   "source": "T::place",
+   "target": "C::32",
+   "weight": 38,
+   "kind": "belongs",
+   "label": "38 条"
+  },
+  {
+   "source": "T::place",
+   "target": "C::33",
+   "weight": 49,
+   "kind": "belongs",
+   "label": "49 条"
+  },
+  {
+   "source": "T::place",
+   "target": "C::34",
+   "weight": 19,
+   "kind": "belongs",
+   "label": "19 条"
+  },
+  {
+   "source": "T::place",
+   "target": "C::35",
+   "weight": 20,
+   "kind": "belongs",
+   "label": "20 条"
+  },
+  {
+   "source": "T::place",
+   "target": "C::36",
+   "weight": 16,
+   "kind": "belongs",
+   "label": "16 条"
+  },
+  {
+   "source": "T::place",
+   "target": "C::37",
+   "weight": 17,
+   "kind": "belongs",
+   "label": "17 条"
+  },
+  {
+   "source": "T::place",
+   "target": "C::2",
+   "weight": 12,
+   "kind": "belongs",
+   "label": "12 条"
+  },
+  {
+   "source": "T::place",
+   "target": "C::13",
+   "weight": 6,
+   "kind": "belongs",
+   "label": "6 条"
+  },
+  {
+   "source": "T::place",
+   "target": "C::1",
+   "weight": 3,
+   "kind": "belongs",
+   "label": "3 条"
+  },
+  {
+   "source": "T::place",
+   "target": "C::8",
+   "weight": 2,
+   "kind": "belongs",
+   "label": "2 条"
+  },
+  {
+   "source": "T::place",
+   "target": "C::7",
+   "weight": 4,
+   "kind": "belongs",
+   "label": "4 条"
+  },
+  {
+   "source": "T::procedure",
+   "target": "C::2",
+   "weight": 9,
+   "kind": "belongs",
+   "label": "9 条"
+  },
+  {
+   "source": "T::procedure",
+   "target": "C::5",
+   "weight": 9,
+   "kind": "belongs",
+   "label": "9 条"
+  },
+  {
+   "source": "T::procedure",
+   "target": "C::7",
+   "weight": 10,
+   "kind": "belongs",
+   "label": "10 条"
+  },
+  {
+   "source": "T::procedure",
+   "target": "C::12",
+   "weight": 3,
+   "kind": "belongs",
+   "label": "3 条"
+  },
+  {
+   "source": "T::procedure",
+   "target": "C::6",
+   "weight": 4,
+   "kind": "belongs",
+   "label": "4 条"
+  },
+  {
+   "source": "T::procedure",
+   "target": "C::8",
+   "weight": 4,
+   "kind": "belongs",
+   "label": "4 条"
+  },
+  {
+   "source": "T::procedure",
+   "target": "C::4",
+   "weight": 1,
+   "kind": "belongs",
+   "label": "1 条"
+  },
+  {
+   "source": "T::procedure",
+   "target": "C::3",
+   "weight": 3,
+   "kind": "belongs",
+   "label": "3 条"
+  },
+  {
+   "source": "T::procedure",
+   "target": "C::1",
+   "weight": 4,
+   "kind": "belongs",
+   "label": "4 条"
+  },
+  {
+   "source": "T::publication",
+   "target": "C::6",
+   "weight": 18,
+   "kind": "belongs",
+   "label": "18 条"
+  },
+  {
+   "source": "T::publication",
+   "target": "C::15",
+   "weight": 15,
+   "kind": "belongs",
+   "label": "15 条"
+  },
+  {
+   "source": "T::publication",
+   "target": "C::12",
+   "weight": 29,
+   "kind": "belongs",
+   "label": "29 条"
+  },
+  {
+   "source": "T::publication",
+   "target": "C::13",
+   "weight": 21,
+   "kind": "belongs",
+   "label": "21 条"
+  },
+  {
+   "source": "T::publication",
+   "target": "C::9",
+   "weight": 8,
+   "kind": "belongs",
+   "label": "8 条"
+  },
+  {
+   "source": "T::publication",
+   "target": "C::14",
+   "weight": 21,
+   "kind": "belongs",
+   "label": "21 条"
+  },
+  {
+   "source": "T::publication",
+   "target": "C::4",
+   "weight": 10,
+   "kind": "belongs",
+   "label": "10 条"
+  },
+  {
+   "source": "T::publication",
+   "target": "C::7",
+   "weight": 17,
+   "kind": "belongs",
+   "label": "17 条"
+  },
+  {
+   "source": "T::publication",
+   "target": "C::8",
+   "weight": 17,
+   "kind": "belongs",
+   "label": "17 条"
+  },
+  {
+   "source": "T::publication",
+   "target": "C::2",
+   "weight": 2,
+   "kind": "belongs",
+   "label": "2 条"
+  },
+  {
+   "source": "T::publication",
+   "target": "C::10",
+   "weight": 16,
+   "kind": "belongs",
+   "label": "16 条"
+  },
+  {
+   "source": "T::publication",
+   "target": "C::16",
+   "weight": 7,
+   "kind": "belongs",
+   "label": "7 条"
+  },
+  {
+   "source": "T::publication",
+   "target": "C::17",
+   "weight": 16,
+   "kind": "belongs",
+   "label": "16 条"
+  },
+  {
+   "source": "T::publication",
+   "target": "C::18",
+   "weight": 38,
+   "kind": "belongs",
+   "label": "38 条"
+  },
+  {
+   "source": "T::publication",
+   "target": "C::19",
+   "weight": 1,
+   "kind": "belongs",
+   "label": "1 条"
+  },
+  {
+   "source": "T::publication",
+   "target": "C::20",
+   "weight": 38,
+   "kind": "belongs",
+   "label": "38 条"
+  },
+  {
+   "source": "T::publication",
+   "target": "C::21",
+   "weight": 61,
+   "kind": "belongs",
+   "label": "61 条"
+  },
+  {
+   "source": "T::publication",
+   "target": "C::22",
+   "weight": 37,
+   "kind": "belongs",
+   "label": "37 条"
+  },
+  {
+   "source": "T::publication",
+   "target": "C::23",
+   "weight": 34,
+   "kind": "belongs",
+   "label": "34 条"
+  },
+  {
+   "source": "T::publication",
+   "target": "C::24",
+   "weight": 89,
+   "kind": "belongs",
+   "label": "89 条"
+  },
+  {
+   "source": "T::publication",
+   "target": "C::25",
+   "weight": 133,
+   "kind": "belongs",
+   "label": "133 条"
+  },
+  {
+   "source": "T::publication",
+   "target": "C::26",
+   "weight": 46,
+   "kind": "belongs",
+   "label": "46 条"
+  },
+  {
+   "source": "T::publication",
+   "target": "C::27",
+   "weight": 139,
+   "kind": "belongs",
+   "label": "139 条"
+  },
+  {
+   "source": "T::publication",
+   "target": "C::28",
+   "weight": 192,
+   "kind": "belongs",
+   "label": "192 条"
+  },
+  {
+   "source": "T::publication",
+   "target": "C::29",
+   "weight": 136,
+   "kind": "belongs",
+   "label": "136 条"
+  },
+  {
+   "source": "T::publication",
+   "target": "C::30",
+   "weight": 129,
+   "kind": "belongs",
+   "label": "129 条"
+  },
+  {
+   "source": "T::publication",
+   "target": "C::31",
+   "weight": 72,
+   "kind": "belongs",
+   "label": "72 条"
+  },
+  {
+   "source": "T::publication",
+   "target": "C::32",
+   "weight": 99,
+   "kind": "belongs",
+   "label": "99 条"
+  },
+  {
+   "source": "T::publication",
+   "target": "C::33",
+   "weight": 104,
+   "kind": "belongs",
+   "label": "104 条"
+  },
+  {
+   "source": "T::publication",
+   "target": "C::34",
+   "weight": 83,
+   "kind": "belongs",
+   "label": "83 条"
+  },
+  {
+   "source": "T::publication",
+   "target": "C::35",
+   "weight": 83,
+   "kind": "belongs",
+   "label": "83 条"
+  },
+  {
+   "source": "T::publication",
+   "target": "C::36",
+   "weight": 161,
+   "kind": "belongs",
+   "label": "161 条"
+  },
+  {
+   "source": "T::publication",
+   "target": "C::37",
+   "weight": 53,
+   "kind": "belongs",
+   "label": "53 条"
+  },
+  {
+   "source": "T::publication",
+   "target": "C::11",
+   "weight": 14,
+   "kind": "belongs",
+   "label": "14 条"
+  },
+  {
+   "source": "T::publication",
+   "target": "C::5",
+   "weight": 5,
+   "kind": "belongs",
+   "label": "5 条"
+  },
+  {
+   "source": "T::publication",
+   "target": "C::3",
+   "weight": 5,
+   "kind": "belongs",
+   "label": "5 条"
+  },
+  {
+   "source": "T::publication",
+   "target": "C::1",
+   "weight": 1,
+   "kind": "belongs",
+   "label": "1 条"
+  },
+  {
+   "source": "T::species",
+   "target": "C::1",
+   "weight": 3,
+   "kind": "belongs",
+   "label": "3 条"
+  },
+  {
+   "source": "T::structure",
+   "target": "C::12",
+   "weight": 23,
+   "kind": "belongs",
+   "label": "23 条"
+  },
+  {
+   "source": "T::structure",
+   "target": "C::14",
+   "weight": 3,
+   "kind": "belongs",
+   "label": "3 条"
+  },
+  {
+   "source": "T::structure",
+   "target": "C::16",
+   "weight": 1,
+   "kind": "belongs",
+   "label": "1 条"
+  },
+  {
+   "source": "T::structure",
+   "target": "C::17",
+   "weight": 2,
+   "kind": "belongs",
+   "label": "2 条"
+  },
+  {
+   "source": "T::structure",
+   "target": "C::18",
+   "weight": 1,
+   "kind": "belongs",
+   "label": "1 条"
+  },
+  {
+   "source": "T::structure",
+   "target": "C::19",
+   "weight": 1,
+   "kind": "belongs",
+   "label": "1 条"
+  },
+  {
+   "source": "T::structure",
+   "target": "C::21",
+   "weight": 5,
+   "kind": "belongs",
+   "label": "5 条"
+  },
+  {
+   "source": "T::structure",
+   "target": "C::22",
+   "weight": 10,
+   "kind": "belongs",
+   "label": "10 条"
+  },
+  {
+   "source": "T::structure",
+   "target": "C::23",
+   "weight": 4,
+   "kind": "belongs",
+   "label": "4 条"
+  },
+  {
+   "source": "T::structure",
+   "target": "C::24",
+   "weight": 10,
+   "kind": "belongs",
+   "label": "10 条"
+  },
+  {
+   "source": "T::structure",
+   "target": "C::25",
+   "weight": 13,
+   "kind": "belongs",
+   "label": "13 条"
+  },
+  {
+   "source": "T::structure",
+   "target": "C::26",
+   "weight": 7,
+   "kind": "belongs",
+   "label": "7 条"
+  },
+  {
+   "source": "T::structure",
+   "target": "C::27",
+   "weight": 14,
+   "kind": "belongs",
+   "label": "14 条"
+  },
+  {
+   "source": "T::structure",
+   "target": "C::28",
+   "weight": 32,
+   "kind": "belongs",
+   "label": "32 条"
+  },
+  {
+   "source": "T::structure",
+   "target": "C::29",
+   "weight": 16,
+   "kind": "belongs",
+   "label": "16 条"
+  },
+  {
+   "source": "T::structure",
+   "target": "C::30",
+   "weight": 8,
+   "kind": "belongs",
+   "label": "8 条"
+  },
+  {
+   "source": "T::structure",
+   "target": "C::31",
+   "weight": 12,
+   "kind": "belongs",
+   "label": "12 条"
+  },
+  {
+   "source": "T::structure",
+   "target": "C::32",
+   "weight": 18,
+   "kind": "belongs",
+   "label": "18 条"
+  },
+  {
+   "source": "T::structure",
+   "target": "C::33",
+   "weight": 6,
+   "kind": "belongs",
+   "label": "6 条"
+  },
+  {
+   "source": "T::structure",
+   "target": "C::34",
+   "weight": 2,
+   "kind": "belongs",
+   "label": "2 条"
+  },
+  {
+   "source": "T::structure",
+   "target": "C::35",
+   "weight": 1,
+   "kind": "belongs",
+   "label": "1 条"
+  },
+  {
+   "source": "T::structure",
+   "target": "C::36",
+   "weight": 10,
+   "kind": "belongs",
+   "label": "10 条"
+  },
+  {
+   "source": "T::structure",
+   "target": "C::37",
+   "weight": 5,
+   "kind": "belongs",
+   "label": "5 条"
+  },
+  {
+   "source": "T::structure",
+   "target": "C::8",
+   "weight": 7,
+   "kind": "belongs",
+   "label": "7 条"
+  },
+  {
+   "source": "T::structure",
+   "target": "C::9",
+   "weight": 2,
+   "kind": "belongs",
+   "label": "2 条"
+  },
+  {
+   "source": "T::structure",
+   "target": "C::2",
+   "weight": 6,
+   "kind": "belongs",
+   "label": "6 条"
+  },
+  {
+   "source": "T::structure",
+   "target": "C::11",
+   "weight": 5,
+   "kind": "belongs",
+   "label": "5 条"
+  },
+  {
+   "source": "T::structure",
+   "target": "C::4",
+   "weight": 1,
+   "kind": "belongs",
+   "label": "1 条"
+  },
+  {
+   "source": "T::structure",
+   "target": "C::5",
+   "weight": 2,
+   "kind": "belongs",
+   "label": "2 条"
+  },
+  {
+   "source": "T::structure",
+   "target": "C::13",
+   "weight": 4,
+   "kind": "belongs",
+   "label": "4 条"
+  },
+  {
+   "source": "T::structure",
+   "target": "C::6",
+   "weight": 6,
+   "kind": "belongs",
+   "label": "6 条"
+  },
+  {
+   "source": "T::structure",
+   "target": "C::3",
+   "weight": 1,
+   "kind": "belongs",
+   "label": "1 条"
+  },
+  {
+   "source": "T::structure",
+   "target": "C::10",
+   "weight": 2,
+   "kind": "belongs",
+   "label": "2 条"
+  },
+  {
+   "source": "T::structure",
+   "target": "C::7",
+   "weight": 2,
+   "kind": "belongs",
+   "label": "2 条"
+  },
+  {
+   "source": "T::term",
+   "target": "C::8",
+   "weight": 34,
+   "kind": "belongs",
+   "label": "34 条"
+  },
+  {
+   "source": "T::term",
+   "target": "C::4",
+   "weight": 28,
+   "kind": "belongs",
+   "label": "28 条"
+  },
+  {
+   "source": "T::term",
+   "target": "C::11",
+   "weight": 11,
+   "kind": "belongs",
+   "label": "11 条"
+  },
+  {
+   "source": "T::term",
+   "target": "C::2",
+   "weight": 49,
+   "kind": "belongs",
+   "label": "49 条"
+  },
+  {
+   "source": "T::term",
+   "target": "C::9",
+   "weight": 5,
+   "kind": "belongs",
+   "label": "5 条"
+  },
+  {
+   "source": "T::term",
+   "target": "C::10",
+   "weight": 5,
+   "kind": "belongs",
+   "label": "5 条"
+  },
+  {
+   "source": "T::term",
+   "target": "C::12",
+   "weight": 17,
+   "kind": "belongs",
+   "label": "17 条"
+  },
+  {
+   "source": "T::term",
+   "target": "C::14",
+   "weight": 4,
+   "kind": "belongs",
+   "label": "4 条"
+  },
+  {
+   "source": "T::term",
+   "target": "C::6",
+   "weight": 21,
+   "kind": "belongs",
+   "label": "21 条"
+  },
+  {
+   "source": "T::term",
+   "target": "C::13",
+   "weight": 13,
+   "kind": "belongs",
+   "label": "13 条"
+  },
+  {
+   "source": "T::term",
+   "target": "C::5",
+   "weight": 21,
+   "kind": "belongs",
+   "label": "21 条"
+  },
+  {
+   "source": "T::term",
+   "target": "C::3",
+   "weight": 22,
+   "kind": "belongs",
+   "label": "22 条"
+  },
+  {
+   "source": "T::term",
+   "target": "C::7",
+   "weight": 11,
+   "kind": "belongs",
+   "label": "11 条"
+  },
+  {
+   "source": "T::term",
+   "target": "C::16",
+   "weight": 5,
+   "kind": "belongs",
+   "label": "5 条"
+  },
+  {
+   "source": "T::term",
+   "target": "C::17",
+   "weight": 22,
+   "kind": "belongs",
+   "label": "22 条"
+  },
+  {
+   "source": "T::term",
+   "target": "C::18",
+   "weight": 23,
+   "kind": "belongs",
+   "label": "23 条"
+  },
+  {
+   "source": "T::term",
+   "target": "C::19",
+   "weight": 6,
+   "kind": "belongs",
+   "label": "6 条"
+  },
+  {
+   "source": "T::term",
+   "target": "C::20",
+   "weight": 14,
+   "kind": "belongs",
+   "label": "14 条"
+  },
+  {
+   "source": "T::term",
+   "target": "C::21",
+   "weight": 12,
+   "kind": "belongs",
+   "label": "12 条"
+  },
+  {
+   "source": "T::term",
+   "target": "C::22",
+   "weight": 12,
+   "kind": "belongs",
+   "label": "12 条"
+  },
+  {
+   "source": "T::term",
+   "target": "C::23",
+   "weight": 7,
+   "kind": "belongs",
+   "label": "7 条"
+  },
+  {
+   "source": "T::term",
+   "target": "C::24",
+   "weight": 19,
+   "kind": "belongs",
+   "label": "19 条"
+  },
+  {
+   "source": "T::term",
+   "target": "C::25",
+   "weight": 23,
+   "kind": "belongs",
+   "label": "23 条"
+  },
+  {
+   "source": "T::term",
+   "target": "C::26",
+   "weight": 13,
+   "kind": "belongs",
+   "label": "13 条"
+  },
+  {
+   "source": "T::term",
+   "target": "C::27",
+   "weight": 39,
+   "kind": "belongs",
+   "label": "39 条"
+  },
+  {
+   "source": "T::term",
+   "target": "C::28",
+   "weight": 78,
+   "kind": "belongs",
+   "label": "78 条"
+  },
+  {
+   "source": "T::term",
+   "target": "C::29",
+   "weight": 40,
+   "kind": "belongs",
+   "label": "40 条"
+  },
+  {
+   "source": "T::term",
+   "target": "C::30",
+   "weight": 18,
+   "kind": "belongs",
+   "label": "18 条"
+  },
+  {
+   "source": "T::term",
+   "target": "C::31",
+   "weight": 19,
+   "kind": "belongs",
+   "label": "19 条"
+  },
+  {
+   "source": "T::term",
+   "target": "C::32",
+   "weight": 29,
+   "kind": "belongs",
+   "label": "29 条"
+  },
+  {
+   "source": "T::term",
+   "target": "C::33",
+   "weight": 18,
+   "kind": "belongs",
+   "label": "18 条"
+  },
+  {
+   "source": "T::term",
+   "target": "C::34",
+   "weight": 8,
+   "kind": "belongs",
+   "label": "8 条"
+  },
+  {
+   "source": "T::term",
+   "target": "C::35",
+   "weight": 19,
+   "kind": "belongs",
+   "label": "19 条"
+  },
+  {
+   "source": "T::term",
+   "target": "C::36",
+   "weight": 41,
+   "kind": "belongs",
+   "label": "41 条"
+  },
+  {
+   "source": "T::term",
+   "target": "C::37",
+   "weight": 44,
+   "kind": "belongs",
+   "label": "44 条"
+  },
+  {
+   "source": "T::term",
+   "target": "C::1",
+   "weight": 11,
+   "kind": "belongs",
+   "label": "11 条"
+  },
+  {
+   "source": "T::term",
+   "target": "C::15",
+   "weight": 1,
+   "kind": "belongs",
+   "label": "1 条"
+  },
+  {
+   "source": "T::work",
+   "target": "C::8",
+   "weight": 6,
+   "kind": "belongs",
+   "label": "6 条"
+  },
+  {
+   "source": "T::work",
+   "target": "C::1",
+   "weight": 5,
+   "kind": "belongs",
+   "label": "5 条"
+  },
+  {
+   "source": "T::work",
+   "target": "C::16",
+   "weight": 3,
+   "kind": "belongs",
+   "label": "3 条"
+  },
+  {
+   "source": "T::work",
+   "target": "C::17",
+   "weight": 10,
+   "kind": "belongs",
+   "label": "10 条"
+  },
+  {
+   "source": "T::work",
+   "target": "C::18",
+   "weight": 8,
+   "kind": "belongs",
+   "label": "8 条"
+  },
+  {
+   "source": "T::work",
+   "target": "C::19",
+   "weight": 2,
+   "kind": "belongs",
+   "label": "2 条"
+  },
+  {
+   "source": "T::work",
+   "target": "C::20",
+   "weight": 12,
+   "kind": "belongs",
+   "label": "12 条"
+  },
+  {
+   "source": "T::work",
+   "target": "C::21",
+   "weight": 6,
+   "kind": "belongs",
+   "label": "6 条"
+  },
+  {
+   "source": "T::work",
+   "target": "C::22",
+   "weight": 2,
+   "kind": "belongs",
+   "label": "2 条"
+  },
+  {
+   "source": "T::work",
+   "target": "C::23",
+   "weight": 6,
+   "kind": "belongs",
+   "label": "6 条"
+  },
+  {
+   "source": "T::work",
+   "target": "C::24",
+   "weight": 11,
+   "kind": "belongs",
+   "label": "11 条"
+  },
+  {
+   "source": "T::work",
+   "target": "C::25",
+   "weight": 7,
+   "kind": "belongs",
+   "label": "7 条"
+  },
+  {
+   "source": "T::work",
+   "target": "C::26",
+   "weight": 2,
+   "kind": "belongs",
+   "label": "2 条"
+  },
+  {
+   "source": "T::work",
+   "target": "C::27",
+   "weight": 10,
+   "kind": "belongs",
+   "label": "10 条"
+  },
+  {
+   "source": "T::work",
+   "target": "C::28",
+   "weight": 18,
+   "kind": "belongs",
+   "label": "18 条"
+  },
+  {
+   "source": "T::work",
+   "target": "C::29",
+   "weight": 9,
+   "kind": "belongs",
+   "label": "9 条"
+  },
+  {
+   "source": "T::work",
+   "target": "C::30",
+   "weight": 3,
+   "kind": "belongs",
+   "label": "3 条"
+  },
+  {
+   "source": "T::work",
+   "target": "C::31",
+   "weight": 4,
+   "kind": "belongs",
+   "label": "4 条"
+  },
+  {
+   "source": "T::work",
+   "target": "C::32",
+   "weight": 8,
+   "kind": "belongs",
+   "label": "8 条"
+  },
+  {
+   "source": "T::work",
+   "target": "C::33",
+   "weight": 5,
+   "kind": "belongs",
+   "label": "5 条"
+  },
+  {
+   "source": "T::work",
+   "target": "C::34",
+   "weight": 6,
+   "kind": "belongs",
+   "label": "6 条"
+  },
+  {
+   "source": "T::work",
+   "target": "C::35",
+   "weight": 4,
+   "kind": "belongs",
+   "label": "4 条"
+  },
+  {
+   "source": "T::work",
+   "target": "C::36",
+   "weight": 11,
+   "kind": "belongs",
+   "label": "11 条"
+  },
+  {
+   "source": "T::work",
+   "target": "C::37",
+   "weight": 32,
+   "kind": "belongs",
+   "label": "32 条"
+  },
+  {
+   "source": "T::work",
+   "target": "C::12",
+   "weight": 14,
+   "kind": "belongs",
+   "label": "14 条"
+  },
+  {
+   "source": "T::work",
+   "target": "C::3",
+   "weight": 4,
+   "kind": "belongs",
+   "label": "4 条"
+  },
+  {
+   "source": "T::work",
+   "target": "C::7",
+   "weight": 1,
+   "kind": "belongs",
+   "label": "1 条"
+  },
+  {
+   "source": "T::work",
+   "target": "C::14",
+   "weight": 1,
+   "kind": "belongs",
+   "label": "1 条"
+  },
+  {
+   "source": "T::work",
+   "target": "C::4",
+   "weight": 1,
+   "kind": "belongs",
+   "label": "1 条"
+  },
+  {
+   "source": "T::work",
+   "target": "C::11",
+   "weight": 1,
+   "kind": "belongs",
+   "label": "1 条"
+  },
+  {
+   "source": "T::work",
+   "target": "C::15",
+   "weight": 1,
+   "kind": "belongs",
+   "label": "1 条"
+  },
+  {
+   "source": "T::work",
+   "target": "C::9",
+   "weight": 1,
+   "kind": "belongs",
+   "label": "1 条"
+  }
+ ],
+ "type_cn": {
+  "person": "人物",
+  "institution": "机构",
+  "publication": "文献",
+  "artifact": "器物",
+  "term": "术语概念",
+  "place": "地点",
+  "event": "事件",
+  "structure": "建筑",
+  "work": "作品",
+  "culture": "文化",
+  "procedure": "工艺技术",
+  "species": "物种"
+ },
+ "colors": {
+  "person": "#c0392b",
+  "institution": "#8e44ad",
+  "publication": "#2c3e50",
+  "artifact": "#d35400",
+  "term": "#2980b9",
+  "place": "#16a085",
+  "event": "#c49a00",
+  "structure": "#7f8c8d",
+  "work": "#e67e22",
+  "culture": "#27ae60",
+  "procedure": "#5d6d7e",
+  "species": "#7d3c98",
+  "chapter": "#34495e"
+ }
+}

@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>专题星图 — THE MORRIS ATLAS</title>
+<link rel="stylesheet" href="assets/theme.css">
+<style>
+body{overflow:hidden}
+.hd{position:fixed;top:0;left:0;right:0;z-index:30;display:flex;align-items:center;gap:14px;
+  padding:12px 20px;backdrop-filter:blur(16px);background:rgba(7,9,18,.72);border-bottom:1px solid var(--line)}
+.hd .brand b{font-size:15px}
+.hd .tabs{display:flex;gap:6px;margin-left:14px}
+.hd .tab{padding:7px 14px;border-radius:8px;font-size:12px;color:var(--txt2);cursor:pointer;
+  border:1px solid transparent;transition:.2s}
+.hd .tab:hover{color:#fff;background:rgba(124,92,255,.1)}
+.hd .tab.on{color:#fff;background:rgba(124,92,255,.18);border-color:rgba(139,92,255,.45)}
+.hd .search{margin-left:auto;display:flex;gap:8px;align-items:center}
+.hd input{width:210px}
+.hd .cnt{font-size:11px;color:var(--txt3);white-space:nowrap}
+#stage{position:absolute;inset:0}
+svg{width:100%;height:100%;display:block;cursor:grab}
+svg:active{cursor:grabbing}
+.link{stroke-linecap:round;transition:stroke-opacity .2s}
+.node{cursor:pointer;transition:opacity .2s}
+.node circle{transition:r .18s,filter .18s}
+.node:hover circle{filter:drop-shadow(0 0 10px currentColor)}
+.node text{font-size:9px;fill:var(--txt2);pointer-events:none;text-anchor:middle;
+  paint-order:stroke;stroke:rgba(7,9,18,.85);stroke-width:2.5px;stroke-linejoin:round}
+.legend{position:absolute;left:20px;bottom:20px;z-index:20;background:var(--panel);
+  border:1px solid var(--line);border-radius:14px;padding:14px 16px;backdrop-filter:blur(14px);max-width:270px}
+.legend h4{margin:0 0 10px;font-size:11px;letter-spacing:2px;color:var(--cyan);text-transform:uppercase}
+.legend .row{display:flex;flex-wrap:wrap;gap:7px 12px}
+.legend .it{display:flex;align-items:center;gap:5px;font-size:10.5px;color:var(--txt2)}
+.legend .it i{width:9px;height:9px;border-radius:50%;display:inline-block;box-shadow:0 0 8px currentColor}
+.tip{position:absolute;z-index:40;pointer-events:none;max-width:330px;background:rgba(12,16,36,.97);
+  border:1px solid var(--line2);border-radius:14px;padding:16px 18px;box-shadow:0 16px 50px rgba(0,0,0,.6);
+  opacity:0;transform:translateY(6px);transition:.16s;display:none}
+.tip.show{display:block;opacity:1;transform:translateY(0)}
+.tip .ty{font-size:10px;letter-spacing:2px;text-transform:uppercase;margin-bottom:6px}
+.tip h3{margin:0 0 3px;font-size:16px;color:#fff}
+.tip .en{color:var(--txt3);font-size:11px;font-style:italic;margin-bottom:10px}
+.tip .sum{color:var(--txt2);font-size:12px;line-height:1.65;margin-bottom:10px}
+.tip .meta{font-size:10.5px;color:var(--txt3);border-top:1px solid var(--line);padding-top:9px;line-height:1.7}
+.tip .meta b{color:var(--cyan);font-weight:500}
+.hint{position:absolute;right:20px;bottom:20px;z-index:20;font-size:10.5px;color:var(--txt3);
+  background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:9px 13px}
+.viewSel{display:flex;gap:6px}
+</style>
+</head>
+<body>
+<div class="hd">
+  <div class="brand"><span class="orb"></span><b>THE MORRIS ATLAS</b><small>手的复权</small></div>
+  <div class="tabs">
+    <div class="tab on" data-v="atlas">专题星图</div>
+    <div class="tab" data-v="network">全书关系网</div>
+    <div class="tab" data-v="chapter">传播路径</div>
+  </div>
+  <div class="search">
+    <input id="q" placeholder="搜索知识元 / 类型 / 章节…">
+    <span class="cnt" id="cnt"></span>
+  </div>
+</div>
+<div id="stage"><svg id="svg"></svg></div>
+<div class="legend"><h4>实体类型 · 12 类</h4><div class="row" id="legend"></div></div>
+<div class="tip" id="tip"></div>
+<div class="hint">拖拽节点 · 滚轮缩放 · 点击查看详情 · 双击星系聚焦</div>
+
+<script>
+const BASE='data/';
+const $=s=>document.querySelector(s);
+let ATLAS,NET,svg,root,sim,nodes=[],links=[],view='atlas',sel=null,scale=1,tx=0,ty=0;
+
+async function load(){
+  const [a,n]=await Promise.all([
+    fetch(BASE+'atlas.json').then(r=>r.json()),
+    fetch(BASE+'atlas-network.json').then(r=>r.json())
+  ]);
+  ATLAS=a; NET=n;
+  buildLegend();
+  setView('atlas');
+  bind();
+}
+function buildLegend(){
+  const el=$('#legend');
+  el.innerHTML=Object.entries(ATLAS.type_cn).map(([t,cn])=>{
+    const col=ATLAS.colors[t];
+    return `<span class="it"><i style="background:${col};color:${col}"></i>${cn}</span>`;
+  }).join('');
+}
+function setView(v){
+  view=v;
+  document.querySelectorAll('.tab').forEach(t=>t.classList.toggle('on',t.dataset.v===v));
+  const cx=innerWidth/2, cy=innerHeight/2;
+  if(v==='atlas'){
+    // 核心圈(ch10 主场)居中成密团；传播圈按章环绕成轨道
+    const S=ATLAS.stars.slice();
+    const core=S.filter(s=>s.ring==='core'), spread=S.filter(s=>s.ring==='spread');
+    const spreadChs=[...new Set(spread.map(s=>s.chapter))].sort((a,b)=>a-b);
+    nodes=[];
+    // 核心：多圈螺旋，密集成团
+    core.forEach((s,i)=>{
+      const ring=Math.floor(i/16), idx=i%16;
+      const R=40+ring*34, ang=idx/16*Math.PI*2 + ring*.4;
+      nodes.push({...s,x:cx+Math.cos(ang)*R, y:cy+Math.sin(ang)*R*.85,
+        r:5+(s.tags||[]).length*.35});
+    });
+    // 传播：按章节均匀分布在两圈轨道
+    spread.forEach((s)=>{
+      const ci=spreadChs.indexOf(s.chapter);
+      const per=Math.ceil(spreadChs.length/2);
+      const ring=Math.floor(ci/per), pos=ci%per;
+      const cnt=Math.min(per,spreadChs.length-ring*per);
+      const R=280+ring*95, ang=pos/cnt*Math.PI*2 - Math.PI/2 + ring*.3;
+      const jitter=((s.id.charCodeAt(0)||0)%9-4)*5;
+      nodes.push({...s,x:cx+Math.cos(ang)*R+jitter, y:cy+Math.sin(ang)*R*.8+jitter,
+        r:4.5+(s.tags||[]).length*.35});
+    });
+    links=ATLAS.struct_links.map(l=>({...l,kind:'struct'}));
+  }else if(v==='network'){
+    // 全书关系网络（真实显式关系，非专题专属）—— 明确口径
+    nodes=NET.stars.map(s=>({...s,x:cx+(Math.random()-.5)*520,y:cy+(Math.random()-.5)*520,
+      r:5+(s.summary||'').length/60}));
+    links=NET.links.map(l=>({...l,kind:'rel'}));
+  }else{
+    // 传播章节星系：把核心圈和每个传播章聚合为大节点
+    const byCh={};
+    ATLAS.stars.forEach(s=>{(byCh[s.chapter]=byCh[s.chapter]||[]).push(s)});
+    const chs=Object.keys(byCh).map(Number).sort((a,b)=>a-b);
+    nodes=chs.map((ch,i)=>{
+      const arr=byCh[ch];
+      const ang=i/chs.length*Math.PI*2 - Math.PI/2, R=ch===10?0:250;
+      return {
+        id:'ch'+ch,label:ch===10?'运动主场 · 第10章':'第 '+ch+' 章',chapter:ch,type:'chapter',
+        type_cn:ch===10?'主场':'传播',color:ch===10?'#8b5cff':ATLAS.colors.term,
+        summary:arr.length+' 颗知识元 · '+[...new Set(arr.map(s=>s.type_cn))].slice(0,6).join('、'),
+        members:arr.map(s=>s.id), r:ch===10?30:9+Math.sqrt(arr.length)*4,
+        x:ch===10?cx:cx+Math.cos(ang)*R, y:ch===10?cy:cy+Math.sin(ang)*R*.85,
+        citation:'',tags:[]
+      };
+    });
+    links=chs.filter(c=>c!==10).map(ch=>({
+      source:'ch10',target:'ch'+ch,kind:'struct',relation_type:'传播',
+      note:'第10章运动主场 → 第'+ch+'章传播（布局边，非事实关系）'
+    }));
+  }
+  render();
+}
+function render(){
+  sel=null; hideTip();
+  svg=$('#svg'); svg.innerHTML='';
+  const defs=document.createElementNS('http://www.w3.org/2000/svg','defs');
+  defs.innerHTML=`<filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+    <feGaussianBlur stdDeviation="3.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>`;
+  svg.appendChild(defs);
+  root=document.createElementNS('http://www.w3.org/2000/svg','g');
+  svg.appendChild(root);
+  const lg=document.createElementNS('http://www.w3.org/2000/svg','g');
+  const ng=document.createElementNS('http://www.w3.org/2000/svg','g');
+  root.appendChild(lg); root.appendChild(ng);
+
+  const idmap={}; nodes.forEach(n=>idmap[n.id]=n);
+  const lns=links.filter(l=>idmap[l.source]&&idmap[l.target]).map(l=>({
+    ...l,a:idmap[l.source],b:idmap[l.target]
+  }));
+  const lineEls=lns.map(l=>{
+    const e=document.createElementNS('http://www.w3.org/2000/svg','line');
+    e.setAttribute('class','link');
+    e.setAttribute('stroke',l.kind==='rel'?'rgba(124,92,255,.42)':'rgba(80,110,200,.15)');
+    e.setAttribute('stroke-width',l.kind==='rel'?1.2:.7);
+    lg.appendChild(e); return {e,l};
+  });
+  const nodeEls=nodes.map(n=>{
+    const g=document.createElementNS('http://www.w3.org/2000/svg','g');
+    g.setAttribute('class','node');
+    const c=document.createElementNS('http://www.w3.org/2000/svg','circle');
+    c.setAttribute('r',n.r||5); c.setAttribute('fill',n.color||'#7c5cff');
+    c.setAttribute('filter','url(#glow)'); c.setAttribute('opacity',.9);
+    g.appendChild(c);
+    if(n.r>6||view==='atlas'&&n.in_relations){
+      const t=document.createElementNS('http://www.w3.org/2000/svg','text');
+      t.setAttribute('dy',(n.r||5)+11);
+      t.textContent=n.label.length>11?n.label.slice(0,10)+'…':n.label;
+      g.appendChild(t);
+    }
+    ng.appendChild(g);
+    g.addEventListener('mousedown',e=>{e.stopPropagation();dragNode=n;dragS=e;});
+    g.addEventListener('click',e=>{e.stopPropagation();focus(n);});
+    g.addEventListener('dblclick',e=>{e.stopPropagation();if(n.members)drillChapter(n);});
+    g.addEventListener('mousemove',e=>showTip(e,n));
+    g.addEventListener('mouseleave',hideTip);
+    return {g,c,n};
+  });
+  applyTransform();
+  // 轻量力学：仅前 220 帧，让布局自然散开
+  let alpha=1,frame=0;
+  function step(){
+    alpha*=.985; frame++;
+    for(let i=0;i<nodes.length;i++){
+      const a=nodes[i];
+      for(let j=i+1;j<nodes.length;j++){
+        const b=nodes[j],dx=b.x-a.x,dy=b.y-a.y,d2=dx*dx+dy*dy||1;
+        if(d2<90000){const f=2600/d2*alpha, d=Math.sqrt(d2)||1,fx=dx/d*f,fy=dy/d*f;
+          a.x-=fx;a.y-=fy;b.x+=fx;b.y+=fy;}
+      }
+    }
+    lns.forEach(l=>{const a=l.a,b=l.b,dx=b.x-a.x,dy=b.y-a.y,d=Math.hypot(dx,dy)||1;
+      const want=l.kind==='rel'?90:120,f=(d-want)*.012*alpha,fx=dx/d*f,fy=dy/d*f;
+      a.x+=fx;a.y+=fy;b.x-=fx;b.y-=fy;});
+    nodes.forEach(n=>{n.x+=(innerWidth/2-n.x)*.0009; n.y+=(innerHeight/2-n.y)*.0009;});
+    lineEls.forEach(({e,l})=>{e.setAttribute('x1',l.a.x);e.setAttribute('y1',l.a.y);
+      e.setAttribute('x2',l.b.x);e.setAttribute('y2',l.b.y);});
+    nodeEls.forEach(({g,n})=>g.setAttribute('transform',`translate(${n.x},${n.y})`));
+    if(frame<240&&alpha>.02) requestAnimationFrame(step);
+  }
+  requestAnimationFrame(step);
+  $('#cnt').textContent=`${nodes.length} 个节点 · ${lns.length} 条边`;
+}
+function applyTransform(){root.setAttribute('transform',`translate(${tx},${ty}) scale(${scale})`)}
+let dragNode=null,dragS=null,panning=false,panS=null;
+svg.addEventListener('mousedown',e=>{panning=true;panS={x:e.clientX-tx,y:e.clientY-ty}});
+window.addEventListener('mousemove',e=>{
+  if(dragNode&&dragS){
+    const k=scale;
+    dragNode.x+=(e.clientX-dragS.clientX)/k; dragNode.y+=(e.clientY-dragS.clientY)/k;
+    dragS={clientX:e.clientX,clientY:e.clientY};
+    document.querySelectorAll('.node').forEach((g,i)=>{if(nodes[i]===dragNode)g.setAttribute('transform',`translate(${dragNode.x},${dragNode.y})`)});
+  }else if(panning&&panS){tx=e.clientX-panS.x;ty=e.clientY-panS.y;applyTransform();}
+});
+window.addEventListener('mouseup',()=>{dragNode=null;panning=false});
+svg.addEventListener('wheel',e=>{e.preventDefault();
+  const f=e.deltaY<0?1.12:.89; scale=Math.max(.2,Math.min(6,scale*f)); applyTransform();
+},{passive:false});
+
+function focus(n){
+  sel=n;
+  const neigh=new Set([n.id]);
+  links.forEach(l=>{if(l.source===n.id)neigh.add(l.target);if(l.target===n.id)neigh.add(l.source)});
+  document.querySelectorAll('.node').forEach((g,i)=>{
+    const on=neigh.has(nodes[i].id);
+    g.style.opacity=on?1:.16;
+  });
+  document.querySelectorAll('.link').forEach((e,i)=>{
+    const l=links[i]; e.setAttribute('stroke-opacity',(l.source===n.id||l.target===n.id)?1:.06);
+    e.setAttribute('stroke','rgba(52,216,255,.8)');
+  });
+  tx=innerWidth/2-n.x*scale; ty=innerHeight/2-n.y*scale; applyTransform();
+  showTip({clientX:innerWidth/2+60,clientY:innerHeight/2-40},n,true);
+}
+function drillChapter(n){
+  const ids=new Set(n.members);
+  nodes=ATLAS.stars.filter(s=>ids.has(s.id)).map(s=>({...s,
+    x:innerWidth/2+(Math.random()-.5)*500,y:innerHeight/2+(Math.random()-.5)*400,
+    r:6+(s.tags||[]).length*.4}));
+  links=ATLAS.struct_links.filter(l=>ids.has(l.source)&&ids.has(l.target)).map(l=>({...l,kind:'struct'}));
+  view='chapter'; render();
+}
+function showTip(e,n,pin=false){
+  const tip=$('#tip');
+  const rels=links.filter(l=>l.source===n.id||l.target===n.id);
+  const relList=rels.filter(l=>l.kind==='rel').slice(0,3).map(l=>{
+    const other=l.source===n.id?l.target:l.source;
+    return `<b>${l.relation_type||'关联'}</b> → ${other}`;
+  }).join('<br>');
+  tip.innerHTML=`<div class="ty" style="color:${n.color}">${n.type_cn||'实体'} · 第 ${n.chapter||'—'} 章</div>
+    <h3>${n.label}</h3>
+    ${n.en?`<div class="en">${n.en}</div>`:''}
+    <div class="sum">${n.summary||'—'}</div>
+    <div class="meta">
+      ${n.sub_type?`子类：<b>${n.sub_type}</b><br>`:''}
+      ${(n.tags||[]).length?`标签：<b>${n.tags.join(' · ')}</b><br>`:''}
+      ${relList?`关系：<br>${relList}<br>`:''}
+      ${n.location?`位置：<b>${n.location}</b><br>`:''}
+      ${n.line?`原文行：<b>L${n.line}</b>`:''}
+    </div>`;
+  tip.style.left=Math.min(e.clientX+16,innerWidth-350)+'px';
+  tip.style.top=Math.min(e.clientY+16,innerHeight-260)+'px';
+  tip.classList.add('show');
+  if(pin) setTimeout(hideTip,4200);
+}
+function hideTip(){$('#tip').classList.remove('show')}
+
+document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>{hideTip();setView(t.dataset.v)});
+$('#q').addEventListener('input',e=>{
+  const q=e.target.value.trim().toLowerCase();
+  if(!q){document.querySelectorAll('.node').forEach(g=>g.style.opacity=1);return}
+  const hit=nodes.filter(n=>(n.label+' '+(n.en||'')+' '+(n.type_cn||'')+' '+(n.summary||'')+' 第'+(n.chapter||'')+'章').toLowerCase().includes(q));
+  const ids=new Set(hit.map(n=>n.id));
+  document.querySelectorAll('.node').forEach((g,i)=>g.style.opacity=ids.has(nodes[i].id)?1:.12);
+  $('#cnt').textContent=`命中 ${hit.length} / ${nodes.length}`;
+});
+function bind(){
+  addEventListener('resize',()=>{});
+}
+load();
+</script>
+</body>
+</html>

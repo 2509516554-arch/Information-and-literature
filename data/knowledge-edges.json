@@ -1,0 +1,2862 @@
+[
+  {
+    "source": "adze",
+    "target": "polishing",
+    "relation_type": "采用技术",
+    "note": "扁斧的石首由打磨抛光制成，与剥片技术分属不同工序。",
+    "evidence": "L71：对玄武岩和绿岩等不适合做片刀的石头进行打磨和抛光",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "ahiram-sarcophagus",
+    "target": "phoenician-alphabet",
+    "relation_type": "刻有",
+    "note": "现存最早铭文。",
+    "evidence": "L94：现存最早的腓尼基字母雕刻在",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "amphora",
+    "target": "kylix",
+    "relation_type": "同类",
+    "note": "原文并列的另一种器形。",
+    "evidence": "L25：基里克斯（kylix）是一种颈短面宽的水杯（图3.01）",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "bamboo-slip",
+    "target": "regular-script",
+    "relation_type": "书写于",
+    "note": "竹简与毛笔书写、字体演变同处一段：载体与书体在同一段中被并置叙述。",
+    "evidence": "L210：历史上中国书法家用毛笔书写",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "bronze-blade",
+    "target": "plow",
+    "relation_type": "装配于",
+    "note": "其安装对象。",
+    "evidence": "L24：大大提高了犁的工作效率",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "bronze-blade",
+    "target": "bronze",
+    "relation_type": "材质",
+    "note": "材料归属。",
+    "evidence": "L24：苏美尔人引进了一种青铜刀片",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "brush",
+    "target": "china",
+    "relation_type": "书写",
+    "note": "使用地。",
+    "evidence": "L210：历史上中国书法家用毛笔书写",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "brush",
+    "target": "reed-pen",
+    "relation_type": "对照",
+    "note": "原文并列的另一种书写工具。",
+    "evidence": "L210：埃及记录员用羽毛笔书写",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "chariot",
+    "target": "wheeled-vehicle",
+    "relation_type": "承自",
+    "note": "战车是运输车技术线的军用分支。",
+    "evidence": "L58：轮车后来发展为用于军事的二轮战车",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "chariot",
+    "target": "iron-smelting",
+    "relation_type": "装备组合",
+    "note": "亚述把战车与铁制武器、盔甲配套。",
+    "evidence": "L68：亚述人是最有效地将铁用于军事用途的种族",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "coin",
+    "target": "cylinder-seal",
+    "relation_type": "形制承自",
+    "note": "硬币沿用印章的圆形印记形式。",
+    "evidence": "L54：它秉承于苏美尔印章的外形",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "dawenkou-tripod",
+    "target": "dawenkou-culture",
+    "relation_type": "属于",
+    "note": "所属文化。",
+    "evidence": "L172：大汶口文化（公元前4100公元前2600年）独特的陶器",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "dawenkou-tripod",
+    "target": "ding",
+    "relation_type": "同类于",
+    "note": "同属三足器传统，相隔约两千年，原文未说传承。",
+    "evidence": "L184：立鼎，圆腹三足",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "ding",
+    "target": "piece-mold-casting",
+    "relation_type": "由……制成",
+    "note": "鼎以范铸法铸造。",
+    "evidence": "L178：生产铸造青铜器",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "ding",
+    "target": "taotie",
+    "relation_type": "表面装饰",
+    "note": "兽面是鼎的主要装饰母题之一，饕餮即描述该母题的词。",
+    "evidence": "L184：包括人物肖像、抽象纹饰和兽面",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "ding",
+    "target": "bronze-inscription",
+    "relation_type": "承载",
+    "note": "鼎是金文的主要载体。",
+    "evidence": "L201：雕镌在鼎等青铜器上的文字",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "dye-vat",
+    "target": "indus-valley-civilization",
+    "relation_type": "所属",
+    "note": "所属文明。",
+    "evidence": "L159：在印度河流域工作的考古学家们发掘出了手工艺工坊的遗迹",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "dye-vat",
+    "target": "pottery-kiln",
+    "relation_type": "相邻于",
+    "note": "同处工坊区，原文并列。",
+    "evidence": "L159：包括陶瓷窑炉、染色用的染料桶",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "egyptian-furniture",
+    "target": "tutankhamun-throne",
+    "relation_type": "同类器物",
+    "note": "王座是王室家具中最精工的一件。",
+    "evidence": "L118：其中值得一提的是他的木质王座",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "egyptian-furniture",
+    "target": "folding-chair",
+    "relation_type": "同类器物",
+    "note": "折椅是家具中为携带而设计的一支。",
+    "evidence": "L120：出现了一种有着独特用途的木质折椅",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "fast-wheel",
+    "target": "potter-wheel",
+    "relation_type": "承自",
+    "note": "快轮是陶轮的下一代：由人力转动改为储能释放。",
+    "evidence": "L30：奥贝德和乌鲁克物质文化的主要区别在于是否引入了应用变速轮原理的制陶快轮",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "folding-chair",
+    "target": "egyptian-furniture",
+    "relation_type": "属类",
+    "note": "折椅是家具中为携带而设计的一支。",
+    "evidence": "L120：出现了一种有着独特用途的木质折椅",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "furnace",
+    "target": "african-ironworking",
+    "relation_type": "用于",
+    "note": "所属工序。",
+    "evidence": "L222：而发现的熔炉仅可追溯至公元前800年",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "gilded-armchair",
+    "target": "hetepheres",
+    "relation_type": "出土于",
+    "note": "所属者。",
+    "evidence": "L116：属于王后赫特弗瑞丝（Hetepheres）金字塔",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "gilded-armchair",
+    "target": "egyptian-furniture",
+    "relation_type": "同类于",
+    "note": "所属器类。",
+    "evidence": "L114：富有的埃及人住在房间众多的大屋中，房内满是木质家具",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "glass-flask",
+    "target": "royal-glass-workshop",
+    "relation_type": "生产于",
+    "note": "器物的可得范围由工坊制度决定。",
+    "evidence": "L112：被严格限制在雇用了专业玻璃工人的皇家工坊中进行",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "glazed-stoneware",
+    "target": "white-pottery",
+    "relation_type": "取代",
+    "note": "原文以时间先后相连，未明说替代。",
+    "evidence": "L186：商朝的白陶消失了，而硬质带釉陶器随后被制造出来",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "glazed-stoneware",
+    "target": "glazing",
+    "relation_type": "相关于",
+    "note": "所属工序。",
+    "evidence": "L20：制陶和上釉",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "gui",
+    "target": "piece-mold-casting",
+    "relation_type": "由……制成",
+    "note": "簋以范铸法铸造。",
+    "evidence": "L178：生产铸造青铜器",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "handaxe",
+    "target": "acheulean",
+    "relation_type": "属于",
+    "note": "手斧是阿舍利工具的主干器类，原文以形状分型。",
+    "evidence": "L39：以心形、锥形、卵形等形状划分的几种类型的手斧",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "indus-seal",
+    "target": "cylinder-seal",
+    "relation_type": "同名异物",
+    "note": "两者形制与用途相近，但图案母题与文字系统不同，不是同一物。",
+    "evidence": "L151：和苏美尔地区情况类似",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "indus-seal",
+    "target": "mohenjo-daro",
+    "relation_type": "出土于",
+    "note": "图 2.08 标本出自该城。",
+    "evidence": "L154：图2.08：印度河流域印模，摩亨佐达罗",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "kylix",
+    "target": "amphora",
+    "relation_type": "同类",
+    "note": "原文并列的另一种器形。",
+    "evidence": "L25：双耳瓶是一个带有凸起把手的大体量圆形贮存容器（彩图4）",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "lacquer-bowl",
+    "target": "erlitou-culture",
+    "relation_type": "出现于",
+    "note": "现存样例的出土地；漆碗本身的年代远早于此。",
+    "evidence": "L176：早期漆器的样例，即一种发源于中国的器物，在二里头文化遗址也有所发现",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "lacquer-bowl",
+    "target": "lacquerware",
+    "relation_type": "属于",
+    "note": "所属器类。",
+    "evidence": "L193：周朝还延续了起源于新石器时代晚期并发展于商朝时期的漆器制造传统",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "lacquerware",
+    "target": "erlitou-culture",
+    "relation_type": "出土于",
+    "note": "早期样例的出处。",
+    "evidence": "L176：在二里头文化遗址也有所发现",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "painted-pottery",
+    "target": "potter-wheel",
+    "relation_type": "成型使用",
+    "note": "陶轮在成型阶段转动器坯。",
+    "evidence": "L22：当用泥条盘筑陶泥制壶时",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "phoenician-warship",
+    "target": "shipbuilding",
+    "relation_type": "由工艺制作",
+    "note": "船型与其建造工艺分列两卡。",
+    "evidence": "L80：应用于船舶设计和建造的理念",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "potter-wheel",
+    "target": "fast-wheel",
+    "relation_type": "被后继",
+    "note": "快轮在陶轮之后引入，以储能取代持续施力。",
+    "evidence": "L30：应用变速轮原理的制陶快轮",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "pottery-kiln",
+    "target": "indus-valley-civilization",
+    "relation_type": "所属",
+    "note": "所属文明。",
+    "evidence": "L159：在印度河流域工作的考古学家们发掘出了手工艺工坊的遗迹",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "pottery-kiln",
+    "target": "metalworker",
+    "relation_type": "相关于",
+    "note": "同处一个工坊区。",
+    "evidence": "L159：以及金属工、首饰工劳作的遗迹",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "pottery-mould",
+    "target": "piece-mold-casting",
+    "relation_type": "用于",
+    "note": "所属工序。",
+    "evidence": "L178：他们极有可能利用商朝最先应用的“范铸法”生产铸造青铜器",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "pottery-mould",
+    "target": "erlitou-culture",
+    "relation_type": "出现于",
+    "note": "出土地点。",
+    "evidence": "L178：考古学家在二里头发现了青铜工坊",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "red-terracotta-figurine",
+    "target": "indus-cart",
+    "relation_type": "证明",
+    "note": "作为技术存在的证据。",
+    "evidence": "L157：证明印度河流域人民发明了木轮和由公牛拉动的木轮车",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "red-terracotta-figurine",
+    "target": "indus-valley-civilization",
+    "relation_type": "属于",
+    "note": "所属文明。",
+    "evidence": "L157：证明印度河流域人民发明了木轮",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "reed-pen",
+    "target": "clay-tablet",
+    "relation_type": "配套",
+    "note": "笔与泥板成套：在湿黏土上刻写，再晒干或烤干。",
+    "evidence": "L36：记录员都是用芦苇笔在湿黏土上刻写楔形文字",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "sickle",
+    "target": "复合工具",
+    "relation_type": "所属",
+    "note": "镰刀是复合工具的实例；该条仍待建，本条不替它建卡。",
+    "evidence": "L73：第一批镰刀是复合型工具",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": true
+  },
+  {
+    "source": "sickle",
+    "target": "石犁",
+    "relation_type": "邻近",
+    "note": "后一章把三者并列为农耕工具。",
+    "evidence": "S2, L184：石犁、锹和镰刀被广泛应用于农耕",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": true
+  },
+  {
+    "source": "signboard",
+    "target": "image",
+    "relation_type": "承载",
+    "note": "图像的载体之一。",
+    "evidence": "L23：悬挂在店铺上方公共标示牌上的图像",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "triangular-ploughshare",
+    "target": "yangshao-culture",
+    "relation_type": "属于",
+    "note": "所属文化。",
+    "evidence": "L168：有证据表明，仰韶文化先民将骨制工具和抛光石料应用于农业",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "triangular-ploughshare",
+    "target": "plow",
+    "relation_type": "同类于",
+    "note": "所属器类；本条只承担犁头这一部件。",
+    "evidence": "L168：三角形犁头",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "trireme",
+    "target": "phoenician-warship",
+    "relation_type": "取代",
+    "note": "船型迭代：双排 → 三排。",
+    "evidence": "L78：取代了双排桨快艇",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "tutankhamun-throne",
+    "target": "egyptian-furniture",
+    "relation_type": "属类",
+    "note": "王座是埃及家具中最精工的一类。",
+    "evidence": "L118：其中值得一提的是他的木质王座",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "ubaid-bowl",
+    "target": "彩陶",
+    "relation_type": "实例",
+    "note": "本条是彩陶器类的一件标本；「彩陶」在本章仍是待建条。",
+    "evidence": "L15：工匠们创造了彩陶，包括广泛分布在整个地区深度各异的碗",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": true
+  },
+  {
+    "source": "uruk-ware",
+    "target": "彩陶",
+    "relation_type": "对照",
+    "note": "与奥贝德彩陶相对：一个靠分工做装饰，一个靠机器压装饰。",
+    "evidence": "L32：乌鲁克陶瓷的装饰不如之前",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": true
+  },
+  {
+    "source": "wheeled-vehicle",
+    "target": "chariot",
+    "relation_type": "被发展为",
+    "note": "同一技术线分出军用分支。",
+    "evidence": "L58：轮车后来发展为用于军事的二轮战车",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "white-pottery",
+    "target": "shang-dynasty",
+    "relation_type": "属于",
+    "note": "所属时代。",
+    "evidence": "L186：商朝的白陶消失了",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "white-pottery",
+    "target": "glazed-stoneware",
+    "relation_type": "被取代",
+    "note": "原文以「随后」连接，未说是替代关系。",
+    "evidence": "L186：而硬质带釉陶器随后被制造出来",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "acheulean",
+    "target": "oldowan",
+    "relation_type": "接续",
+    "note": "原文以「之后」表述二者的先后，未说取代过程。",
+    "evidence": "L39：奥杜韦工具之后的新式工具属于阿舍利工具",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "acheulean",
+    "target": "mode-2",
+    "relation_type": "对应技术模式",
+    "note": "原文以 Mode 2 指称阿舍利石器。",
+    "evidence": "L37：从而将其与阿舍利（Acheulean）石器“Mode2”",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "aegean-civilization",
+    "target": "minoan-civilization",
+    "relation_type": "包含",
+    "note": "三支之一。",
+    "evidence": "L135：克里特文明也处于同时期",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "aegean-civilization",
+    "target": "mycenaean-civilization",
+    "relation_type": "包含",
+    "note": "三支之一，时间最晚。",
+    "evidence": "L135：随后是希腊大陆上短命的迈锡尼",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "assyrians",
+    "target": "hittites",
+    "relation_type": "继承",
+    "note": "「然而」在此是转折：首个用铁的不是最会用铁的。",
+    "evidence": "L68：然而，亚述人是最有效地将铁用于军事用途的种族",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "assyrians",
+    "target": "blacksmith",
+    "relation_type": "催生",
+    "note": "原文把新工匠的出现直接挂在打造这些装备的需求上。",
+    "evidence": "L68：铁器时代又出现了一种新型的工匠",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "aurignacian",
+    "target": "homo-sapiens",
+    "relation_type": "制造者",
+    "note": "原文把奥瑞纳工具的制造者指认为迁入欧洲的智人。",
+    "evidence": "L57：在那段时期迁徙到欧洲的智人制造了这些工具",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "banpo-culture",
+    "target": "yangshao-culture",
+    "relation_type": "属于",
+    "note": "半坡是仰韶的一个聚落类型。",
+    "evidence": "L170：陶器制造是仰韶文化的一项核心活动",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "banpo-culture",
+    "target": "coil-building",
+    "relation_type": "使用",
+    "note": "成形工艺之一。",
+    "evidence": "L170：工匠们使用模制法和泥条盘筑法制作黏土陶器",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "cishan-culture",
+    "target": "peiligang-culture",
+    "relation_type": "并列于",
+    "note": "原文同列，未分先后。",
+    "evidence": "L168：其中最古老的是磁山文化和裴李岗文化",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "cycladic-civilization",
+    "target": "aegean-civilization",
+    "relation_type": "属于",
+    "note": "三支中最早的一支，且被写为「发源」处。",
+    "evidence": "L135：爱琴海文明时期发源于基克拉迪",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "cycladic-civilization",
+    "target": "minoan-civilization",
+    "relation_type": "先于",
+    "note": "同期而有先后之说，原文措辞为「也处于同时期」，两者并置。",
+    "evidence": "L135：克里特文明也处于同时期",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "dawenkou-culture",
+    "target": "yangshao-culture",
+    "relation_type": "并列于",
+    "note": "同区域并列文化。",
+    "evidence": "L172：除了仰韶文化，黄河流域还存在其他类型的新石器文化",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "dawenkou-culture",
+    "target": "longshan-culture",
+    "relation_type": "先于",
+    "note": "年代部分重叠，龙山延续至更晚。",
+    "evidence": "L172：龙山文化（公元前3000一公元前1900年）",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "egyptian-civilization",
+    "target": "egyptian-dynasty",
+    "relation_type": "政治形态",
+    "note": "王朝分期另立卡。",
+    "evidence": "L98：凝聚形成单一的埃及王朝",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "erligang-culture",
+    "target": "erlitou-culture",
+    "relation_type": "继承",
+    "note": "技术来源。",
+    "evidence": "L180：并受到二里头文化青铜器风格和铸造技艺上的影响",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "erligang-culture",
+    "target": "shang-dynasty",
+    "relation_type": "先于",
+    "note": "年代与商朝早期重叠。",
+    "evidence": "L174：商朝即夏商周年表工程中推断年代为公元前1600到公元前1046年的时期",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "erlitou-culture",
+    "target": "piece-mold-casting",
+    "relation_type": "使用工艺",
+    "note": "原文以「极有可能」表述，属推定使用。",
+    "evidence": "L178：极有可能利用商朝最先应用的“范铸法”",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "erlitou-culture",
+    "target": "中央宫殿",
+    "relation_type": "含建筑",
+    "note": "清点记为背景项，未单列建筑卡。",
+    "evidence": "L176：带有围墙的中央宫殿",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": true
+  },
+  {
+    "source": "greece",
+    "target": "rome",
+    "relation_type": "对照",
+    "note": "本章论述的另一端。",
+    "evidence": "L5：希腊和罗马经历了兴盛和衰亡",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "harappan-culture",
+    "target": "harappa",
+    "relation_type": "发展为",
+    "note": "文化与其同名城市。",
+    "evidence": "L149：发展出更为发达的城市，即哈拉帕（Harappa）",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "harappan-culture",
+    "target": "indus-seal",
+    "relation_type": "相关于",
+    "note": "其城市阶段的标志性器物。",
+    "evidence": "L151：对于印度河流域的城市而言，首个独一无二的工艺品是小型印模",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "hittites",
+    "target": "assyrians",
+    "relation_type": "先于",
+    "note": "原文按进入时间排列，赫梯在前、亚述在后。",
+    "evidence": "L68：亚述人和最终征服整个地区的波斯人",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "hittites",
+    "target": "battle-of-kadesh",
+    "relation_type": "参与",
+    "note": "战车运用是原文举此战的唯一理由。",
+    "evidence": "L68：在公元前1274年对抗埃及人的卡迭石之战中",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "indus-valley-civilization",
+    "target": "harappan-culture",
+    "relation_type": "发展为",
+    "note": "文明的城市阶段建立在其早期文化之上。",
+    "evidence": "L149：许多工具和陶器来源于早期的哈拉帕(Harappan)文化",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "indus-valley-civilization",
+    "target": "mohenjo-daro",
+    "relation_type": "代表遗址",
+    "note": "规划证据最完整的城市。",
+    "evidence": "L149：摩亨佐达罗见证了建设方案的雄心",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "jomon-culture",
+    "target": "pottery-vessel",
+    "relation_type": "实例",
+    "note": "绳压纹陶器是陶器器类中的一个地区性实例。",
+    "evidence": "S2, L214：他们开始制作陶器用来贮存和烹饪",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "jomon-culture",
+    "target": "绳文陶罐（图 1.05 标本）",
+    "relation_type": "实例",
+    "note": "书中所附标本；该条仍为前章待建条，本条不替它建卡。",
+    "evidence": "L76：图1.05：陶制炊具，早期绳文文化时期，约公元前5000年",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": true
+  },
+  {
+    "source": "longshan-culture",
+    "target": "black-pottery",
+    "relation_type": "标志器物",
+    "note": "黑陶是该文化的标志器，另立卡片。",
+    "evidence": "L172：磨光薄壁黑陶",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "lydians",
+    "target": "coin",
+    "relation_type": "制造",
+    "note": "其最著名的产品。",
+    "evidence": "L54：吕底亚人（Lydians）制造出的标准重量的硬币",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "lydians",
+    "target": "cylinder-seal",
+    "relation_type": "继承",
+    "note": "形制来源。",
+    "evidence": "L54：它秉承于苏美尔印章的外形",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "mesopotamian-civilization",
+    "target": "sumer",
+    "relation_type": "包含",
+    "note": "其南部核心区。",
+    "evidence": "L13：美索不达米亚南部的苏美尔",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "mesopotamian-civilization",
+    "target": "indus-valley-civilization",
+    "relation_type": "先于",
+    "note": "原文以排序并列，未给传播关系。",
+    "evidence": "L147：继美索不达米亚文明和埃及文明后的第三大早期文明",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "minoan-civilization",
+    "target": "aegean-civilization",
+    "relation_type": "属于",
+    "note": "三支之一。",
+    "evidence": "L135：克里特文明也处于同时期",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "minoan-civilization",
+    "target": "kamares-ware",
+    "relation_type": "代表器物",
+    "note": "其最著名的陶器类型。",
+    "evidence": "L137：克里特人还因一种被称为卡马瑞斯陶罐",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "minoan-civilization",
+    "target": "knossos",
+    "relation_type": "宫殿",
+    "note": "政治与工艺中心。",
+    "evidence": "L135：其宫殿位于克诺索斯",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "mycenaean-civilization",
+    "target": "aegean-civilization",
+    "relation_type": "属于",
+    "note": "三支之一。",
+    "evidence": "L135：随后是希腊大陆上短命的迈锡尼",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "mycenaean-civilization",
+    "target": "mycenaean-dagger",
+    "relation_type": "代表器物",
+    "note": "本条最关键的实物。",
+    "evidence": "L141：在迈锡尼竖穴墓发现的匕首上绘制有人类和动物构成的复杂图案",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "oldowan",
+    "target": "mode-1",
+    "relation_type": "对应技术模式",
+    "note": "原文把 Mode 1 称为奥杜韦工具「更具时代感的名称」，两者指同一批材料。",
+    "evidence": "L37：奥杜韦工具另一个更具时代感的名称是“Mode1”",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "oldowan",
+    "target": "olduvai-gorge",
+    "relation_type": "命名遗址",
+    "note": "奥杜韦峡谷是文化命名所依据的地点，不代替其分布范围。",
+    "evidence": "L35：该文化得名于坦桑尼亚的奥杜韦峡谷",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "peiligang-culture",
+    "target": "cishan-culture",
+    "relation_type": "并列于",
+    "note": "原文同列，未分先后。",
+    "evidence": "L168：其中最古老的是磁山文化和裴李岗文化",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "peiligang-culture",
+    "target": "yangshao-culture",
+    "relation_type": "先于",
+    "note": "被列为仰韶之前的早期文化。",
+    "evidence": "L168：在这些早期新石器文化之后的定居农耕文化",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "persians",
+    "target": "",
+    "relation_type": "征服",
+    "note": "巴比伦尚无卡片，不建链。",
+    "evidence": "L70：波斯人征服了巴比伦",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": true
+  },
+  {
+    "source": "persians",
+    "target": "assyrians",
+    "relation_type": "先后于",
+    "note": "原文序列中的最后一支。",
+    "evidence": "L68：亚述人和最终征服整个地区的波斯人",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "phoenicians",
+    "target": "phoenician-alphabet",
+    "relation_type": "创造",
+    "note": "其最著名的技术贡献。",
+    "evidence": "L94：被认为是首个字母文字系统的音标字母系统",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "phoenicians",
+    "target": "phoenician-warship",
+    "relation_type": "创造",
+    "note": "其船舶设计。",
+    "evidence": "L76：腓尼基人擅长造船",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "phoenicians",
+    "target": "syrian-purple",
+    "relation_type": "生产",
+    "note": "其出口品。",
+    "evidence": "L74：这种独有的染料从海螺中提取而来，被称之为叙利亚紫",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "rome",
+    "target": "greece",
+    "relation_type": "对照",
+    "note": "本章论述的另一端。",
+    "evidence": "L5：希腊和罗马经历了兴盛和衰亡",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "sumerian-civilization",
+    "target": "ubaid-civilization",
+    "relation_type": "前身",
+    "note": "年代与行业基础均在奥贝德。",
+    "evidence": "L13：在其之前出现过奥贝德文明（Ubaid）",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "sumerian-civilization",
+    "target": "uruk-culture",
+    "relation_type": "重叠",
+    "note": "两段分期重叠。",
+    "evidence": "L26：与早期苏美尔文明有重叠之处",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "ubaid-civilization",
+    "target": "sumerian-civilization",
+    "relation_type": "后续",
+    "note": "苏美尔兴起于奥贝德之后。",
+    "evidence": "L13：在其之前出现过奥贝德文明（Ubaid）",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "urnfield-culture",
+    "target": "scandinavia",
+    "relation_type": "影响",
+    "note": "斯堪的纳维亚的装饰倾向受该文化影响。",
+    "evidence": "L228：其装饰倾向受到从匈牙利西部延伸到法国东部的瓮棺（Urmfield）文化",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "urnfield-culture",
+    "target": "chariot",
+    "relation_type": "实例",
+    "note": "该文化的构成物之一。",
+    "evidence": "L228：该文化还包含战车和带有轮辐或碟形轮的丧葬马车",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "uruk-culture",
+    "target": "machine",
+    "relation_type": "技术分界",
+    "note": "快轮是机器判据的实例。",
+    "evidence": "L30：从机械过程中产生能量的方法为机器的发展贡献良多",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "yangshao-culture",
+    "target": "半坡",
+    "relation_type": "包含遗址",
+    "note": "半坡是仰韶文化的村落遗址，本章未单列地点卡。",
+    "evidence": "L170：西安东部半坡文化村落",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": true
+  },
+  {
+    "source": "yangshao-culture",
+    "target": "彩陶",
+    "relation_type": "标志器物",
+    "note": "彩陶在本章未单列卡片，作为该文化的标志组合记入本卡。",
+    "evidence": "L170：以白色、红色和黑色颜料饰以人面、动物、鱼和几何图形",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": true
+  },
+  {
+    "source": "yin-people",
+    "target": "shang-dynasty",
+    "relation_type": "所属",
+    "note": "所属王朝。",
+    "evidence": "L182：殷人信仰他们祖先的力量",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "yin-people",
+    "target": "ancestor-sacrifice",
+    "relation_type": "实行",
+    "note": "其仪式实践。",
+    "evidence": "L182：并为他们定期进行祭祀和提供贡品",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "battle-of-kadesh",
+    "target": "hittites",
+    "relation_type": "参与方",
+    "note": "本条是赫梯战车能力的唯一实证例。",
+    "evidence": "L68：在公元前1274年对抗埃及人的卡迭石之战中",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "battle-of-kadesh",
+    "target": "chariot",
+    "relation_type": "使用",
+    "note": "战车的形制见器物卡，本条只记其投入规模。",
+    "evidence": "L68：他们部署了5,000到6,000辆战车用于进攻",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "centralized-government",
+    "target": "qin-dynasty",
+    "relation_type": "先于",
+    "note": "秦以其为统治架构。",
+    "evidence": "L199：法家为秦帝国的统治提供了政治架构",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "centralized-government",
+    "target": "战国时代（Warring States period）",
+    "relation_type": "相关于",
+    "note": "形成于战国；战国尚无卡片，故不建链。",
+    "evidence": "L199：周代末期，即战国时代",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": true
+  },
+  {
+    "source": "sumerian-temple",
+    "target": "sumerian-city-state",
+    "relation_type": "隶属",
+    "note": "神庙按城邦分设，每城各一。",
+    "evidence": "L26：每个城邦都有各自的神庙",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "swordsmith-workshop",
+    "target": "knossos",
+    "relation_type": "位于",
+    "note": "所在地。",
+    "evidence": "L141：克里特岛上的克诺索斯地区",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "swordsmith-workshop",
+    "target": "minoan-civilization",
+    "relation_type": "所属",
+    "note": "所属文明。",
+    "evidence": "L141：克里特岛上的克诺索斯地区有精于武器装备制造的工匠",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "ahiram",
+    "target": "比布鲁斯（Byblos）",
+    "relation_type": "所属",
+    "note": "比布鲁斯尚无卡片，不建链。",
+    "evidence": "L74：主要的腓尼基城市有比布鲁斯（Byblos）",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": true
+  },
+  {
+    "source": "ahiram",
+    "target": "ahiram-sarcophagus",
+    "relation_type": "相关于",
+    "note": "其石棺。",
+    "evidence": "L90：比布鲁斯国王阿希雷姆石棺",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "ahiram",
+    "target": "phoenician-alphabet",
+    "relation_type": "相关于",
+    "note": "铭文所用字母。",
+    "evidence": "L90：刻有腓尼基铭文",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "cheops",
+    "target": "egyptian-pyramids",
+    "relation_type": "建造",
+    "note": "原文以其为建造者。",
+    "evidence": "L116：金字塔的建造者法老基奥普斯",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "cheops",
+    "target": "hetepheres",
+    "relation_type": "亲属",
+    "note": "赫特弗瑞丝为其母。",
+    "evidence": "L116：母亲的一套家具",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "croesus",
+    "target": "coin",
+    "relation_type": "铸造",
+    "note": "其治下所铸。",
+    "evidence": "L56：最早的硬币之一铸造于公元前560年到公元前 546年间的吕底亚国王克利萨斯王（C",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "cyrus-the-great",
+    "target": "",
+    "relation_type": "征服",
+    "note": "巴比伦尚无独立卡片，此处只记关系不建链。",
+    "evidence": "L70：波斯人征服了巴比伦",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": true
+  },
+  {
+    "source": "darius-i",
+    "target": "coin",
+    "relation_type": "铸造",
+    "note": "其治下的货币。",
+    "evidence": "L56：硬币上便刻有国王的肖像",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "darius-i",
+    "target": "croesus",
+    "relation_type": "先于",
+    "note": "原文以吕底亚铸币在前、波斯肖像铸币在后排列。",
+    "evidence": "L56：波斯大流士一世统治伊始",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "hetepheres",
+    "target": "egyptian-civilization",
+    "relation_type": "所属",
+    "note": "所属时代与文明。",
+    "evidence": "L118：王后赫特弗瑞丝生活的第四王朝",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "hetepheres",
+    "target": "gilded-armchair",
+    "relation_type": "相关于",
+    "note": "其墓中家具之一。",
+    "evidence": "L116：发现的碎片包括个镀金扶手椅",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "minos",
+    "target": "minoan-civilization",
+    "relation_type": "命名",
+    "note": "文明以其名命名。",
+    "evidence": "L135：得名于弥诺斯王（KingMinos）",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "minos",
+    "target": "knossos",
+    "relation_type": "宫殿位于",
+    "note": "原文只给位置。",
+    "evidence": "L135：其宫殿位于克诺索斯",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "sarah-allan",
+    "target": "shang-dynasty",
+    "relation_type": "研究",
+    "note": "其判断构成本书商朝叙述的支点之一。",
+    "evidence": "L174：是考古发现能证实存在的第一个朝代",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "sarah-allan",
+    "target": "erlitou-culture",
+    "relation_type": "研究",
+    "note": "本书引其对二里头城市结构的描述。",
+    "evidence": "L176：发掘工作揭示了一个带有围墙的中央宫殿在内的有序城市结构",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "tutankhamun",
+    "target": "tutankhamun-throne",
+    "relation_type": "随葬",
+    "note": "其墓中最重要的家具。",
+    "evidence": "L118：其中值得一提的是他的木质王座",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "tutankhamun",
+    "target": "egyptian-civilization",
+    "relation_type": "属于",
+    "note": "所属文明与时期。",
+    "evidence": "L118：法老图坦卡蒙（Tutankhamen）统治的新王朝",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "byzantium",
+    "target": "constantinople",
+    "relation_type": "更名",
+    "note": "同一城市的后一名称。",
+    "evidence": "L126：这座城市更名为君士坦丁堡",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "chanhu-daro",
+    "target": "indus-valley-civilization",
+    "relation_type": "属于",
+    "note": "所属文明。",
+    "evidence": "L149：该文化随后沿印度河下游发展出更为发达的城市",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "chanhu-daro",
+    "target": "harappa",
+    "relation_type": "并列于",
+    "note": "同列三城。",
+    "evidence": "L149：即哈拉帕（Harappa）、摩亨佐达罗(Mohenjo-Daro)和昌胡达罗(C",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "china",
+    "target": "oracle-bone-script",
+    "relation_type": "实例",
+    "note": "甲骨文是本地最早的成体系文字。",
+    "evidence": "S2, L201：这种刻在兽骨上的字符被称为甲骨文",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "china",
+    "target": "kaogongji",
+    "relation_type": "实例",
+    "note": "本地最早的手工业文献。",
+    "evidence": "S2, L197：周代的《考工记》（工匠检测记录）是中国手工业史上最早的书籍",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "china",
+    "target": "ding",
+    "relation_type": "实例",
+    "note": "商代青铜礼器的代表器型。",
+    "evidence": "S2, L184：一种流行的器型被称作“鼎”",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "constantinople",
+    "target": "byzantium",
+    "relation_type": "前身",
+    "note": "同一城市的旧称。",
+    "evidence": "L126：公元前667年，希腊殖民者发现了后来作为拜占庭帝国首都的城市",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "crete",
+    "target": "minoan-civilization",
+    "relation_type": "所在地",
+    "note": "文明以岛命名。",
+    "evidence": "L135：克里特（Crete）文明（公元前3000—公元前1400年）",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "crete",
+    "target": "knossos",
+    "relation_type": "所在地",
+    "note": "岛上的宫殿城。",
+    "evidence": "L135：其宫殿位于克诺索斯",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "crete",
+    "target": "kamares-ware",
+    "relation_type": "所在地",
+    "note": "陶器以岛上洞穴命名。",
+    "evidence": "L137：它被发现于同名的卡马瑞斯神圣洞穴中",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "harappa",
+    "target": "mohenjo-daro",
+    "relation_type": "技术来源",
+    "note": "下游城市承接早期哈拉帕的工具与陶器。",
+    "evidence": "L149：许多工具和陶器来源于早期的哈拉帕(Harappan)文化",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "isleham",
+    "target": "英国青铜时代",
+    "relation_type": "所属",
+    "note": "该宝库属英国青铜时代；该文化条目仍待建，本条不替它建卡。",
+    "evidence": "L226：英国的青铜时代普遍被认为是自公元前2100到公元前700年",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": true
+  },
+  {
+    "source": "kamares-cave",
+    "target": "kamares-ware",
+    "relation_type": "命名",
+    "note": "陶器以其命名。",
+    "evidence": "L137：它被发现于同名的卡马瑞斯神圣洞穴中",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "kamares-cave",
+    "target": "crete",
+    "relation_type": "位于",
+    "note": "所在岛屿。",
+    "evidence": "L137：类似的碎片在克里特岛其他地区也有发现",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "knossos",
+    "target": "linear-b",
+    "relation_type": "出土",
+    "note": "泥板出土地。",
+    "evidence": "L143：在克里特岛的克诺索斯附近发现有线形文字B的泥板",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "mesopotamia",
+    "target": "sumerian-civilization",
+    "relation_type": "包含",
+    "note": "苏美尔位于本地区南部。",
+    "evidence": "S2, L13：美索不达米亚南部的苏美尔",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "mesopotamia",
+    "target": "ubaid-civilization",
+    "relation_type": "包含",
+    "note": "奥贝德是本地早于苏美尔的文化。",
+    "evidence": "S2, L13：在其之前出现过奥贝德文明（Ubaid）",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "mohenjo-daro",
+    "target": "indus-seal",
+    "relation_type": "出土",
+    "note": "图 2.08 的印模出自该城。",
+    "evidence": "L154：图2.08：印度河流域印模，摩亨佐达罗",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "mycenae-shaft-graves",
+    "target": "mycenaean-dagger",
+    "relation_type": "出土",
+    "note": "出土器物。",
+    "evidence": "L141：在迈锡尼竖穴墓发现的匕首",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "mycenae-shaft-graves",
+    "target": "mycenaean-civilization",
+    "relation_type": "属于",
+    "note": "所属文明。",
+    "evidence": "L135：希腊大陆上短命的迈锡尼",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "nile-valley",
+    "target": "egyptian-civilization",
+    "relation_type": "发源",
+    "note": "文明发源于此。",
+    "evidence": "L98：埃及文明发源于北非尼罗河流域",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "nile-valley",
+    "target": "sumer",
+    "relation_type": "对照",
+    "note": "两地对照的耕地与城市形态。",
+    "evidence": "L98：埃及和苏美尔一样都对肥沃的土地进行精耕细作",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "scandinavia",
+    "target": "urnfield-culture",
+    "relation_type": "受其影响",
+    "note": "本地装饰倾向受该文化影响。",
+    "evidence": "L228：其装饰倾向受到从匈牙利西部延伸到法国东部的瓮棺（Urmfield）文化",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "sumer",
+    "target": "mesopotamia",
+    "relation_type": "属于",
+    "note": "位于其南部。",
+    "evidence": "L13：底格里斯河和幼发拉底河附近的美索不达米亚",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "sumer",
+    "target": "cuneiform",
+    "relation_type": "产生",
+    "note": "文字在此出现。",
+    "evidence": "L34：其中最重要的还是楔形文字的发明",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "sumer",
+    "target": "sumerian-city-state",
+    "relation_type": "包含",
+    "note": "政治单位。",
+    "evidence": "L26：苏美尔文明由大约12个城邦组成",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "tutankhamun-tomb",
+    "target": "egyptian-civilization",
+    "relation_type": "属于",
+    "note": "所属文明与时期。",
+    "evidence": "L118：法老图坦卡蒙（Tutankhamen）统治的新王朝",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "tutankhamun-tomb",
+    "target": "tutankhamun-throne",
+    "relation_type": "出土",
+    "note": "墓中最著名的家具。",
+    "evidence": "L118：其中值得一提的是他的木质王座",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "african-ironworking",
+    "target": "furnace",
+    "relation_type": "相关于",
+    "note": "其设备，年代与产品不符。",
+    "evidence": "L222：而发现的熔炉仅可追溯至公元前800年",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "african-ironworking",
+    "target": "iron",
+    "relation_type": "对照",
+    "note": "同一材料的加工窗口。",
+    "evidence": "L68：这种金属需要先加热软化，然后再打造出形状",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "ancestor-sacrifice",
+    "target": "shang-dynasty",
+    "relation_type": "所属",
+    "note": "所属时代与人群。",
+    "evidence": "L182：殷人信仰他们祖先的力量",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "ancestor-sacrifice",
+    "target": "ding",
+    "relation_type": "使用",
+    "note": "礼器被推定用于此类场合，原文措辞为「极有可能」。",
+    "evidence": "L184：极有可能具备一些礼器功能",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "glazing",
+    "target": "pottery-making",
+    "relation_type": "并列于",
+    "note": "两道工序并列，由不同工匠分担。",
+    "evidence": "L20：制陶和上釉",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "glazing",
+    "target": "mesopotamia",
+    "relation_type": "先例于",
+    "note": "本书把这里的工序分工当作后来希腊同类情况的先例。",
+    "evidence": "L20：美索不达米亚的陶器生产可能是这种劳动分工的先例",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "iron-smelting",
+    "target": "piece-mold-casting",
+    "relation_type": "沿用",
+    "note": "铁器沿用青铜的陶范浇铸成型路线。",
+    "evidence": "L195：铸造方式和青铜一样",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "irrigation",
+    "target": "sumerian-canals",
+    "relation_type": "相关于",
+    "note": "运河是灌溉系统的建成物部分。",
+    "evidence": "L26：由于运河和边界地区贸易增长",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "irrigation",
+    "target": "engineer",
+    "relation_type": "需要",
+    "note": "由技术专家设计。",
+    "evidence": "L28：负责大规模项目设计如灌溉、房屋建筑和城市规划的技术专家",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "levallois-technique",
+    "target": "neanderthal",
+    "relation_type": "使用技术",
+    "note": "原文把该技术与穴居人关联，未给使用痕迹证据。",
+    "evidence": "L55：这种技术与穴居人有关",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "piece-mold-casting",
+    "target": "ding",
+    "relation_type": "用于制作",
+    "note": "鼎是范铸法的产物之一。",
+    "evidence": "L184：一种流行的器型被称作“鼎”",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "piece-mold-casting",
+    "target": "iron-smelting",
+    "relation_type": "被沿用",
+    "note": "冶铁沿用范铸的陶范浇铸路线。",
+    "evidence": "L195：铸造方式和青铜一样，是倒入陶范中塑形的",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "polishing",
+    "target": "adze",
+    "relation_type": "产出",
+    "note": "扁斧的石首由磨制与抛光制成。",
+    "evidence": "L71：斧子头部由像玄武岩的磨制石器制成",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "pottery-making",
+    "target": "pottery-vessel",
+    "relation_type": "产出",
+    "note": "制陶工艺的产出是陶器这一器类。",
+    "evidence": "L78：陶器主要用来做饭和贮存东西",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "pottery-making",
+    "target": "coil-building",
+    "relation_type": "实例",
+    "note": "泥条盘筑是成型环节的一种具体做法。",
+    "evidence": "L78：这是对黏土这一材料的成功运用",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "pottery-making",
+    "target": "ubaid-bowl",
+    "relation_type": "实例",
+    "note": "彩陶成品实例。",
+    "evidence": "S2, L18：图 2.01：奥贝德碗",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "pottery-making",
+    "target": "uruk-ware",
+    "relation_type": "实例",
+    "note": "量产陶器是工序分工的另一实例。",
+    "evidence": "S2, L20：美索不达米亚的陶器生产可能是这种劳动分工的先例",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "seal-engraving",
+    "target": "cylinder-seal",
+    "relation_type": "产出",
+    "note": "工序与成品的关系。",
+    "evidence": "L28：雕刻石印",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "seal-engraving",
+    "target": "pottery-making",
+    "relation_type": "并列于",
+    "note": "同句并列的三个工种。",
+    "evidence": "L28：无论是在制陶、雕刻石印抑或是建造手推车和战车",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "shipbuilding",
+    "target": "trireme",
+    "relation_type": "产出",
+    "note": "该工艺的代表船型。",
+    "evidence": "L85：三排桨座战船是腓尼基船舶中最高效的",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "stone-knapping",
+    "target": "oldowan",
+    "relation_type": "产出",
+    "note": "该工序产出的鳞片石与岩心构成奥杜韦文化的器物组合。",
+    "evidence": "L37：工具制造者用球面的石锤击打岩心以去除其断裂处的碎片",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "book-of-the-dead",
+    "target": "papyrus-scroll",
+    "relation_type": "载体形式",
+    "note": "《死亡之书》以埃及卷轴为载体，是其中最著名的一种。",
+    "evidence": "L108：最著名的埃及卷轴是《死亡之书》",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "kaogongji",
+    "target": "piece-mold-casting",
+    "relation_type": "记载",
+    "note": "金属工属《考工记》所列六类三十种工作之一，其工艺与本章所记范铸法同类。",
+    "evidence": "L197：包括木匠、金属工、皮革工、瓷器工、画师和雕刻师",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "homo-habilis",
+    "target": "oldowan",
+    "relation_type": "使用技术",
+    "note": "原文把奥杜韦工具制造与能人直接关联，未区分制造者究竟是哪一个分类单元。",
+    "evidence": "L35：与“能人”以及亚种东非直立人、直立猿人相关的石器工具制造被考古学家称为奥杜韦文化",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "homo-sapiens",
+    "target": "aurignacian",
+    "relation_type": "制造",
+    "note": "原文把奥瑞纳工具归给迁徙到欧洲的智人。",
+    "evidence": "L57：在那段时期迁徙到欧洲的智人制造了这些工具",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "neanderthal",
+    "target": "levallois-technique",
+    "relation_type": "使用技术",
+    "note": "原文直接说明勒瓦卢瓦技术与穴居人相关，未给使用痕迹证据。",
+    "evidence": "L55：这种技术与穴居人有关",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "bronze-inscription",
+    "target": "oracle-bone-script",
+    "relation_type": "区别于",
+    "note": "同代两种文字，以载体相区别。",
+    "evidence": "L201：用以区分金文（青铜器上的文字)",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "bronze-inscription",
+    "target": "ding",
+    "relation_type": "刻写于",
+    "note": "鼎是金文的主要载体之一。",
+    "evidence": "L201：雕镌在鼎等青铜器上的文字",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "bronze",
+    "target": "bronze-blade",
+    "relation_type": "制成",
+    "note": "其制品之一。",
+    "evidence": "L24：苏美尔人引进了一种青铜刀片",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "bronze",
+    "target": "iron",
+    "relation_type": "对照",
+    "note": "同句并列的两种材料。",
+    "evidence": "L7：使用青铜和铁的多种制器技艺",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "civilization",
+    "target": "sumerian-civilization",
+    "relation_type": "实例",
+    "note": "苏美尔是本书举出的首个文明实例。",
+    "evidence": "S2, L13：美索不达米亚南部的苏美尔是首个出现文字的早期文明地",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "civilization",
+    "target": "prehistory",
+    "relation_type": "上位概念",
+    "note": "文明的出现是史前史的分界点。",
+    "evidence": "L13：石器时代的结束在时间上大致与可称为“文明”社会的出现是一致的",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "composite-tool",
+    "target": "plow",
+    "relation_type": "实例",
+    "note": "原文点名的实例。",
+    "evidence": "L24：犁还可能是第一个由动物而非人类驱动的复合工具",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "composite-tool",
+    "target": "弓箭（Bow and arrow）",
+    "relation_type": "对照",
+    "note": "弓箭亦是复合工具，但原文未直接如此称呼。",
+    "evidence": "L24：这对于农耕的重要性相当于弓箭对于狩猎的重要性",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": true
+  },
+  {
+    "source": "craftsman",
+    "target": "social-stratification",
+    "relation_type": "上位",
+    "note": "工匠的位置由阶层体系给出。",
+    "evidence": "L28：属于中间阶层",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "cretan-script",
+    "target": "linear-a",
+    "relation_type": "包含",
+    "note": "阶段之一。",
+    "evidence": "L143：一种被称作“线形文字A”的连续音节文字",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "cretan-script",
+    "target": "linear-b",
+    "relation_type": "包含",
+    "note": "阶段之一，已被释读。",
+    "evidence": "L143：即“线形文字B”于公元前1450年左右出现",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "cuneiform",
+    "target": "clay-tablet",
+    "relation_type": "书写于",
+    "note": "楔形文字刻写在湿黏土（泥板）上。",
+    "evidence": "L36：记录员都是用芦苇笔在湿黏土上刻写楔形文字",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "demotic",
+    "target": "hieratic",
+    "relation_type": "简化于",
+    "note": "在祭祀体之后出现。",
+    "evidence": "L106：之后出现的更受欢迎且更容易驾驭的书写形式",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "demotic",
+    "target": "egyptian-hieroglyphs",
+    "relation_type": "属于",
+    "note": "同属埃及文字系统。",
+    "evidence": "L104：他们设计了一种象形文字系统",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "egyptian-hieroglyphs",
+    "target": "papyrus-scroll",
+    "relation_type": "书写于",
+    "note": "卷轴以祭祀体象形文字书写。",
+    "evidence": "L106：记录员在上面用最早被称为“祭祀体”（hieratic）的流线型象形文字来记录文本",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "engineer",
+    "target": "architect",
+    "relation_type": "并列于",
+    "note": "原文一处连写，未分职；本条不替它分。",
+    "evidence": "L102：其建筑师和工程师设计了",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "engineer",
+    "target": "egyptian-temples",
+    "relation_type": "相关于",
+    "note": "所设计对象之一。",
+    "evidence": "L102：设计了不朽的神庙、金字塔、陵墓和方尖碑",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "first-dynasty",
+    "target": "egyptian-civilization",
+    "relation_type": "属于",
+    "note": "早期王朝的第一段。",
+    "evidence": "L98：公元前3100年至公元前2700年的早期王朝",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "first-dynasty",
+    "target": "egyptian-hieroglyphs",
+    "relation_type": "同期于",
+    "note": "文字的最早年代落在此期。",
+    "evidence": "L104：最早的象形文字可以追溯至公元前3100年左右的第一王朝早期",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "fourth-dynasty",
+    "target": "egyptian-civilization",
+    "relation_type": "属于",
+    "note": "属古王朝一段。",
+    "evidence": "L98：公元前2700年至公元前1069年间的古王朝、中王朝和新王朝",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "fourth-dynasty",
+    "target": "hetepheres",
+    "relation_type": "同期于",
+    "note": "所居时代。",
+    "evidence": "L118：王后赫特弗瑞丝生活的第四王朝",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "hieratic",
+    "target": "egyptian-hieroglyphs",
+    "relation_type": "简化于",
+    "note": "由象形文字草写而来。",
+    "evidence": "L106：流线型象形文字",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "hieratic",
+    "target": "demotic",
+    "relation_type": "先于",
+    "note": "其后出现世俗体。",
+    "evidence": "L106：之后出现的更受欢迎且更容易驾驭的书写形式",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "hieratic",
+    "target": "papyrus-scroll",
+    "relation_type": "书写于",
+    "note": "载体。",
+    "evidence": "L106：其过渡形式是埃及卷轴",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "image",
+    "target": "signboard",
+    "relation_type": "载体",
+    "note": "图像的公共载体之一。",
+    "evidence": "L23：悬挂在店铺上方公共标示牌上的图像",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "image",
+    "target": "public-statue",
+    "relation_type": "载体",
+    "note": "图像的公共载体之一。",
+    "evidence": "L23：通过雕像和神殿中楣的绘画",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "invention",
+    "target": "rome",
+    "relation_type": "表现为",
+    "note": "发明在罗马的表现形式。",
+    "evidence": "L11：罗马人把工程设计视为发明的一种形式",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "iron",
+    "target": "iron-smelting",
+    "relation_type": "相关工艺",
+    "note": "冶铁是把矿石变成铁材料的工艺。",
+    "evidence": "L68：这种金属需要先加热软化，然后再打造出形状",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "iron",
+    "target": "blacksmith",
+    "relation_type": "相关角色",
+    "note": "加工铁的工匠；另有独立卡片。",
+    "evidence": "L68：铁匠和陶瓷艺人一样",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "jeweller",
+    "target": "metalworker",
+    "relation_type": "并列于",
+    "note": "原文并列的两个工种。",
+    "evidence": "L159：以及金属工、首饰工劳作的遗迹",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "jeweller",
+    "target": "indus-valley-civilization",
+    "relation_type": "所属",
+    "note": "所属文明。",
+    "evidence": "L159：在印度河流域工作的考古学家们发掘出了手工艺工坊的遗迹",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "king",
+    "target": "priest",
+    "relation_type": "并列于",
+    "note": "同句并列。",
+    "evidence": "L26：用以供奉城邦的保护神、祭司和国王",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "king",
+    "target": "power-hierarchy",
+    "relation_type": "相关于",
+    "note": "四层等级中的顶层。",
+    "evidence": "L28：他们都是以国王和祭司为阶级社会的最高阶层",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "large-seal",
+    "target": "small-seal",
+    "relation_type": "发展为",
+    "note": "大篆是秦统一之前的主要书体，小篆是其后的统一字体。",
+    "evidence": "L210：这一阶段的文字叫作“小篆”",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "linear-a",
+    "target": "linear-b",
+    "relation_type": "后续版本",
+    "note": "版本先后关系。",
+    "evidence": "L143：其后来的版本，即“线形文字B”",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "linear-b",
+    "target": "linear-a",
+    "relation_type": "前身",
+    "note": "版本先后关系。",
+    "evidence": "L143：其后来的版本",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "machine",
+    "target": "陶轮与制陶快轮",
+    "relation_type": "实例",
+    "note": "快轮卡已建，见器物类下的机器子类。",
+    "evidence": "L30：应用变速轮原理的制陶快轮",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": true
+  },
+  {
+    "source": "market-economy",
+    "target": "coin",
+    "relation_type": "包含",
+    "note": "四要素之一。",
+    "evidence": "L70：以钱币作为财富象征的符号体系",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "market-economy",
+    "target": "writing",
+    "relation_type": "包含",
+    "note": "四要素之一。",
+    "evidence": "L70：文字的发明",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "mesolithic",
+    "target": "three-age-system",
+    "relation_type": "属于",
+    "note": "本分期是石器时代内部三段之一。",
+    "evidence": "L63：学者们将石器时代进一步划分为三个部分",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "metalworker",
+    "target": "indus-valley-civilization",
+    "relation_type": "所属",
+    "note": "所属文明。",
+    "evidence": "L159：在印度河流域工作的考古学家们发掘出了手工艺工坊的遗迹",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "metalworker",
+    "target": "",
+    "relation_type": "并列于",
+    "note": "原文并列的两个工种；首饰工尚无卡片，故不建链。",
+    "evidence": "L159：以及金属工、首饰工劳作的遗迹",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": true
+  },
+  {
+    "source": "migration-period",
+    "target": "germanic-iron-age",
+    "relation_type": "别称对应",
+    "note": "原文把两者当作同一时期的不同称呼；两处已分别建卡，此处建立别称对应关系。",
+    "evidence": "L120：罗马铁器时代之后是日耳曼铁器时代，亦被称为欧洲民族大迁徙时期",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "mode-3",
+    "target": "acheulean",
+    "relation_type": "演变自",
+    "note": "原文明言该模式由阿舍利石器演变而来。",
+    "evidence": "L55：由阿舍利石器演变而来",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "mode-3",
+    "target": "neanderthal",
+    "relation_type": "相关",
+    "note": "原文把该技术与穴居人相连；穴居人在本章即尼安德特人。",
+    "evidence": "L55：这种技术与穴居人有关",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "mode-4",
+    "target": "aurignacian",
+    "relation_type": "属于",
+    "note": "原文把该模式工具与奥瑞纳文化相连。",
+    "evidence": "L57：奥瑞纳（Aurignacian）文化有关",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "mode-4",
+    "target": "homo-sapiens",
+    "relation_type": "制造者",
+    "note": "原文把工具制造归给迁入欧洲的智人。",
+    "evidence": "L57：在那段时期迁徙到欧洲的智人制造了这些工具",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "money",
+    "target": "印章（Seal）",
+    "relation_type": "形制来源",
+    "note": "印章卡见圆柱印章。",
+    "evidence": "L54：它秉承于苏美尔印章的外形",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": true
+  },
+  {
+    "source": "neolithic",
+    "target": "three-age-system",
+    "relation_type": "属于",
+    "note": "本分期是石器时代内部三段之末。",
+    "evidence": "L63：学者们将石器时代进一步划分为三个部分",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "oracle-bone-script",
+    "target": "writing",
+    "relation_type": "刻写于",
+    "note": "甲骨文是中国首个文字记载，属文字主题的中国实例。",
+    "evidence": "L201：中国首个文字记载出现在商朝",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "oracle-bone-script",
+    "target": "bronze-inscription",
+    "relation_type": "区别于",
+    "note": "以载体区分：骨甲对青铜器。",
+    "evidence": "L201：用以区分金文",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "paleolithic",
+    "target": "three-age-system",
+    "relation_type": "属于",
+    "note": "本分期是石器时代内部三段之一，上位为三时代系统。",
+    "evidence": "L63：学者们将石器时代进一步划分为三个部分",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "papyrus",
+    "target": "papyrus-scroll",
+    "relation_type": "材料",
+    "note": "埃及卷轴以纸莎草为材料。",
+    "evidence": "L106：这种材料是将纸莎草植物编制成薄条带",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "phoenician-alphabet",
+    "target": "ahiram-sarcophagus",
+    "relation_type": "刻于",
+    "note": "现存最早的腓尼基字母实物。",
+    "evidence": "L90：刻有腓尼基铭文",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "power-hierarchy",
+    "target": "sumerian-city-state",
+    "relation_type": "所属",
+    "note": "该体制是苏美尔城邦的社会结构。",
+    "evidence": "L26：每个城邦都有各自的神庙，用以供奉城邦的保护神、祭司和国王",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "power-hierarchy",
+    "target": "craftsman",
+    "relation_type": "邻近",
+    "note": "工匠在这一等级中属中间阶层。",
+    "evidence": "L28：而农民、工匠和涉及设计的其他人则处于二者之间",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "priest",
+    "target": "sumerian-temple",
+    "relation_type": "服务于",
+    "note": "其活动的机构场所。",
+    "evidence": "L26：每个城邦都有各自的神庙",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "priest",
+    "target": "king",
+    "relation_type": "并列于",
+    "note": "原文在同一句里并列，未给两者的关系。",
+    "evidence": "L26：用以供奉城邦的保护神、祭司和国王",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "qin-dynasty",
+    "target": "zhou-dynasty",
+    "relation_type": "取代",
+    "note": "所取代的王朝。",
+    "evidence": "L199：随着周朝的衰败，其取代者秦朝",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "qin-dynasty",
+    "target": "法家（Legalism）",
+    "relation_type": "采用",
+    "note": "法家尚无卡片，故不建链。",
+    "evidence": "L199：秦朝通过法家的改革变得强大起来",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": true
+  },
+  {
+    "source": "qiqu-pattern",
+    "target": "zhou-dynasty",
+    "relation_type": "属于",
+    "note": "所属时代。",
+    "evidence": "L193：窃曲纹",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "qiqu-pattern",
+    "target": "taotie",
+    "relation_type": "并列于",
+    "note": "同属青铜器纹饰体系，但饕餮属商，窃曲属周。",
+    "evidence": "L193：纹饰，即龙纹、动物纹和精致的窃曲纹",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "red-figure-black-figure",
+    "target": "amphora",
+    "relation_type": "用于",
+    "note": "绘制于陶器表面。",
+    "evidence": "L25：他们根据常规在陶土花瓶上创作图像",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "regular-script",
+    "target": "small-seal",
+    "relation_type": "承接",
+    "note": "楷书是接在小篆之后的最后阶段字体。",
+    "evidence": "L210：最后一阶段字体被称为“真书”或“楷书”",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "sculptor",
+    "target": "egyptian-hieroglyphs",
+    "relation_type": "并列于",
+    "note": "所铭刻的对象。",
+    "evidence": "L102：在石头上铭刻图像、象形文字和埃及文字形式字符",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "sculptor",
+    "target": "egyptian-temples",
+    "relation_type": "相关于",
+    "note": "其工作以建筑完工为前提。",
+    "evidence": "L102：建筑一旦完工就给各式工匠创造了机会",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "shang-dynasty",
+    "target": "erligang-culture",
+    "relation_type": "接续",
+    "note": "考古学文化层与王朝层的对应关系，原文未直接等同。",
+    "evidence": "L180：青铜器制造在二里头文化之后的二里岗文化",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "shang-dynasty",
+    "target": "zhou-dynasty",
+    "relation_type": "先于",
+    "note": "下一王朝。",
+    "evidence": "L186：继商朝之后，周朝（公元前1046—公元前256年）",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "shipwright",
+    "target": "shipbuilding",
+    "relation_type": "执行工艺",
+    "note": "角色与工艺分列两卡。",
+    "evidence": "L80：船舶设计师和建造者",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "silk",
+    "target": "longshan-culture",
+    "relation_type": "所属",
+    "note": "本书所记的最早生产者。",
+    "evidence": "L172：龙山人还通过饲养和驯化桑蚕来生产丝绸",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "small-seal",
+    "target": "large-seal",
+    "relation_type": "承接",
+    "note": "小篆是秦始皇统一后的字体，前一大篆为其直接前身。",
+    "evidence": "L210：比之前的字体更为抽象",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "small-seal",
+    "target": "regular-script",
+    "relation_type": "发展为",
+    "note": "小篆之后是楷书这一最后阶段。",
+    "evidence": "L210：最后一阶段字体被称为“真书”或“楷书”",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "taotie",
+    "target": "ding",
+    "relation_type": "描述",
+    "note": "饕餮所指的兽面是鼎面装饰题材之一。",
+    "evidence": "L184：包括人物肖像、抽象纹饰和兽面",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "three-age-system",
+    "target": "thomsen",
+    "relation_type": "提出者",
+    "note": "原文把三时代系统的总结归给托姆森。",
+    "evidence": "L61：丹麦考古学家、克里斯蒂安斯泰恩森·托姆森",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "trade-network",
+    "target": "ubaid-civilization",
+    "relation_type": "所属",
+    "note": "建立者。",
+    "evidence": "L15：奥贝德人建立了一个聚居社会",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "trade-network",
+    "target": "painted-pottery",
+    "relation_type": "促成",
+    "note": "同段并列的产物。",
+    "evidence": "L15：在奥贝德时期，工匠们创造了彩陶",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "urban-society",
+    "target": "civilization",
+    "relation_type": "定义",
+    "note": "文明的操作性定义。",
+    "evidence": "L11：“文明”这个术语大体上是指有高度内部组织结构的城市社会",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "urban-society",
+    "target": "division-of-labour",
+    "relation_type": "包含",
+    "note": "四项判据之一。",
+    "evidence": "L11：包含社会阶级、法律、贸易和劳动分工",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "variable-speed-wheel",
+    "target": "fast-wheel",
+    "relation_type": "应用",
+    "note": "该原理的器物载体。",
+    "evidence": "L30：是否引入了应用变速轮原理的制陶快轮",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "variable-speed-wheel",
+    "target": "machine",
+    "relation_type": "区分",
+    "note": "该原理正是机器判据的来源。",
+    "evidence": "L30：从机械过程中产生能量",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "warring-states",
+    "target": "zhou-dynasty",
+    "relation_type": "属于",
+    "note": "周代的后段。",
+    "evidence": "L199：周代末期，即战国时代",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "warring-states",
+    "target": "qin-dynasty",
+    "relation_type": "先于",
+    "note": "秦出于战国兼并。",
+    "evidence": "L199：随着周朝的衰败，其取代者秦朝",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "writing",
+    "target": "cuneiform",
+    "relation_type": "包含",
+    "note": "楔形文字是本章判定最早有记载的文字，属文字的下位系统。",
+    "evidence": "L34：学者们认为楔形文字是最早有记载的文字",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "writing",
+    "target": "egyptian-hieroglyphs",
+    "relation_type": "包含",
+    "note": "埃及自创的象形系统，与楔形文字同属早期文字而分途。",
+    "evidence": "L104：埃及人并没有采用楔形文字发展成的抽象音标符号",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "writing",
+    "target": "oracle-bone-script",
+    "relation_type": "包含",
+    "note": "中国一侧最早的文字记载。",
+    "evidence": "L201：中国首个文字记载出现在商朝",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "xia-dynasty",
+    "target": "longshan-culture",
+    "relation_type": "重叠于",
+    "note": "王朝纪年与考古学文化年代重叠，原文明确点出。",
+    "evidence": "L174：与龙山文化的年代有所重叠",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "xia-dynasty",
+    "target": "shang-dynasty",
+    "relation_type": "先于",
+    "note": "传统序列中的前一王朝。",
+    "evidence": "L174：中国第一个朝代是公元前2070至公元前1600年的夏朝",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "zhou-dynasty",
+    "target": "shang-dynasty",
+    "relation_type": "接续",
+    "note": "上一王朝。",
+    "evidence": "L186：继商朝之后，周朝",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "zhou-dynasty",
+    "target": "kaogongji",
+    "relation_type": "产生",
+    "note": "周代的手工业文献。",
+    "evidence": "L197：周代的《考工记》（工匠检测记录）是中国手工业史上最早的书籍",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "franco-cantabrian-cave-painting",
+    "target": "tassili-n-ajjer-herding-images",
+    "relation_type": "比较",
+    "note": "原文以本群为参照说明阿杰尔高原图像：同为人物与动物，题材改为畜牧而非狩猎。",
+    "evidence": "L94：与拉斯科洞窟壁画和阿尔塔米拉壁画一样",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "public-statue",
+    "target": "image",
+    "relation_type": "承载",
+    "note": "图像的公共载体之一。",
+    "evidence": "L23：通过雕像和神殿中楣的绘画",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  },
+  {
+    "source": "tassili-n-ajjer-herding-images",
+    "target": "franco-cantabrian-cave-painting",
+    "relation_type": "比较",
+    "note": "同段并列，题材由狩猎改为畜牧，是原文唯一的跨期图像比较。",
+    "evidence": "L94：与拉斯科洞窟壁画和阿尔塔米拉壁画一样",
+    "relation_source": "explicit",
+    "review_status": "evidence_backed_relation",
+    "dangling": false
+  }
+]

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>层级结构 — THE MORRIS ATLAS</title>
+<link rel="stylesheet" href="../assets/theme.css">
+<style>
+main{max-width:1200px;margin:0 auto;padding:30px 24px 60px}
+.row{display:grid;grid-template-columns:190px 1fr;gap:16px;margin-bottom:18px;background:var(--panel);
+  border:1px solid var(--line);border-radius:16px;padding:20px;backdrop-filter:blur(12px)}
+.row h3{margin:0;font-size:14px;color:#fff;letter-spacing:.5px}
+.row h3 small{display:block;color:var(--txt3);font-size:10px;margin-top:6px;letter-spacing:1px}
+.bars{display:flex;flex-direction:column;gap:6px}
+.bar{display:grid;grid-template-columns:140px 1fr 55px;gap:10px;align-items:center;font-size:11px;color:var(--txt2)}
+.bar .track{background:rgba(124,92,255,.1);border-radius:6px;height:12px;overflow:hidden}
+.bar .fill{height:100%;background:var(--grad);border-radius:6px;box-shadow:0 0 10px rgba(124,92,255,.5)}
+.bar b{text-align:right;font-weight:500;color:var(--cyan)}
+.chapters{display:grid;grid-template-columns:repeat(auto-fill,minmax(88px,1fr));gap:8px}
+.ch{background:rgba(124,92,255,.08);border:1px solid var(--line);border-radius:9px;padding:9px;
+  text-align:center;font-size:10.5px;cursor:pointer;color:var(--txt2);transition:.2s}
+.ch:hover{border-color:var(--violet);background:rgba(124,92,255,.2);transform:translateY(-2px)}
+.ch b{display:block;font-size:14px;color:var(--cyan);margin-bottom:2px}
+.note{font-size:11px;color:var(--txt3);margin-top:10px;line-height:1.7}
+a{color:var(--cyan)}
+</style>
+</head>
+<body>
+<header><div class="nav">
+  <div class="brand"><span class="orb"></span><b>THE MORRIS ATLAS</b><small>手的复权</small></div>
+  <a href="../index.html">首页</a>
+  <a href="../knowledge-graph.html">专题星图</a>
+  <a href="../concept-table.html">概念体系</a>
+  <a href="index.html">知识元索引</a>
+  <a href="hierarchy.html" class="active">层级结构</a>
+</div></header>
+<main>
+  <div class="hero" style="padding:16px 0 8px;text-align:left">
+    <div class="kicker">HIERARCHY</div><h1 style="font-size:36px">层级结构</h1>
+    <p class="desc" style="margin:6px 0 0;text-align:left">章 → 类型 → 子类 → 知识元，四层下钻。</p>
+  </div>
+  <div class="row"><h3>第一层 · 37 章<small>点击跳转该章知识元</small></h3><div class="chapters" id="chapters"></div></div>
+  <div class="row"><h3>第二层 · 12 类实体<small>按实体类型统计</small></h3><div class="bars" id="types"></div></div>
+  <div class="row"><h3>第三层 · 子类<small>实际用到的子类（前 40）</small></h3><div class="bars" id="subs"></div></div>
+  <div class="row"><h3>第四层 · 知识元<small>全量条目检索</small></h3><div>
+    <p style="color:var(--txt2);font-size:12.5px;line-height:1.8">共 <b id="total" style="color:var(--cyan)">…</b> 条知识元。点上方任一层，到<a href="index.html">知识元索引</a>按章 / 按类型检索具体条目；每条都有原文行号与逐字引文。</p>
+    <p class="note">本页的「层级」是文献章节 + 类型体系，不是人工主题树；每一层都从卡片字段自动统计，避免主观分层造成口径漂移。</p>
+  </div></div>
+</main>
+<script>
+const CN={person:'人物',institution:'机构',publication:'文献',artifact:'器物',term:'术语概念',place:'地点',event:'事件',structure:'建筑',work:'作品',culture:'文化',procedure:'工艺技术',species:'物种'};
+const $=id=>document.getElementById(id);
+fetch('../data/statistics.json').then(s=>s.json()).then(s=>{
+  $('total').textContent=s.total_nodes.toLocaleString();
+  const mxT=Math.max(...Object.values(s.by_type));
+  $('types').innerHTML=Object.entries(s.by_type).map(([t,c])=>bar(CN[t]||t,c,mxT)).join('');
+  const sub=Object.entries(s.by_sub_type).slice(0,40),mxS=Math.max(...sub.map(x=>x[1]));
+  $('subs').innerHTML=sub.map(([t,c])=>bar(t,c,mxS)).join('');
+  $('chapters').innerHTML=Object.entries(s.by_chapter).map(([c,n])=>
+    `<div class="ch" onclick="location.href='index.html?chapter=${c}'"><b>${c}</b>${n} 条</div>`).join('');
+}).catch(()=>{});
+function bar(label,n,mx){return `<div class="bar"><span>${label}</span><div class="track"><div class="fill" style="width:${Math.max(2,n/mx*100)}%"></div></div><b>${n}</b></div>`}
+</script>
+</body>
+</html>

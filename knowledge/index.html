@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>知识元索引 — THE MORRIS ATLAS</title>
+<link rel="stylesheet" href="../assets/theme.css">
+<style>
+body{overflow:auto}
+.bar{padding:14px 20px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;
+  background:rgba(7,9,18,.7);border-bottom:1px solid var(--line);position:sticky;top:60px;z-index:20;backdrop-filter:blur(12px)}
+input[type=search]{min-width:280px}
+button{padding:9px 14px;border:1px solid var(--line2);border-radius:8px;cursor:pointer;font-size:12px;
+  background:rgba(124,92,255,.12);color:var(--txt)}
+button:hover{border-color:var(--violet);background:rgba(124,92,255,.22)}
+main{max-width:1250px;margin:20px auto;padding:0 20px}
+.pill{background:rgba(124,92,255,.15);border:1px solid rgba(139,92,255,.25);
+  border-radius:20px;padding:2px 9px;font-size:10.5px;white-space:nowrap;color:#cbb8ff}
+.meta{font-size:10.5px;color:var(--txt3)}
+#count{font-size:11.5px;color:var(--cyan)}
+.pager{display:flex;gap:10px;justify-content:center;align-items:center;margin:22px 0}
+</style>
+</head>
+<body>
+<header><div class="nav">
+  <div class="brand"><span class="orb"></span><b>THE MORRIS ATLAS</b><small>手的复权</small></div>
+  <a href="../index.html">首页</a>
+  <a href="../knowledge-graph.html">专题星图</a>
+  <a href="../concept-table.html">概念体系</a>
+  <a href="index.html" class="active">知识元索引</a>
+  <a href="hierarchy.html">层级结构</a>
+  <span class="spacer"></span><span class="badge">12,200 条</span>
+</div></header>
+<div class="bar">
+  <input type="search" id="q" placeholder="搜索题名 / 英文名 / 摘要 / 出处…">
+  <select id="type"><option value="">全部类型</option></select>
+  <select id="chapter"><option value="">全部章节</option></select>
+  <button id="reset">重置</button>
+  <span id="count">加载中…</span>
+</div>
+<main>
+  <div class="panel" style="padding:0;overflow:hidden">
+    <div class="scroll" style="max-height:74vh">
+      <table>
+        <thead><tr><th style="width:22%">题名</th><th style="width:9%">类型</th><th style="width:12%">子类</th><th style="width:6%">章</th><th style="width:6%">行</th><th>一句话摘要 / 出处</th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+  </div>
+  <div class="pager"><button id="prev">← 上一页</button><span id="page"></span><button id="next">下一页 →</button></div>
+</main>
+<script>
+const CN={person:'人物',institution:'机构',publication:'文献',artifact:'器物',term:'术语概念',place:'地点',event:'事件',structure:'建筑',work:'作品',culture:'文化',procedure:'工艺技术',species:'物种'};
+let all=[],page=0,size=100;
+const $=id=>document.getElementById(id);
+fetch('../data/knowledge-index-slim.json').then(r=>r.json()).then(d=>{
+  all=d;
+  const ts=new Set(),cs=new Set();
+  d.forEach(n=>{ts.add(n.y);if(n.c)cs.add(n.c)});
+  $('type').innerHTML+=[...ts].sort().map(t=>`<option value="${t}">${CN[t]||t}</option>`).join('');
+  $('chapter').innerHTML+=[...cs].sort((a,b)=>a-b).map(c=>`<option value="${c}">第 ${c} 章</option>`).join('');
+  const pre=new URLSearchParams(location.search).get('chapter');
+  if(pre) $('chapter').value=pre;
+  render();
+});
+function filtered(){
+  const q=$('q').value.trim().toLowerCase(),t=$('type').value,c=$('chapter').value;
+  return all.filter(n=>(!t||n.y===t)&&(!c||String(n.c)===c)&&
+    (!q||[n.t,n.e,n.m,n.q].some(x=>String(x||'').toLowerCase().includes(q))));
+}
+function render(){
+  const rows=filtered(),pages=Math.max(1,Math.ceil(rows.length/size));
+  if(page>=pages)page=pages-1;
+  const slice=rows.slice(page*size,(page+1)*size);
+  $('rows').innerHTML=slice.map(n=>`<tr>
+    <td><b>${esc(n.t)}</b><br><span class="meta">${esc(n.e)}</span></td>
+    <td><span class="pill">${CN[n.y]||n.y}</span></td><td>${esc(n.s)}</td>
+    <td>${n.c||'—'}</td><td>${n.l||'—'}</td>
+    <td>${esc(n.m)}<br><span class="meta">${esc(n.q)}</span></td></tr>`).join('');
+  $('count').textContent=`命中 ${rows.length.toLocaleString()} 条 · 第 ${page+1}/${pages} 页`;
+  $('page').textContent=`${page+1} / ${pages}`;
+}
+function esc(s){return String(s||'').replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]))}
+['q','type','chapter'].forEach(id=>$(id).addEventListener('input',()=>{page=0;render()}));
+$('reset').onclick=()=>{$('q').value='';$('type').value='';$('chapter').value='';page=0;render()};
+$('prev').onclick=()=>{if(page>0){page--;render()}};
+$('next').onclick=()=>{page++;render()};
+</script>
+</body>
+</html>
