@@ -6,16 +6,18 @@
 
 ## 在线入口（GitHub Pages）
 
+**[点击进入「知识星系 · 3D 轨道知识球」](https://2509516554-arch.github.io/Information-and-literature/)**
+
 > 仓库名：`Information-and-literature`（所有者 `2509516554-arch`）。
 
 | 入口    | 本地文件                       | GitHub Pages 地址                                                          |
 | ----- | -------------------------- | ------------------------------------------------------------------------ |
-| 星系首页 | `index.html`               | `https://2509516554-arch.github.io/Information-and-literature/`                         |
-| 3D 轨道 | `galaxies.html`            | `https://2509516554-arch.github.io/Information-and-literature/galaxies.html`            |
-| 白色外晕（旧版） | `galaxies-white-halo.html` | `https://2509516554-arch.github.io/Information-and-literature/galaxies-white-halo.html` |
-| 分类体系 | `concept-table.html`       | `https://2509516554-arch.github.io/Information-and-literature/concept-table.html`       |
-| 知识元索引 | `knowledge/index.html`     | `https://2509516554-arch.github.io/Information-and-literature/knowledge/index.html`     |
-| 层级结构 | `knowledge/hierarchy.html` | `https://2509516554-arch.github.io/Information-and-literature/knowledge/hierarchy.html` |
+| 星系首页 | `index.html`               | <https://2509516554-arch.github.io/Information-and-literature/>                         |
+| 3D 轨道 | `galaxies.html`            | <https://2509516554-arch.github.io/Information-and-literature/galaxies.html>            |
+| 白色外晕（旧版） | `galaxies-white-halo.html` | <https://2509516554-arch.github.io/Information-and-literature/galaxies-white-halo.html> |
+| 分类体系 | `concept-table.html`       | <https://2509516554-arch.github.io/Information-and-literature/concept-table.html>       |
+| 知识元索引 | `knowledge/index.html`     | <https://2509516554-arch.github.io/Information-and-literature/knowledge/index.html>     |
+| 层级结构 | `knowledge/hierarchy.html` | <https://2509516554-arch.github.io/Information-and-literature/knowledge/hierarchy.html> |
 
 **图谱操作**：单击球内细点看出处（题名/类型/子类/行号/逐字引文），单击球体筛选该类，拖拽转动视角，滚轮缩放，双击球体聚焦，可暂停旋绕；顶部按 12 类筛选高亮、按题名/英文/标签搜索。
 
@@ -57,13 +59,13 @@ PDF 文本抽取 → 规则化清洗 → 逐章清点 → 边界审计 → 生�
 - **著录规范**：每句正文挂 `[S1, L行号]`；引文必须是原文逐字子串；正文里的阿拉伯数字与拉丁词若不在引文内，整批拒绝。
 - **消歧原则**：同名不同对象加括号限定；同一对象跨章合并为多来源卡；差额只能写进 allowlist 的 `entries` 键。
 - **分类体系**：12 类实体（person / institution / publication / artifact / term / place / event / structure / work / culture / procedure / species），118 个子类；类型由「它回答什么问题」决定，不由词形决定。
-- **关系类型**：按原文表述记录（属于 / 所属 / 包含 / 实例 / 并列于 / 先于 / 发展为 / 取代 / 继承 / 产出 等 123 种），详见 [概念表](concept-table.html)。
+- **关系类型**：按原文表述记录（属于 / 所属 / 包含 / 实例 / 并列于 / 先于 / 发展为 / 取代 / 继承 / 产出 等 123 种），详见 [概念表](https://2509516554-arch.github.io/Information-and-literature/concept-table.html)。
 
 ## 四、成果与有效性
 
 - **星系成果**：精选 431 颗细点知识元，聚成 12 颗轨道知识球 / 116 子类（不按章节）；每颗来自真实卡片，带原文引文与行号。
 - **全库量化**：12,200 知识元、268 条有效显式关系、37 章、12 类、118 子类。全库校验 0 错误 0 警告；55 项自测通过；跨章检查无撞名。
-- **图谱可视化**：[3D 轨道](galaxies.html) 用 Canvas 伪 3D 投影——中央绿青线框球由 495 个点与细线构成，十二颗知识球沿各自倾斜轨道公转，2,484 个球面填充点 + 431 颗可点细点形成点阵球体，1,100 个深空尘点提供纵深；支持 12 类筛选、搜索、点击看详情、双击聚焦、拖拽转视角、滚轮缩放、暂停旋绕。轨道为极淡灰青细线，点径约 1px。
+- **图谱可视化**：[3D 轨道](https://2509516554-arch.github.io/Information-and-literature/galaxies.html) 用 Canvas 伪 3D 投影——中央绿青线框球由 495 个点与细线构成，十二颗知识球沿各自倾斜轨道公转，2,484 个球面填充点 + 431 颗可点细点形成点阵球体，1,100 个深空尘点提供纵深；支持 12 类筛选、搜索、点击看详情、双击聚焦、拖拽转视角、滚轮缩放、暂停旋绕。轨道为极淡灰青细线，点径约 1px。
 - **人工抽检**：建库中修掉 B04 类型误判（期刊《新文化》）、G03 同名判重（《广告》书 vs 月刊）、D03 重复登记（参考文献重复人名）等；18 条悬空关系已标记未计入有效边。知识球精选按子类轮询抽取，同类细点落在同一颗球，保证小类也有代表。
 - **知识发现能力**：球体密度与轨道远近直观呈现知识分布——人物/机构在外圈且球体较大，工艺/物种靠近中心且球体较小；配合全库关系网可见显式师承/演变链；索引支持跨章按类型检索，用于考察概念流变与互文。
 
@@ -90,7 +92,7 @@ PDF 文本抽取 → 规则化清洗 → 逐章清点 → 边界审计 → 生�
 | 图2 | `figures/galaxy_fig2.svg` | 中央知识球与内圈小类特写 |
 | 图3 | `figures/galaxy_fig3.svg` | 十二类知识元规模对比（对数刻度） |
 
-另有 `figures/preview-3d-orbits.png` 位图预览；`figures/galaxy_fig1-white-halo.svg`、`figures/galaxy_fig2-white-halo.svg` 为上一版白色外晕插图，保留备查。三张主图均为矢量 SVG，Word / LaTeX / 浏览器均可直接插入；交互版见 `galaxies.html`。
+另有 `figures/preview-3d-orbits.png` 位图预览；`figures/galaxy_fig1-white-halo.svg`、`figures/galaxy_fig2-white-halo.svg` 为上一版白色外晕插图，保留备查。三张主图均为矢量 SVG，Word / LaTeX / 浏览器均可直接插入；交互版见 [3D 轨道知识球](https://2509516554-arch.github.io/Information-and-literature/galaxies.html)。
 
 ## 许可与引用
 
