@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 # 网络恢复后执行：把本目录推送到 GitHub Pages 仓库
-# 用法：bash push_to_github.sh information
+# 用法：bash push_to_github.sh Information-and-literature
 set -e
-REPO_NAME="${1:-information}"
+REPO_NAME="${1:-Information-and-literature}"
 OWNER="2509516554-arch"
 cd "$(dirname "$0")"
 

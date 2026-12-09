@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>知识星云 — 设计史论知识元图谱</title>
+<link rel="stylesheet" href="assets/theme.css">
+<style>
+:root{--bg0:#04050c;--bg1:#0a0d20;--violet:#a06bff;--blue:#5b8cff;--cyan:#38d0ff;--fg:#eef1ff;--mut:#8a93bd}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg0);color:var(--fg);font-family:"PingFang SC","Microsoft YaHei",sans-serif;overflow:hidden}
+header{height:64px;display:flex;align-items:center;gap:22px;padding:0 26px;border-bottom:1px solid rgba(120,110,220,.16);
+  background:linear-gradient(90deg,rgba(10,13,32,.96),rgba(16,12,38,.96));position:relative;z-index:10}
+.brand{display:flex;align-items:center;gap:10px;font-size:15px;letter-spacing:.5px}
+.brand .orb{width:20px;height:20px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#b98bff,#5b8cff 55%,#2a1a5e);
+  box-shadow:0 0 18px rgba(160,107,255,.7),0 0 40px rgba(91,140,255,.35);animation:pulse 4s ease-in-out infinite}
+@keyframes pulse{50%{box-shadow:0 0 26px rgba(160,107,255,.9),0 0 55px rgba(91,140,255,.5)}}
+.brand b{font-weight:700}.brand small{color:var(--mut);font-size:11px;margin-left:4px}
+nav{display:flex;gap:18px;margin-left:8px}
+nav a{color:var(--mut);text-decoration:none;font-size:13px;transition:.2s}
+nav a:hover,nav a.on{color:var(--cyan)}
+.spacer{flex:1}
+.hstat{font-size:12px;color:var(--mut)}
+.hstat b{color:var(--cyan);font-size:14px}
+#stage{position:absolute;inset:64px 0 0 0}
+canvas{width:100%;height:100%;display:block;cursor:grab}
+canvas.drag{cursor:grabbing}
+.toolbar{position:absolute;top:16px;left:18px;right:18px;display:flex;gap:10px;align-items:flex-start;z-index:5;pointer-events:none;flex-wrap:wrap}
+.toolbar>*{pointer-events:auto}
+.search{background:rgba(12,16,38,.82);border:1px solid rgba(120,110,220,.28);border-radius:10px;padding:9px 14px;
+  color:var(--fg);font-size:13px;width:250px;backdrop-filter:blur(10px);outline:none}
+.search:focus{border-color:var(--violet);box-shadow:0 0 18px rgba(160,107,255,.25)}
+.search::placeholder{color:#5d6690}
+.chips{display:flex;gap:6px;flex-wrap:wrap;max-width:calc(100% - 270px)}
+.chip{font-size:11.5px;padding:7px 11px;border-radius:18px;border:1px solid rgba(120,110,220,.25);
+  background:rgba(12,16,38,.72);color:var(--mut);cursor:pointer;transition:.2s;backdrop-filter:blur(8px);white-space:nowrap}
+.chip:hover{border-color:var(--violet);color:var(--fg)}
+.chip.on{color:#fff;border-color:transparent;box-shadow:0 0 16px currentColor}
+.hint{position:absolute;left:20px;bottom:16px;font-size:11px;color:#5d6690;z-index:4;line-height:1.7}
+.hint b{color:var(--mut)}
+.legend{position:absolute;right:18px;bottom:16px;z-index:4;display:flex;gap:12px;font-size:11px;color:#5d6690}
+.legend i{display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:5px;box-shadow:0 0 8px currentColor}
+/* 详情面板 */
+.panel{position:absolute;top:0;right:0;bottom:0;width:390px;background:linear-gradient(180deg,rgba(12,15,36,.97),rgba(8,10,26,.98));
+  border-left:1px solid rgba(120,110,220,.25);backdrop-filter:blur(16px);z-index:8;transform:translateX(100%);
+  transition:transform .35s cubic-bezier(.2,.8,.2,1);padding:28px 26px;overflow-y:auto}
+.panel.open{transform:translateX(0)}
+.panel .close{position:absolute;top:18px;right:20px;color:var(--mut);cursor:pointer;font-size:22px;line-height:1}
+.panel .close:hover{color:#fff}
+.ptype{font-size:11px;letter-spacing:1px;padding:5px 12px;border-radius:20px;display:inline-block;margin-bottom:16px}
+.ptitle{font-size:24px;font-weight:700;line-height:1.35;margin:0 0 6px}
+.pen{font-size:13px;color:var(--mut);font-style:italic;margin-bottom:20px}
+.prow{display:flex;padding:9px 0;border-bottom:1px solid rgba(120,110,220,.12);font-size:12.5px}
+.prow .k{color:#69729c;width:76px;flex:none}.prow .v{color:var(--fg);line-height:1.6}
+.quote{margin-top:18px;padding:14px 16px;border-left:2px solid var(--violet);background:rgba(160,107,255,.07);
+  border-radius:0 10px 10px 0;font-size:12.5px;line-height:1.85;color:#c9d0f5}
+.tags{margin-top:16px;display:flex;gap:6px;flex-wrap:wrap}
+.tags span{font-size:11px;padding:4px 9px;border-radius:12px;background:rgba(91,140,255,.12);color:#9fc4ff}
+.tip{position:absolute;z-index:6;pointer-events:none;background:rgba(8,10,26,.94);border:1px solid rgba(120,110,220,.35);
+  border-radius:8px;padding:8px 12px;font-size:12px;color:var(--fg);display:none;max-width:260px;box-shadow:0 8px 30px rgba(0,0,0,.5)}
+.tip .tt{font-weight:700}.tip .ts{color:var(--mut);font-size:11px}
+.zoom{position:absolute;right:18px;top:70px;z-index:5;display:flex;flex-direction:column;gap:6px}
+.zoom button{width:34px;height:34px;border-radius:8px;border:1px solid rgba(120,110,220,.3);background:rgba(12,16,38,.8);
+  color:var(--fg);font-size:18px;cursor:pointer;backdrop-filter:blur(8px)}
+.zoom button:hover{border-color:var(--violet)}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand"><span class="orb"></span><b>知识星云</b><small>NEBULA OF KNOWLEDGE</small></div>
+  <nav><a href="index.html">星云首页</a><a href="nebula.html" class="on">互动星云</a><a href="concept-table.html">分类体系</a><a href="knowledge/index.html">知识元索引</a></nav>
+  <span class="spacer"></span>
+  <span class="hstat"><b id="nStars">—</b> 颗星 · <b>12</b> 大类 · <b id="nSubs">—</b> 子类</span>
+</header>
+
+<div id="stage">
+  <canvas id="cv"></canvas>
+  <div class="toolbar">
+    <input id="search" class="search" placeholder="搜索知识元 / 英文 / 标签…">
+    <div class="chips" id="chips"></div>
+  </div>
+  <div class="zoom"><button id="zin" title="放大">+</button><button id="zout" title="缩小">−</button><button id="zreset" title="复位">⌖</button></div>
+  <div class="hint"><b>单击</b>星点看出处 · <b>拖拽</b>平移 · <b>滚轮</b>缩放 · <b>双击</b>星云团聚焦</div>
+  <div class="legend" id="legend"></div>
+  <div class="tip" id="tip"></div>
+  <aside class="panel" id="panel">
+    <div class="close" id="pclose">×</div>
+    <div id="pbody"></div>
+  </aside>
+</div>
+
+<script>
+const cv=document.getElementById('cv'),ctx=cv.getContext('2d');
+const tip=document.getElementById('tip'),panel=document.getElementById('panel'),pbody=document.getElementById('pbody');
+let DATA,stars=[],centers={},typeStat={},W=1800,H=1150;
+let scale=1,tx=0,ty=0,drag=false,dragMoved=false,lastX=0,lastY=0,hover=null,sel=null,filterType='',query='',t0=Date.now();
+const chipColors={};
+
+function hex2rgba(h,a){const n=parseInt(h.slice(1),16);return `rgba(${n>>16&255},${n>>8&255},${n&255},${a})`}
+
+function fit(){
+  const w=cv.clientWidth,h=cv.clientHeight;
+  scale=Math.min(w/W,h/H)*0.94;
+  tx=(w-W*scale)/2; ty=(h-H*scale)/2;
+}
+function resize(){
+  const dpr=window.devicePixelRatio||1;
+  cv.width=cv.clientWidth*dpr; cv.height=cv.clientHeight*dpr;
+  ctx.setTransform(dpr,0,0,dpr,0,0);
+  fit();
+}
+window.addEventListener('resize',resize);
+
+function init(){
+  fetch('data/nebula.json').then(r=>r.json()).then(d=>{
+    DATA=d; stars=d.stars; centers=d.centers; typeStat=d.type_stat; W=d.width; H=d.height;
+    document.getElementById('nStars').textContent=stars.length;
+    document.getElementById('nSubs').textContent=d.meta.sub_types_total;
+    // 筛选条
+    const chips=document.getElementById('chips');
+    chips.innerHTML='<div class="chip on" data-t="" style="color:#cfd6ff;border-color:#6f7dff">全部</div>'+
+      Object.keys(typeStat).map(t=>`<div class="chip" data-t="${t}" style="color:${typeStat[t].color}">${typeStat[t].zh} <span style="opacity:.6">${typeStat[t].picked}</span></div>`).join('');
+    chips.querySelectorAll('.chip').forEach(c=>c.onclick=()=>{
+      chips.querySelectorAll('.chip').forEach(x=>x.classList.remove('on'));
+      c.classList.add('on'); filterType=c.dataset.t;
+      if(filterType&&centers[filterType]){
+        const cc=centers[filterType];
+        scale=Math.min(cv.clientWidth,cv.clientHeight)/ (cc.r*3.4);
+        tx=cv.clientWidth/2-cc.x*scale; ty=cv.clientHeight/2-cc.y*scale;
+      }else fit();
+    });
+    // 图例
+    document.getElementById('legend').innerHTML=Object.keys(typeStat).slice(0,8).map(t=>
+      `<span><i style="background:${typeStat[t].color};color:${typeStat[t].color}"></i>${typeStat[t].zh}</span>`).join('');
+    resize(); loop();
+  });
+}
+
+function draw(){
+  const w=cv.clientWidth,h=cv.clientHeight;
+  ctx.clearRect(0,0,w,h);
+  // 深空背景
+  const bg=ctx.createRadialGradient(w*.5,h*.45,0,w*.5,h*.45,Math.max(w,h)*.75);
+  bg.addColorStop(0,'#0c1030'); bg.addColorStop(.45,'#070a1c'); bg.addColorStop(1,'#03040a');
+  ctx.fillStyle=bg; ctx.fillRect(0,0,w,h);
+  ctx.save(); ctx.translate(tx,ty); ctx.scale(scale,scale);
+
+  const time=(Date.now()-t0)/1000;
+  // 星云团：多层柔光
+  for(const t of Object.keys(centers)){
+    const c=centers[t], on=!filterType||filterType===t;
+    const base=on?1:0.12;
+    for(let k=3;k>=1;k--){
+      const rr=c.r*(0.55+k*0.42), a=(0.075/k)*base;
+      const g=ctx.createRadialGradient(c.x,c.y,0,c.x,c.y,rr);
+      g.addColorStop(0,hex2rgba(c.color,a)); g.addColorStop(.5,hex2rgba(c.color,a*.45)); g.addColorStop(1,hex2rgba(c.color,0));
+      ctx.fillStyle=g; ctx.beginPath(); ctx.arc(c.x,c.y,rr,0,7); ctx.fill();
+    }
+    // 团核
+    ctx.fillStyle=hex2rgba(c.color,0.5*base);
+    ctx.beginPath(); ctx.arc(c.x,c.y,c.r*.16,0,7); ctx.fill();
+    // 团名
+    ctx.font='600 15px "PingFang SC",sans-serif'; ctx.textAlign='center';
+    ctx.fillStyle=hex2rgba(c.color,0.85*base);
+    ctx.fillText(c.zh+' · '+typeStat[t].picked, c.x, c.y-c.r-10);
+  }
+  // 星点
+  ctx.globalCompositeOperation='lighter';
+  for(const s of stars){
+    const on=!filterType||filterType===s.type;
+    const match=!query||(s.title+' '+s.en+' '+(s.tags||[]).join(' ')).toLowerCase().includes(query);
+    let a=on?(match?1:0.16):0.1;
+    if(sel&&s.id===sel.id) a=1;
+    const tw=0.82+0.18*Math.sin(time*1.6+s.id.length*1.7); // 闪烁
+    const r=(2.6+Math.min((s.tags||[]).length,6)*0.45)*(sel&&s.id===sel.id?1.7:1);
+    ctx.shadowBlur=on?14:0; ctx.shadowColor=s.color;
+    ctx.fillStyle=hex2rgba(s.color,a*tw);
+    ctx.beginPath(); ctx.arc(s.x,s.y,r,0,7); ctx.fill();
+    if(on&&match&&r>3.4){ // 星芒
+      ctx.shadowBlur=0; ctx.strokeStyle=hex2rgba(s.color,a*.36);
+      ctx.lineWidth=0.5; ctx.beginPath();
+      ctx.moveTo(s.x-r*2.4,s.y);ctx.lineTo(s.x+r*2.4,s.y);
+      ctx.moveTo(s.x,s.y-r*2.4);ctx.lineTo(s.x,s.y+r*2.4); ctx.stroke();
+    }
+  }
+  ctx.shadowBlur=0; ctx.globalCompositeOperation='source-over';
+  // 选中光环
+  if(sel){
+    ctx.strokeStyle=hex2rgba(sel.color,.8); ctx.lineWidth=1.2;
+    ctx.beginPath(); ctx.arc(sel.x,sel.y,13+2*Math.sin(time*3),0,7); ctx.stroke();
+  }
+  ctx.restore();
+}
+function loop(){ draw(); requestAnimationFrame(loop) }
+
+function pick(mx,my){
+  const x=(mx-tx)/scale,y=(my-ty)/scale;
+  let best=null,bd=14/scale;
+  for(const s of stars){
+    if(filterType&&s.type!==filterType) continue;
+    const d=Math.hypot(s.x-x,s.y-y);
+    if(d<bd){bd=d;best=s}
+  }
+  return best;
+}
+function showPanel(s){
+  sel=s;
+  const col=s.color;
+  pbody.innerHTML=`
+    <div class="ptype" style="background:${hex2rgba(col,.16)};color:${col};border:1px solid ${hex2rgba(col,.4)}">${s.type_cn} · ${s.sub_cn}</div>
+    <h2 class="ptitle">${esc(s.title)}</h2>
+    <div class="pen">${esc(s.en||'—')}</div>
+    <div class="prow"><div class="k">大类</div><div class="v">${s.type_cn}（${s.type}）</div></div>
+    <div class="prow"><div class="k">子类</div><div class="v">${s.sub_cn}（${s.sub_type}）</div></div>
+    <div class="prow"><div class="k">出处</div><div class="v">${esc(s.location||'—')}</div></div>
+    <div class="prow"><div class="k">行号</div><div class="v">L${s.line||'—'} · 来源数 ${s.source_count||'1'} · ${esc(s.verification_level||'—')}</div></div>
+    <div class="prow"><div class="k">摘要</div><div class="v">${esc(s.summary||'—')}</div></div>
+    <div class="quote">${esc(s.citation||'—')}</div>
+    <div class="tags">${(s.tags||[]).map(t=>`<span>${esc(t)}</span>`).join('')}</div>`;
+  panel.classList.add('open');
+}
+function esc(s){return String(s??'').replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]))}
+
+// 交互
+cv.addEventListener('mousedown',e=>{drag=true;dragMoved=false;lastX=e.clientX;lastY=e.clientY;cv.classList.add('drag')});
+window.addEventListener('mousemove',e=>{
+  if(drag){
+    const dx=e.clientX-lastX,dy=e.clientY-lastY;
+    if(Math.abs(dx)+Math.abs(dy)>2)dragMoved=true;
+    tx+=dx;ty+=dy;lastX=e.clientX;lastY=e.clientY;
+  }else{
+    const r=cv.getBoundingClientRect(); const s=pick(e.clientX-r.left,e.clientY-r.top);
+    if(s!==hover){hover=s;
+      if(s){tip.style.display='block';tip.innerHTML=`<div class="tt">${esc(s.title)}</div><div class="ts">${s.type_cn} · ${s.sub_cn} · ${esc(s.location||'')}</div>`}
+      else tip.style.display='none';
+    }
+    if(s){tip.style.left=(e.clientX+16)+'px';tip.style.top=(e.clientY+16)+'px'}
+  }
+});
+window.addEventListener('mouseup',e=>{
+  if(drag&&!dragMoved){
+    const r=cv.getBoundingClientRect();const s=pick(e.clientX-r.left,e.clientY-r.top);
+    if(s)showPanel(s);else{panel.classList.remove('open');sel=null}
+  }
+  drag=false;cv.classList.remove('drag')
+});
+cv.addEventListener('wheel',e=>{
+  e.preventDefault();
+  const r=cv.getBoundingClientRect(),mx=e.clientX-r.left,my=e.clientY-r.top;
+  const x=(mx-tx)/scale,y=(my-ty)/scale;
+  const k=e.deltaY<0?1.12:1/1.12;
+  scale=Math.max(0.25,Math.min(6,scale*k));
+  tx=mx-x*scale;ty=my-y*scale;
+},{passive:false});
+cv.addEventListener('dblclick',e=>{
+  const r=cv.getBoundingClientRect(),x=(e.clientX-r.left-tx)/scale,y=(e.clientY-r.top-ty)/scale;
+  let best=null,bd=1e9;
+  for(const t of Object.keys(centers)){const c=centers[t];const d=Math.hypot(c.x-x,c.y-y);if(d<bd){bd=d;best=c}}
+  if(best&&bd<best.r*2){scale=Math.min(cv.clientWidth,cv.clientHeight)/(best.r*3.4);tx=cv.clientWidth/2-best.x*scale;ty=cv.clientHeight/2-best.y*scale}
+});
+document.getElementById('zin').onclick=()=>{scale*=1.25};
+document.getElementById('zout').onclick=()=>{scale/=1.25};
+document.getElementById('zreset').onclick=()=>{fit();filterType='';document.querySelectorAll('.chip').forEach((c,i)=>{c.classList.toggle('on',i===0)})};
+document.getElementById('pclose').onclick=()=>{panel.classList.remove('open');sel=null};
+document.getElementById('search').addEventListener('input',e=>{query=e.target.value.trim().toLowerCase()});
+init();
+</script>
+</body>
+</html>

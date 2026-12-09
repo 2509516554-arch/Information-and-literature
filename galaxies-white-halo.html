@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>知识星系 — 设计史论知识元图谱</title>
+<link rel="stylesheet" href="assets/theme.css">
+<style>
+:root{--bg0:#010207;--violet:#a06bff;--blue:#5b8cff;--cyan:#38d0ff;--fg:#eef1ff;--mut:#8a93bd}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg0);color:var(--fg);font-family:"PingFang SC","Microsoft YaHei",sans-serif;overflow:hidden}
+header{height:62px;display:flex;align-items:center;gap:20px;padding:0 24px;border-bottom:1px solid rgba(120,110,220,.16);
+  background:linear-gradient(90deg,rgba(6,8,20,.96),rgba(10,8,26,.96));position:relative;z-index:10}
+.brand{display:flex;align-items:center;gap:10px;font-size:15px;letter-spacing:.5px}
+.brand .orb{width:21px;height:21px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#ffffff,#fff4dc 38%,#a06bff 70%,#080518);
+  box-shadow:0 0 20px rgba(255,255,255,.65),0 0 44px rgba(160,107,255,.3);animation:spin 12s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.brand b{font-weight:700}.brand small{color:var(--mut);font-size:10.5px;margin-left:5px;letter-spacing:1px}
+nav{display:flex;gap:17px;margin-left:6px}
+nav a{color:var(--mut);text-decoration:none;font-size:12.5px;transition:.2s}
+nav a:hover,nav a.on{color:var(--cyan)}
+.spacer{flex:1}
+.hstat{font-size:11.5px;color:var(--mut)}
+.hstat b{color:var(--cyan);font-size:14px}
+#stage{position:absolute;inset:62px 0 0 0}
+canvas{width:100%;height:100%;display:block;cursor:grab}
+canvas.drag{cursor:grabbing}
+.toolbar{position:absolute;top:14px;left:16px;right:16px;display:flex;gap:9px;align-items:flex-start;z-index:5;pointer-events:none;flex-wrap:wrap}
+.toolbar>*{pointer-events:auto}
+.search{background:rgba(8,10,24,.82);border:1px solid rgba(120,110,220,.28);border-radius:10px;padding:8px 13px;
+  color:var(--fg);font-size:12.5px;width:230px;backdrop-filter:blur(10px);outline:none}
+.search:focus{border-color:var(--violet);box-shadow:0 0 18px rgba(160,107,255,.3)}
+.search::placeholder{color:#5d6690}
+.chips{display:flex;gap:5px;flex-wrap:wrap;max-width:calc(100% - 250px)}
+.chip{font-size:11px;padding:6px 10px;border-radius:18px;border:1px solid rgba(120,110,220,.25);
+  background:rgba(8,10,24,.74);color:var(--mut);cursor:pointer;transition:.2s;backdrop-filter:blur(8px);white-space:nowrap}
+.chip:hover{border-color:var(--violet);color:var(--fg)}
+.chip.on{color:#fff;border-color:transparent;box-shadow:0 0 15px currentColor}
+.hint{position:absolute;left:18px;bottom:14px;font-size:10.5px;color:#555e88;z-index:4;line-height:1.7}
+.hint b{color:var(--mut)}
+.zoom{position:absolute;right:16px;top:60px;z-index:5;display:flex;flex-direction:column;gap:5px}
+.zoom button{width:32px;height:32px;border-radius:8px;border:1px solid rgba(120,110,220,.3);background:rgba(8,10,24,.82);
+  color:var(--fg);font-size:17px;cursor:pointer;backdrop-filter:blur(8px)}
+.zoom button:hover{border-color:var(--violet)}
+.toggle{position:absolute;right:16px;bottom:14px;z-index:5;font-size:10.5px;color:var(--mut);
+  background:rgba(8,10,24,.78);border:1px solid rgba(120,110,220,.25);border-radius:8px;padding:7px 12px;cursor:pointer}
+.toggle:hover{border-color:var(--violet)}
+.panel{position:absolute;top:0;right:0;bottom:0;width:378px;background:linear-gradient(180deg,rgba(8,10,26,.97),rgba(4,6,16,.98));
+  border-left:1px solid rgba(120,110,220,.25);backdrop-filter:blur(16px);z-index:8;transform:translateX(100%);
+  transition:transform .35s cubic-bezier(.2,.8,.2,1);padding:26px 24px;overflow-y:auto}
+.panel.open{transform:translateX(0)}
+.panel .close{position:absolute;top:16px;right:18px;color:var(--mut);cursor:pointer;font-size:22px;line-height:1}
+.panel .close:hover{color:#fff}
+.ptype{font-size:11px;letter-spacing:1px;padding:5px 12px;border-radius:20px;display:inline-block;margin-bottom:15px}
+.ptitle{font-size:23px;font-weight:700;line-height:1.35;margin:0 0 5px}
+.pen{font-size:13px;color:var(--mut);font-style:italic;margin-bottom:18px}
+.prow{display:flex;padding:8px 0;border-bottom:1px solid rgba(120,110,220,.12);font-size:12.5px}
+.prow .k{color:#69729c;width:74px;flex:none}.prow .v{color:var(--fg);line-height:1.6}
+.quote{margin-top:16px;padding:13px 15px;border-left:2px solid var(--violet);background:rgba(160,107,255,.07);
+  border-radius:0 10px 10px 0;font-size:12.5px;line-height:1.85;color:#c9d0f5}
+.tags{margin-top:14px;display:flex;gap:6px;flex-wrap:wrap}
+.tags span{font-size:11px;padding:4px 9px;border-radius:12px;background:rgba(91,140,255,.12);color:#9fc4ff}
+.tip{position:absolute;z-index:6;pointer-events:none;background:rgba(4,6,16,.94);border:1px solid rgba(120,110,220,.35);
+  border-radius:8px;padding:8px 11px;font-size:12px;color:var(--fg);display:none;max-width:250px;box-shadow:0 8px 30px rgba(0,0,0,.6)}
+.tip .tt{font-weight:700}.tip .ts{color:var(--mut);font-size:10.5px}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand"><span class="orb"></span><b>知识星系</b><small>GALAXY OF KNOWLEDGE</small></div>
+  <nav><a href="index.html">星系首页</a><a href="galaxies.html" class="on">互动星系</a><a href="concept-table.html">分类体系</a><a href="knowledge/index.html">知识元索引</a></nav>
+  <span class="spacer"></span>
+  <span class="hstat"><b id="nStars">—</b> 颗星 · <b>12</b> 类核心 · <b id="nSubs">—</b> 子类</span>
+</header>
+
+<div id="stage">
+  <canvas id="cv"></canvas>
+  <div class="toolbar">
+    <input id="search" class="search" placeholder="搜索知识元 / 英文 / 标签…">
+    <div class="chips" id="chips"></div>
+  </div>
+  <div class="zoom"><button id="zin">+</button><button id="zout">−</button><button id="zreset">⌖</button></div>
+  <button class="toggle" id="toggle">⏸ 暂停旋转</button>
+  <div class="hint"><b>单击</b>恒星看出处 · <b>拖拽</b>平移 · <b>滚轮</b>缩放 · <b>双击</b>核心聚焦</div>
+  <div class="tip" id="tip"></div>
+  <aside class="panel" id="panel"><div class="close" id="pclose">×</div><div id="pbody"></div></aside>
+</div>
+
+<script>
+const cv=document.getElementById('cv'),ctx=cv.getContext('2d');
+const tip=document.getElementById('tip'),panel=document.getElementById('panel'),pbody=document.getElementById('pbody');
+let D,stars=[],dust=[],armDust=[],haloDust=[],galaxies={},W=1800,H=1150;
+let scale=1,tx=0,ty=0,drag=false,dragMoved=false,lastX=0,lastY=0,hover=null,sel=null,filterType='',query='',paused=false;
+let simT=0,lastFrame=performance.now(),spin=1,rot={},haloLayer=null;
+function rgba(h,a){const n=parseInt(h.slice(1),16);return `rgba(${n>>16&255},${n>>8&255},${n&255},${a})`}
+function rgbTriplet(h){const n=parseInt(h.slice(1),16);return `${n>>16&255},${n>>8&255},${n&255}`}
+function esc(s){return String(s??'').replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]))}
+
+function fit(){const w=cv.clientWidth,h=cv.clientHeight;scale=Math.min(w/W,h/H)*0.93;tx=(w-W*scale)/2;ty=(h-H*scale)/2}
+function resize(){const dpr=window.devicePixelRatio||1;cv.width=cv.clientWidth*dpr;cv.height=cv.clientHeight*dpr;
+  ctx.setTransform(dpr,0,0,dpr,0,0);fit()}
+window.addEventListener('resize',resize);
+
+// 白色外晕粒子数多且静止，预渲染到离屏画布，每帧只 drawImage，保证交互流畅
+function buildHaloLayer(){
+  const c=document.createElement('canvas');c.width=W;c.height=H;
+  const x=c.getContext('2d');x.globalCompositeOperation='lighter';
+  for(const p of haloDust){
+    x.fillStyle=rgba(p.c,p.a);
+    x.fillRect(p.x,p.y,p.s,p.s);
+  }
+  return c;
+}
+
+function init(){
+  fetch('data/galaxies.json').then(r=>r.json()).then(d=>{
+    D=d;stars=d.stars;dust=d.dust;armDust=d.arm_dust||[];haloDust=d.halo_dust||[];galaxies=d.galaxies;W=d.width;H=d.height;
+    for(const p of armDust) p._rgb=rgbTriplet(p.c);
+    haloLayer=buildHaloLayer();
+    document.getElementById('nStars').textContent=stars.length;
+    document.getElementById('nSubs').textContent=d.meta.sub_types_total;
+    const chips=document.getElementById('chips');
+    chips.innerHTML='<div class="chip on" data-t="" style="color:#eef1ff;border-color:#6f7dff">全部</div>'+
+      Object.keys(d.type_stat).map(t=>`<div class="chip" data-t="${t}" style="color:${d.type_stat[t].color}">${d.type_stat[t].zh} <span style="opacity:.55">${d.type_stat[t].picked}</span></div>`).join('');
+    chips.querySelectorAll('.chip').forEach(c=>c.onclick=()=>{
+      chips.querySelectorAll('.chip').forEach(x=>x.classList.remove('on'));c.classList.add('on');
+      filterType=c.dataset.t;
+      if(filterType&&galaxies[filterType]){
+        const g=galaxies[filterType];scale=Math.min(cv.clientWidth,cv.clientHeight)/(g.r*3.4);
+        tx=cv.clientWidth/2-g.x*scale;ty=cv.clientHeight/2-g.y*scale;
+      }else fit();
+    });
+    resize();loop();
+  });
+}
+
+// 每个类别核心刚体旋转：星点与星云共用同一旋转矩阵，形态稳定不扭曲
+function updateRot(){
+  for(const t in galaxies){
+    const a=galaxies[t].omega*simT*spin;
+    rot[t]={ca:Math.cos(a),sa:Math.sin(a)};
+  }
+}
+function pos(s){
+  const g=galaxies[s.galaxy],R=rot[s.galaxy];
+  const dx=s.r*Math.cos(s.theta),dy=s.r*Math.sin(s.theta)*g.tilt;
+  return {x:g.x+dx*R.ca-dy*R.sa, y:g.y+dx*R.sa+dy*R.ca};
+}
+
+function draw(){
+  const now=performance.now(),dt=Math.min(50,now-lastFrame);lastFrame=now;
+  if(!paused)simT+=dt;
+  const w=cv.clientWidth,h=cv.clientHeight;
+  ctx.clearRect(0,0,w,h);
+  // 深空背景：近纯黑，中心极淡冷雾
+  const bg=ctx.createRadialGradient(w*.5,h*.46,0,w*.5,h*.46,Math.max(w,h)*.85);
+  bg.addColorStop(0,'#050715');bg.addColorStop(.55,'#02030b');bg.addColorStop(1,'#000104');
+  ctx.fillStyle=bg;ctx.fillRect(0,0,w,h);
+  ctx.save();ctx.translate(tx,ty);ctx.scale(scale,scale);
+  ctx.globalCompositeOperation='lighter';
+  updateRot();
+
+  // 银白外晕：静态缓存 + 极慢明暗呼吸
+  if(haloLayer){
+    ctx.globalAlpha=0.90+0.05*Math.sin(simT*0.00035);
+    ctx.drawImage(haloLayer,0,0);
+    ctx.globalAlpha=1;
+  }
+
+  // 背景深空星尘
+  for(const p of dust){
+    const dx=(p.x+simT*0.004*p.spd)%W, dy=p.y+Math.sin(simT*0.0003+p.x)*3;
+    const a=p.a*(0.6+0.4*Math.sin(simT*0.001+p.y));
+    ctx.fillStyle=`rgba(176,196,255,${a})`;
+    ctx.fillRect(dx,dy,p.r,p.r);
+  }
+
+  // 类别核心的极淡弥散外晕，不再用粗线条或大块彩色光斑
+  for(const t in galaxies){
+    const g=galaxies[t],on=!filterType||filterType===t,base=on?1:0.10;
+    for(let k=2;k>=1;k--){
+      const rr=g.r*(0.55+k*0.30),a=0.009/k*base;
+      const rg=ctx.createRadialGradient(g.x,g.y,0,g.x,g.y,rr);
+      rg.addColorStop(0,`rgba(170,180,255,${a})`);
+      rg.addColorStop(.5,`rgba(140,155,255,${a*.55})`);
+      rg.addColorStop(1,'rgba(120,150,255,0)');
+      ctx.fillStyle=rg;ctx.beginPath();ctx.ellipse(g.x,g.y,rr,rr*g.tilt,0,0,7);ctx.fill();
+    }
+  }
+
+  // 中央彩色星云：微小粒子叠加出密度雾带，不画任何线条
+  for(const p of armDust){
+    const g=galaxies[p.g],R=rot[p.g];
+    const on=!filterType||filterType===p.g;
+    const a=p.a*(on?1:0.055);
+    const x=g.x+p.dx*R.ca-p.dy*R.sa;
+    const y=g.y+p.dx*R.sa+p.dy*R.ca;
+    ctx.fillStyle=`rgba(${p._rgb},${a})`;
+    ctx.fillRect(x,y,p.s,p.s);
+  }
+
+  // 小而柔的近白核球：只点出核心位置，不让蓝色圆点抢画面
+  for(const t in galaxies){
+    const g=galaxies[t],on=!filterType||filterType===t,base=on?1:0.10;
+    const cr=g.r*0.06;
+    const cg=ctx.createRadialGradient(g.x,g.y,0,g.x,g.y,cr);
+    cg.addColorStop(0,`rgba(255,255,255,${0.72*base})`);
+    cg.addColorStop(.28,`rgba(${rgbTriplet(g.color)},${0.20*base})`);
+    cg.addColorStop(.62,`rgba(220,225,255,${0.07*base})`);
+    cg.addColorStop(1,'rgba(220,225,255,0)');
+    ctx.fillStyle=cg;ctx.beginPath();
+    ctx.ellipse(g.x,g.y,cr,cr*g.tilt,0,0,7);ctx.fill();
+  }
+
+  // 431 颗可点击知识元恒星：近白发光，分类色只留在筛选与详情里
+  for(const s of stars){
+    const p=pos(s);
+    const on=!filterType||filterType===s.type;
+    const match=!query||(s.title+' '+s.en+' '+(s.tags||[]).join(' ')).toLowerCase().includes(query);
+    let a=on?(match?1:0.12):0.06;
+    if(sel&&s.id===sel.id)a=1;
+    const tw=0.82+0.18*Math.sin(simT*0.002+s.id.length*1.7);
+    const isSel=sel&&s.id===sel.id;
+    const col=s.glow||s.color;
+    const r=(1.8+Math.min((s.tags||[]).length,6)*0.28)*(isSel?1.8:1);
+    if(on&&match){
+      ctx.shadowBlur=isSel?20:8;ctx.shadowColor=rgba(col,0.85);
+      ctx.fillStyle=rgba(col,a*tw);
+      ctx.beginPath();ctx.arc(p.x,p.y,r,0,7);ctx.fill();
+      ctx.shadowBlur=0;
+      if(r>2.6){
+        ctx.strokeStyle=rgba(col,a*0.20);ctx.lineWidth=0.45;
+        const L=r*2.1;
+        ctx.beginPath();ctx.moveTo(p.x-L,p.y);ctx.lineTo(p.x+L,p.y);
+        ctx.moveTo(p.x,p.y-L);ctx.lineTo(p.x,p.y+L);ctx.stroke();
+      }
+    }else{
+      ctx.fillStyle=rgba(col,a);
+      ctx.fillRect(p.x-r*.6,p.y-r*.6,r*1.2,r*1.2);
+    }
+  }
+
+  // 核心标签：默认隐藏以免中央拥挤；筛选或放大后再显示
+  ctx.font='500 12px "PingFang SC",sans-serif';ctx.textAlign='center';
+  for(const t in galaxies){
+    const g=galaxies[t],on=!filterType||filterType===t;
+    if(!on)continue;
+    if(!filterType&&scale<1.35)continue;
+    ctx.fillStyle=`rgba(206,214,255,${filterType===t?0.75:0.45})`;
+    ctx.fillText(g.zh+' · '+g.picked, g.x, g.y-g.r-14);
+  }
+
+  // 选中光环
+  if(sel){const p=pos(sel);ctx.strokeStyle=rgba(sel.color,.9);ctx.lineWidth=1.1;
+    ctx.beginPath();ctx.arc(p.x,p.y,11+2*Math.sin(simT*0.004),0,7);ctx.stroke()}
+  ctx.globalCompositeOperation='source-over';ctx.restore();
+  requestAnimationFrame(draw);
+}
+function loop(){draw()}
+
+function pick(mx,my){
+  const x=(mx-tx)/scale,y=(my-ty)/scale;
+  let best=null,bd=14/scale;
+  for(const s of stars){
+    if(filterType&&s.type!==filterType)continue;
+    const p=pos(s),d=Math.hypot(p.x-x,p.y-y);
+    if(d<bd){bd=d;best=s}
+  }
+  return best;
+}
+function showPanel(s){
+  sel=s;const col=s.color;
+  pbody.innerHTML=`
+    <div class="ptype" style="background:${rgba(col,.16)};color:${col};border:1px solid ${rgba(col,.4)}">${s.type_cn} · ${s.sub_cn}</div>
+    <h2 class="ptitle">${esc(s.title)}</h2><div class="pen">${esc(s.en||'—')}</div>
+    <div class="prow"><div class="k">所属核心</div><div class="v">${s.type_cn}（第 ${Object.keys(D.type_stat).indexOf(s.type)+1} 类）</div></div>
+    <div class="prow"><div class="k">子类</div><div class="v">${s.sub_cn}（${s.sub_type}）</div></div>
+    <div class="prow"><div class="k">出处</div><div class="v">${esc(s.location||'—')}</div></div>
+    <div class="prow"><div class="k">行号</div><div class="v">L${s.line||'—'} · 来源 ${s.source_count||'1'} · ${esc(s.verification_level||'—')}</div></div>
+    <div class="prow"><div class="k">摘要</div><div class="v">${esc(s.summary||'—')}</div></div>
+    <div class="quote">${esc(s.citation||'—')}</div>
+    <div class="tags">${(s.tags||[]).map(t=>`<span>${esc(t)}</span>`).join('')}</div>`;
+  panel.classList.add('open');
+}
+
+cv.addEventListener('mousedown',e=>{drag=true;dragMoved=false;lastX=e.clientX;lastY=e.clientY;cv.classList.add('drag')});
+window.addEventListener('mousemove',e=>{
+  if(drag){const dx=e.clientX-lastX,dy=e.clientY-lastY;if(Math.abs(dx)+Math.abs(dy)>2)dragMoved=true;
+    tx+=dx;ty+=dy;lastX=e.clientX;lastY=e.clientY}
+  else{const r=cv.getBoundingClientRect(),s=pick(e.clientX-r.left,e.clientY-r.top);
+    if(s!==hover){hover=s;if(s){tip.style.display='block';tip.innerHTML=`<div class="tt">${esc(s.title)}</div><div class="ts">${s.type_cn} · ${s.sub_cn} · ${esc(s.location||'')}</div>`}else tip.style.display='none'}
+    if(s){tip.style.left=(e.clientX+15)+'px';tip.style.top=(e.clientY+15)+'px'}}
+});
+window.addEventListener('mouseup',e=>{
+  if(drag&&!dragMoved){const r=cv.getBoundingClientRect(),s=pick(e.clientX-r.left,e.clientY-r.top);
+    if(s)showPanel(s);else{panel.classList.remove('open');sel=null}}
+  drag=false;cv.classList.remove('drag')
+});
+cv.addEventListener('wheel',e=>{
+  e.preventDefault();const r=cv.getBoundingClientRect(),mx=e.clientX-r.left,my=e.clientY-r.top;
+  const x=(mx-tx)/scale,y=(my-ty)/scale,k=e.deltaY<0?1.12:1/1.12;
+  scale=Math.max(0.2,Math.min(7,scale*k));tx=mx-x*scale;ty=my-y*scale;
+},{passive:false});
+cv.addEventListener('dblclick',e=>{
+  const r=cv.getBoundingClientRect(),x=(e.clientX-r.left-tx)/scale,y=(e.clientY-r.top-ty)/scale;
+  let best=null,bd=1e9;
+  for(const t of Object.keys(galaxies)){const g=galaxies[t],d=Math.hypot(g.x-x,g.y-y);if(d<bd){bd=d;best=g}}
+  if(best&&bd<best.r*2.2){scale=Math.min(cv.clientWidth,cv.clientHeight)/(best.r*3.4);
+    tx=cv.clientWidth/2-best.x*scale;ty=cv.clientHeight/2-best.y*scale}
+});
+document.getElementById('zin').onclick=()=>scale*=1.25;
+document.getElementById('zout').onclick=()=>scale/=1.25;
+document.getElementById('zreset').onclick=()=>{fit();filterType='';document.querySelectorAll('.chip').forEach((c,i)=>c.classList.toggle('on',i===0))};
+document.getElementById('toggle').onclick=e=>{paused=!paused;e.target.textContent=paused?'▶ 继续旋转':'⏸ 暂停旋转'};
+document.getElementById('pclose').onclick=()=>{panel.classList.remove('open');sel=null};
+document.getElementById('search').addEventListener('input',e=>{query=e.target.value.trim().toLowerCase()});
+init();
+</script>
+</body>
+</html>

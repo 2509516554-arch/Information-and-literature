@@ -88,6 +88,11 @@ def main():
         tags = fm.get("tags") or []
         if isinstance(tags, str):
             tags = [tags]
+        # 修复竖线分隔字符串被逐字符拆开的情形：['新','西','兰','|','冷','冻',...]
+        if isinstance(tags, list) and len(tags) > 3:
+            joined = "".join(str(x) for x in tags)
+            if joined.count("|") >= 1 and sum(1 for x in tags if len(str(x)) == 1) / len(tags) > 0.8:
+                tags = [t.strip() for t in joined.split("|") if t.strip()]
         nodes.append({
             "id": nid,
             "title": title,
